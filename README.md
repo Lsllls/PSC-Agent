@@ -7,7 +7,6 @@
 Official source code, native OpenFOAM 10 conservation auditor (`steadyBudgetAudit`), benchmark prompts, zero-leakage knowledge base, publication figures, and complete structured experimental datasets accompanying the manuscript:
 
 > **PSC-Agent: A contract-governed neuro-symbolic dual-loop multi-agent framework for trustworthy computational fluid dynamics**  
-> （中文题目：*PSC-Agent：面向可信计算流体力学的契约治理神经符号双闭环多智能体框架*）
 
 <p align="center">
   <img src="figures/fig1_psc_agent_architecture.png" alt="PSC-Agent Neuro-Symbolic Architecture" width="96%"/>
