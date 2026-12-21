@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The locked record reports WARN due to peak_courant, measured at 2.22187167562 against a threshold of 1.0; the check is VERIFIED and notes an implicit-solver advisory. Mesh quality, positive cell volume, field finiteness and shape, required-field completeness, mass-open, and final pressure residual are PASS; thermal energy is NOT_APPLICABLE for the isothermal solver. The run recorded 2 PDE calls, 1 L1 transaction, 0 L2 trials, and 0 L2 promotions.",
+  "key_metrics_cited": {
+    "peak_courant_measured": 2.22187167562,
+    "peak_courant_threshold": 1.0,
+    "n_pde_calls": 2,
+    "n_l1_tx": 1,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

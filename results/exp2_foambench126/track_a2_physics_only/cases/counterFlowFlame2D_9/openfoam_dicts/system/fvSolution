@@ -1,0 +1,146 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "system";
+    object fvSolution;
+}
+solvers
+{
+    rho
+    {
+        solver diagonal;
+    }
+    rhoFinal
+    {
+        solver diagonal;
+    }
+    p
+    {
+        solver GAMG;
+        tolerance 1e-08;
+        relTol 0.05;
+        smoother DIC;
+        cacheAgglomeration true;
+        nCellsInCoarsestLevel 10;
+        agglomerator faceAreaPair;
+        mergeLevels 1;
+    }
+    pFinal
+    {
+        solver GAMG;
+        tolerance 1e-06;
+        relTol 0;
+        smoother DIC;
+        cacheAgglomeration true;
+        nCellsInCoarsestLevel 10;
+        agglomerator faceAreaPair;
+        mergeLevels 1;
+    }
+    "(U|h|k|epsilon|nuTilda)"
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-08;
+        relTol 0.05;
+    }
+    "(U|h|k|epsilon|nuTilda)Final"
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-08;
+        relTol 0;
+    }
+    Yi
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-08;
+        relTol 0.05;
+    }
+    YiFinal
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-08;
+        relTol 0;
+    }
+    CH4
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-08;
+        relTol 0.05;
+    }
+    CH4Final
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-08;
+        relTol 0;
+    }
+    O2
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-08;
+        relTol 0.05;
+    }
+    O2Final
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-08;
+        relTol 0;
+    }
+    N2
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-08;
+        relTol 0.05;
+    }
+    N2Final
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-08;
+        relTol 0;
+    }
+    CO2
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-08;
+        relTol 0.05;
+    }
+    CO2Final
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-08;
+        relTol 0;
+    }
+    H2O
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-08;
+        relTol 0.05;
+    }
+    H2OFinal
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-08;
+        relTol 0;
+    }
+}
+PIMPLE
+{
+    nOuterCorrectors 1;
+    nCorrectors 2;
+    nNonOrthogonalCorrectors 0;
+    momentumPredictor yes;
+}

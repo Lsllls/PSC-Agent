@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All listed checks passed and were verified, with no verdict reasons or amendment requests. Peak Courant and transient mass conservation are within their recorded thresholds; no checks are marked unchecked or unverified.",
+  "key_metrics_cited": {
+    "peak_courant": 0.20305400261,
+    "peak_courant_threshold": 0.24,
+    "transient_mass_conservation": 2.579358047904835e-07,
+    "transient_mass_conservation_threshold": 0.001,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

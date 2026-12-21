@@ -1,0 +1,17 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked deterministic verification record reports PASS with no verdict reasons or amendment requests. Every listed check is marked V=PASS and E=VERIFIED, covering mesh, field completeness and shape, positivity, normalization, conservation, Courant number, and final pressure residual. The run recorded n_pde_calls=2, n_l1_tx=1, n_l2_trials=0, and n_l2_promotions=0, with no items marked (UNCHECKED, UNVERIFIED).",
+  "key_metrics_cited": {
+    "n_pde_calls": 2,
+    "n_l1_tx": 1,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0,
+    "required_fields_complete_measured": 9,
+    "required_fields_complete_threshold": 9,
+    "peak_courant_measured": 0.0351830150601,
+    "peak_courant_threshold": 0.4,
+    "pressure_final_residual_measured": 9.99955369821e-07,
+    "pressure_final_residual_threshold": 1e-06
+  },
+  "unchecked_items_acknowledged": []
+}

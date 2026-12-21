@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS: all eight listed checks are PASS and VERIFIED, with no verdict reasons or amendment requests. No checks are marked (UNCHECKED, UNVERIFIED).",
+  "key_metrics_cited": {
+    "mesh_quality_measured": 14.8208012227,
+    "transient_mass_conservation_measured": 2.3096230405902976e-13,
+    "peak_courant_measured": 0.407875374153,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

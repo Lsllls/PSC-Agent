@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The locked record reports WARN, with peak_courant as the stated reason: its measured value is 4.64996859179 against a threshold of 1.0. All other applicable checks are verified and pass; thermal_energy_equation is NOT_APPLICABLE for the isothermal solver.",
+  "key_metrics_cited": {
+    "peak_courant_measured": 4.64996859179,
+    "peak_courant_threshold": 1.0,
+    "n_pde_calls": 2
+  },
+  "unchecked_items_acknowledged": []
+}

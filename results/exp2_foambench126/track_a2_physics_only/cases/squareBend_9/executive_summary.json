@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS for squareBend/9, with no verdict reasons or amendment requests. All listed checks are PASS and VERIFIED, including required-field completeness and steady convergence; no unchecked items are recorded.",
+  "key_metrics_cited": {
+    "required_fields_complete": 7,
+    "n_pde_calls": 1,
+    "n_l1_tx": 0,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0,
+    "mass_open": 2.1698613561448225e-06
+  },
+  "unchecked_items_acknowledged": []
+}

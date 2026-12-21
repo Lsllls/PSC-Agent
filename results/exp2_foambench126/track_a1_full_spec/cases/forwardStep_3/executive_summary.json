@@ -1,0 +1,15 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "Deterministic verification reported PASS, with every listed check marked V=PASS and E=VERIFIED, and no verdict reasons or amendment requests. Peak Courant was 0.203097585065 against threshold 0.25, and transient mass conservation was 4.3827643965290536e-07 against threshold 0.001. The run recorded 2 PDE calls, 2 L1 transactions, 0 L2 trials, and 0 L2 promotions. No checks were marked UNCHECKED or UNVERIFIED.",
+  "key_metrics_cited": {
+    "peak_courant_measured": 0.203097585065,
+    "peak_courant_threshold": 0.25,
+    "transient_mass_conservation_measured": 4.3827643965290536e-07,
+    "transient_mass_conservation_threshold": 0.001,
+    "n_pde_calls": 2,
+    "n_l1_tx": 2,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

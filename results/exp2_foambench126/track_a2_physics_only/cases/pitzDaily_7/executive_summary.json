@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The run verdict is WARN because the verified peak Courant value of 1.97677146381 exceeds the threshold of 1.0; the check notes an implicit-solver advisory. All other applicable checks passed, and the thermal energy equation check was not applicable for the isothermal solver.",
+  "key_metrics_cited": {
+    "peak_courant": 1.97677146381,
+    "peak_courant_threshold": 1.0,
+    "n_pde_calls": 4
+  },
+  "unchecked_items_acknowledged": []
+}

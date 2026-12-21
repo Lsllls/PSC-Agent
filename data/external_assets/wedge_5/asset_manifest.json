@@ -1,0 +1,32 @@
+{
+  "case_id": "wedge/5",
+  "slug": "wedge_5",
+  "solver": "rhoCentralFoam",
+  "policy": "option_a_readonly_nontext_assets_only",
+  "assets": [
+    {
+      "rel_path": "system/blockMeshDict",
+      "asset_kind": "geometry_mesh",
+      "sha256": "f7636e7565ea8ac745d541cf1ae5c73e8488b16ed15e7883ab6d71750ea0d20a",
+      "patch_names": [
+        "bottom",
+        "defaultFaces",
+        "inlet",
+        "obstacle",
+        "outlet",
+        "top"
+      ],
+      "patch_types": {
+        "inlet": "patch",
+        "outlet": "patch",
+        "bottom": "symmetryPlane",
+        "top": "symmetryPlane",
+        "obstacle": "patch",
+        "defaultFaces": "empty"
+      },
+      "summary": "2 hex block(s), nominal_cells=4800",
+      "description": "Read-only non-text multi-block/curved geometry mesh definition (Option a)."
+    }
+  ],
+  "registered_prep_ops": []
+}

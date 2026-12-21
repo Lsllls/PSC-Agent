@@ -1,0 +1,126 @@
+{
+  "run_id": "exp1__A1_full_spec__psc_agent__gpt-6-sol__s1__squareBend_3",
+  "case_id": "squareBend/3",
+  "contract_sha256": "c518f34f8d2f5888818af8ee9a08ffbd83a0690378b3f9d5f2bf019c21ad9aaa",
+  "final_verdict": "WARN",
+  "verdict_reasons": [
+    "steady_simple_convergence"
+  ],
+  "amend_requests": [],
+  "checks": [
+    {
+      "check_id": "mesh_quality",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.783311547348,
+      "threshold": 70.0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "positive_cell_volume",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 8.586383804927642e-09,
+      "threshold": 0.0,
+      "unit": "m3",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "field_finiteness_and_shape",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0,
+      "threshold": 0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "required_fields_complete",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 4,
+      "threshold": 4,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "temperature_positivity",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 864.023201159,
+      "threshold": 0.0,
+      "unit": "K",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "density_positivity",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.286995813866,
+      "threshold": 0.0,
+      "unit": "kg/m3",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "mass_open",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 1.3871419568543821e-09,
+      "threshold": 0.001,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "steady_momentum_budget",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 1.206067833556461e-07,
+      "threshold": 0.01,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "steady_energy_budget",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 1.2773862617437186e-09,
+      "threshold": 0.01,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "steady_simple_convergence",
+      "V": "WARN",
+      "E": "VERIFIED",
+      "measured": false,
+      "threshold": true,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": "Reached fixed pseudo-time cap 500; limiter=True"
+    }
+  ],
+  "n_pde_calls": 1,
+  "n_l1_tx": 0,
+  "n_l2_trials": 0,
+  "n_l2_promotions": 0
+}

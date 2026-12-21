@@ -1,0 +1,32 @@
+{
+  "case_id": "forwardStep/5",
+  "slug": "forwardStep_5",
+  "solver": "rhoCentralFoam",
+  "policy": "option_a_readonly_nontext_assets_only",
+  "assets": [
+    {
+      "rel_path": "system/blockMeshDict",
+      "asset_kind": "geometry_mesh",
+      "sha256": "2445c62e72c34c8d0340a0549f264b48c39abd2ab6413f89c048aa483d1fde4e",
+      "patch_names": [
+        "bottom",
+        "defaultFaces",
+        "inlet",
+        "obstacle",
+        "outlet",
+        "top"
+      ],
+      "patch_types": {
+        "inlet": "patch",
+        "outlet": "patch",
+        "bottom": "symmetryPlane",
+        "top": "symmetryPlane",
+        "obstacle": "patch",
+        "defaultFaces": "empty"
+      },
+      "summary": "3 hex block(s), nominal_cells=16128",
+      "description": "Read-only non-text multi-block/curved geometry mesh definition (Option a)."
+    }
+  ],
+  "registered_prep_ops": []
+}

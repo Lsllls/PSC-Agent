@@ -1,0 +1,124 @@
+{
+  "run_id": "exp1__A1_full_spec__psc_agent__gpt-6-sol__s1__counterFlowFlame2D_8",
+  "case_id": "counterFlowFlame2D/8",
+  "contract_sha256": "22f927bb2e937a9daed384b8a5a68ec829c3fc9a64ac9c1d2689c9cfa176b087",
+  "final_verdict": "PASS",
+  "verdict_reasons": [],
+  "amend_requests": [],
+  "checks": [
+    {
+      "check_id": "mesh_quality",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.0,
+      "threshold": 70.0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "positive_cell_volume",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 4.9999999999999104e-11,
+      "threshold": 0.0,
+      "unit": "m3",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "field_finiteness_and_shape",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0,
+      "threshold": 0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "required_fields_complete",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 9,
+      "threshold": 9,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "temperature_positivity",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 292.999877737,
+      "threshold": 0.0,
+      "unit": "K",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "density_positivity",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.147337227414,
+      "threshold": 0.0,
+      "unit": "kg/m3",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "species_normalization",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 1.4512835377900046e-12,
+      "threshold": 1e-05,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "transient_mass_conservation",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 1.058438109762792e-10,
+      "threshold": 0.001,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "peak_courant",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.0490922738782,
+      "threshold": 0.4,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": "source=explicit_prompt"
+    },
+    {
+      "check_id": "pressure_final_residual",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 9.99973649254e-07,
+      "threshold": 1e-06,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    }
+  ],
+  "n_pde_calls": 1,
+  "n_l1_tx": 0,
+  "n_l2_trials": 0,
+  "n_l2_promotions": 0
+}

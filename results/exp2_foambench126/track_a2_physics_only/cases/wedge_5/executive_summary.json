@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS for wedge/5, with all listed checks marked PASS and VERIFIED. No unchecked or unverified checks are present.",
+  "key_metrics_cited": {
+    "mesh_quality": 14.8208012227,
+    "transient_mass_conservation": 1.1241748658184986e-07,
+    "peak_courant": 0.20062424015,
+    "n_pde_calls": 3
+  },
+  "unchecked_items_acknowledged": []
+}

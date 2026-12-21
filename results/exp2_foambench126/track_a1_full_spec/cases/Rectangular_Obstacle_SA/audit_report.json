@@ -1,0 +1,104 @@
+{
+  "run_id": "exp1__A1_full_spec__psc_agent__gpt-6-sol__s1__Rectangular_Obstacle_SA",
+  "case_id": "Rectangular_Obstacle_SA",
+  "contract_sha256": "476adfbb3af7acf2bae6942d1442a7b037f73fe610f020fa05cf08b5051fc8c0",
+  "final_verdict": "WARN",
+  "verdict_reasons": [
+    "peak_courant"
+  ],
+  "amend_requests": [],
+  "checks": [
+    {
+      "check_id": "mesh_quality",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.0,
+      "threshold": 70.0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "positive_cell_volume",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.0003999999999999711,
+      "threshold": 0.0,
+      "unit": "m3",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "field_finiteness_and_shape",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0,
+      "threshold": 0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "required_fields_complete",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 4,
+      "threshold": 4,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "thermal_energy_equation",
+      "V": "N/A",
+      "E": "NOT_APPLICABLE",
+      "measured": null,
+      "threshold": null,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": "Isothermal solver"
+    },
+    {
+      "check_id": "mass_open",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 1.686876007767068e-08,
+      "threshold": 0.001,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "peak_courant",
+      "V": "WARN",
+      "E": "VERIFIED",
+      "measured": 2.63276336053,
+      "threshold": 1.0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": "implicit_solver_advisory (ceil=6.00, step1=2.63276336053, after=1.01137026899)"
+    },
+    {
+      "check_id": "pressure_final_residual",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 9.99144941167e-07,
+      "threshold": 1e-06,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    }
+  ],
+  "n_pde_calls": 2,
+  "n_l1_tx": 2,
+  "n_l2_trials": 0,
+  "n_l2_promotions": 0
+}

@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS with no verdict reasons or amendment requests. All listed checks are marked PASS and VERIFIED, covering mesh and field integrity, positivity, transient mass conservation, and peak Courant.",
+  "key_metrics_cited": {
+    "required_fields_complete_measured": 7,
+    "transient_mass_conservation_measured": 4.517940448220524e-14,
+    "peak_courant_measured": 0.516908280671,
+    "n_pde_calls": 2
+  },
+  "unchecked_items_acknowledged": []
+}

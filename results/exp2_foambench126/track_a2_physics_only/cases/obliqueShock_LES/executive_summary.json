@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all listed checks marked PASS and VERIFIED; no `(UNCHECKED, UNVERIFIED)` items are present. Required fields are complete, and the recorded transient mass-conservation and peak-Courant measurements are within their respective thresholds.",
+  "key_metrics_cited": {
+    "required_fields_complete": 5,
+    "required_fields_threshold": 5,
+    "transient_mass_conservation": 3.292393873361846e-14,
+    "peak_courant": 0.201583543079,
+    "n_pde_calls": 3
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,30 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volScalarField;
+    location "0";
+    object k;
+}
+
+dimensions [0 2 -2 0 0 0 0];
+internalField uniform 368;
+
+boundaryField
+{
+    inlet
+    {
+        type turbulentIntensityKineticEnergyInlet;
+        intensity 0.03;
+        value uniform 368;
+    }
+    outlet
+    {
+        type zeroGradient;
+    }
+    walls
+    {
+        type kqRWallFunction;
+        value uniform 368;
+    }
+}

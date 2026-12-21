@@ -1,0 +1,104 @@
+{
+  "run_id": "exp1__A1_full_spec__psc_agent__gpt-6-sol__s1__pitzDaily_5",
+  "case_id": "pitzDaily/5",
+  "contract_sha256": "add763d6c57c769fea55ecaca6f41938301bd95e4704f8e53db16cee0fd4e728",
+  "final_verdict": "WARN",
+  "verdict_reasons": [
+    "startup_courant"
+  ],
+  "amend_requests": [],
+  "checks": [
+    {
+      "check_id": "mesh_quality",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 5.95044851799,
+      "threshold": 70.0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "positive_cell_volume",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 1.6902025012250295e-10,
+      "threshold": 0.0,
+      "unit": "m3",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "field_finiteness_and_shape",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0,
+      "threshold": 0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "required_fields_complete",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 2,
+      "threshold": 2,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "thermal_energy_equation",
+      "V": "N/A",
+      "E": "NOT_APPLICABLE",
+      "measured": null,
+      "threshold": null,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": "Isothermal solver"
+    },
+    {
+      "check_id": "mass_open",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 1.4625807272220265e-08,
+      "threshold": 0.001,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "startup_courant",
+      "V": "WARN",
+      "E": "VERIFIED",
+      "measured": 14.7147177738,
+      "threshold": 6.0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": "step1_startup_spike (step1=14.7147177738, after=5.00149247803 <= 6.00)"
+    },
+    {
+      "check_id": "pressure_final_residual",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 9.99954141713e-07,
+      "threshold": 1e-06,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    }
+  ],
+  "n_pde_calls": 1,
+  "n_l1_tx": 0,
+  "n_l2_trials": 0,
+  "n_l2_promotions": 0
+}

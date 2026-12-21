@@ -1,0 +1,14 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS; applicable checks are PASS/VERIFIED, while thermal_energy_equation is N/A/NOT_APPLICABLE for the isothermal solver. Reported mass closure, peak Courant, and final pressure residual are within their respective thresholds.",
+  "key_metrics_cited": {
+    "mass_closed_measured": 6.38873702013013e-08,
+    "peak_courant_measured": 0.263109850035,
+    "pressure_final_residual_measured": 9.99990816902e-07,
+    "n_pde_calls": 3,
+    "n_l1_tx": 2,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

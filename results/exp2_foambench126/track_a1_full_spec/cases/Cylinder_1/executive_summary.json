@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked verification record reports PASS, with all applicable checks marked PASS and VERIFIED. Mesh quality, positive cell volume, field finiteness and shape, and required field completeness passed. The mass_open metric was 2.5860912633568492e-08, peak Courant was 0.101512185926, and the final pressure residual was 9.97804220634e-07, each within its recorded threshold. The thermal energy equation check is NOT_APPLICABLE because the solver is isothermal.",
+  "key_metrics_cited": {
+    "mass_open": 2.5860912633568492e-08,
+    "peak_courant": 0.101512185926,
+    "pressure_final_residual": 9.97804220634e-07
+  },
+  "unchecked_items_acknowledged": []
+}

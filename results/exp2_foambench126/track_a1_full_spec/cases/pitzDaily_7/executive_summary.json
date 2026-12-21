@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The verdict is WARN due to the verified startup_courant check: its measured value exceeded the threshold, with the subsequent value at or below the threshold. All other applicable checks passed; the thermal energy equation check was not applicable because the solver is isothermal. No unchecked or unverified checks were reported.",
+  "key_metrics_cited": {
+    "startup_courant_measured": 14.9037927439,
+    "startup_courant_threshold": 6.0,
+    "startup_courant_after": 4.99788141832
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,9 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks passed and were verified, including mesh quality, positive cell volume, field finiteness and shape, required-field completeness, shallow-water volume conservation, and peak Courant. The thermal energy equation check is not applicable because the solver is isothermal; there are no unchecked or unverified checks.",
+  "key_metrics_cited": {
+    "shallow_water_volume_conservation": 5.837107869536993e-10,
+    "peak_courant": 0.26333409956
+  },
+  "unchecked_items_acknowledged": []
+}

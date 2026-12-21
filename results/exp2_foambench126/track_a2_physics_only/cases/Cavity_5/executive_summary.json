@@ -1,0 +1,14 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all applicable checks verified, including mesh quality, positive cell volume, required-field completeness, mass closure, peak Courant, and final pressure residual. The thermal energy equation is NOT_APPLICABLE because the solver is isothermal; no checks are marked UNCHECKED or UNVERIFIED.",
+  "key_metrics_cited": {
+    "mesh_quality_measured": 0.0,
+    "positive_cell_volume_m3": 1.2499999999999954e-07,
+    "required_fields_complete": 5,
+    "mass_closed": 8.26791852647414e-08,
+    "peak_courant": 0.185708928879,
+    "pressure_final_residual": 9.9997566912e-07,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

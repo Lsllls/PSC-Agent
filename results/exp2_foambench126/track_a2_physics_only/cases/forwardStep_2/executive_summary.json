@@ -1,0 +1,9 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS for forwardStep/2, with every listed check marked PASS and VERIFIED. Transient mass conservation measured 5.143169713206247e-07 against a threshold of 0.001, and peak Courant measured 0.325169142356 against a threshold of 1.0; no items are marked (UNCHECKED, UNVERIFIED).",
+  "key_metrics_cited": {
+    "transient_mass_conservation": 5.143169713206247e-07,
+    "peak_courant": 0.325169142356
+  },
+  "unchecked_items_acknowledged": []
+}

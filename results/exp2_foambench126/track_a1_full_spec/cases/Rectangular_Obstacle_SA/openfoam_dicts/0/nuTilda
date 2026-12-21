@@ -1,0 +1,40 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volScalarField;
+    location "0";
+    object nuTilda;
+}
+
+dimensions [0 2 -1 0 0 0 0];
+internalField uniform 1e-6;
+boundaryField
+{
+    inlet
+    {
+        type fixedValue;
+        value uniform 1e-6;
+    }
+    outlet
+    {
+        type zeroGradient;
+    }
+    wall1
+    {
+        type fixedValue;
+        value uniform 0;
+    }
+    wall2
+    {
+        type fixedValue;
+        value uniform 0;
+    }
+    cylinder
+    {
+        type fixedValue;
+        value uniform 0;
+    }
+    defaultFaces { type empty; };
+}
+

@@ -1,0 +1,18 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volScalarField;
+    location "0";
+    object alphat;
+}
+dimensions [1 -1 -1 0 0 0 0];
+internalField uniform 0;
+boundaryField
+{
+    methaneInlet { type calculated; value uniform 0; }
+    airInlet { type calculated; value uniform 0; }
+    lowerSymmetry { type symmetryPlane; }
+    upperSymmetry { type symmetryPlane; }
+    frontAndBack { type empty; }
+}

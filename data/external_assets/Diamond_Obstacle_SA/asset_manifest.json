@@ -1,0 +1,30 @@
+{
+  "case_id": "Diamond_Obstacle_SA",
+  "slug": "Diamond_Obstacle_SA",
+  "solver": "pimpleFoam",
+  "policy": "option_a_readonly_nontext_assets_only",
+  "assets": [
+    {
+      "rel_path": "system/blockMeshDict",
+      "asset_kind": "geometry_mesh",
+      "sha256": "54a6c692acddb2eb3b5e6bef239716f7d822f8ffa89f8dc1da6c4d252a4c1181",
+      "patch_names": [
+        "cylinder",
+        "inlet",
+        "outlet",
+        "wall1",
+        "wall2"
+      ],
+      "patch_types": {
+        "outlet": "patch",
+        "inlet": "patch",
+        "wall1": "wall",
+        "wall2": "wall",
+        "cylinder": "wall"
+      },
+      "summary": "8 hex block(s), nominal_cells=10000",
+      "description": "Read-only non-text multi-block/curved geometry mesh definition (Option a)."
+    }
+  ],
+  "registered_prep_ops": []
+}

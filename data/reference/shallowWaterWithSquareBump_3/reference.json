@@ -1,0 +1,100 @@
+{
+  "case_id": "shallowWaterWithSquareBump/3",
+  "independent": true,
+  "kind": "independently solved numerical benchmark reference",
+  "solver": "shallowWaterFoam",
+  "end_label": "100",
+  "input_digest": "b85d3800b3f3d292fccf9f65c784a157c95b1559feafcd5fd0045c29cb1ae563",
+  "nominal_bounds_m": [
+    [
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      0.1
+    ]
+  ],
+  "steady_converged": false,
+  "archive": "reference.tar.gz",
+  "archive_sha256": "add5d8114a12f6b23b57af9ecfdaaaabe906d64a732d8b424e375b310e6566a2",
+  "selected_prefix": "case/100",
+  "solver_log": "case/logs/shallowWaterFoam-1791829125181953900.log",
+  "commands": [
+    {
+      "argv": [
+        "printenv",
+        "WM_PROJECT_VERSION"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.5160000000032596,
+      "synthetic": false,
+      "log": "case/logs/printenv-1791829122704969100.log"
+    },
+    {
+      "argv": [
+        "blockMesh",
+        "-case",
+        "case"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.6410000000032596,
+      "synthetic": false,
+      "log": "case/logs/blockMesh-1791829123218765600.log"
+    },
+    {
+      "argv": [
+        "setFields",
+        "-case",
+        "case"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.6709999999729916,
+      "synthetic": false,
+      "log": "case/logs/setFields-1791829123852571000.log"
+    },
+    {
+      "argv": [
+        "checkMesh",
+        "-case",
+        "case"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.6570000000065193,
+      "synthetic": false,
+      "log": "case/logs/checkMesh-1791829124528048500.log"
+    },
+    {
+      "argv": [
+        "shallowWaterFoam",
+        "-case",
+        "case"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 6.562000000034459,
+      "synthetic": false,
+      "log": "case/logs/shallowWaterFoam-1791829125181953900.log"
+    }
+  ],
+  "member_sha256": {
+    "case/constant/polyMesh/points": "525cc86f0cb784cd2ad4945b9edaf67d3fcc796891c2a80efb419a922cc30f71",
+    "case/constant/polyMesh/faces": "8cdac1d745ad95a27445ab7bdd503e16e77768000949276774fd6dfef23a826b",
+    "case/constant/polyMesh/owner": "965a5eff4501604404304d5e955478a538ac764e8f3182a2621bd18de2ae7960",
+    "case/constant/polyMesh/neighbour": "6e9f9c7753f2ce9724c6873db68fccbd75252161fd4924d36145ccc06cfcc0a7",
+    "case/100/U": "7e091cf7a5afacb47ec38b94abf9690dd376a4de77b5381ca6b366f060879b84",
+    "case/100/h": "7e6a89fa9495a63815ba17380f3b82f7c3fdade92e0d0ea45f24b19c772853ae",
+    "case/100/hU": "b5d06a2a9f433bbe6a93ae9a1aba81bfa48dd378331bf0ca9c8a75a40a6c2a29"
+  },
+  "derived_field_paths": {},
+  "initial_files": "initial_files.json",
+  "initial_files_sha256": "4ad621095cc35b8bb7cbbc48653a882a1ee6accd39f98187eca411042feb7b04"
+}

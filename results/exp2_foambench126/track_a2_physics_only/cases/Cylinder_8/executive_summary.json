@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "BLOCK",
+  "summary": "The run is BLOCKED because peak_courant measured 11.6132578307 against a threshold of 5.0; the check remained unresolved after L2. Other applicable checks passed, while thermal_energy_equation was not applicable for the isothermal solver.",
+  "key_metrics_cited": {
+    "peak_courant_measured": 11.6132578307,
+    "peak_courant_threshold": 5.0,
+    "n_pde_calls": 5,
+    "n_l2_trials": 4
+  },
+  "unchecked_items_acknowledged": []
+}

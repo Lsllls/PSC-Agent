@@ -1,0 +1,102 @@
+{
+  "run_id": "exp1__A2_physics_only__psc_agent__gpt-6-sol__s1__forwardStep_2",
+  "case_id": "forwardStep/2",
+  "contract_sha256": "50971df1fc050a5dbab0d55a5835bde32c752cef8c4b84f712eb8d39c6473f85",
+  "final_verdict": "PASS",
+  "verdict_reasons": [],
+  "amend_requests": [],
+  "checks": [
+    {
+      "check_id": "mesh_quality",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.0,
+      "threshold": 70.0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "positive_cell_volume",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 1.562499999999938e-05,
+      "threshold": 0.0,
+      "unit": "m3",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "field_finiteness_and_shape",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0,
+      "threshold": 0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "required_fields_complete",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 4,
+      "threshold": 4,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "temperature_positivity",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.786497587636,
+      "threshold": 0.0,
+      "unit": "K",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "density_positivity",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.520884648617,
+      "threshold": 0.0,
+      "unit": "kg/m3",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "transient_mass_conservation",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 5.143169713206247e-07,
+      "threshold": 0.001,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "peak_courant",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.325169142356,
+      "threshold": 1.0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": "source=solver_default"
+    }
+  ],
+  "n_pde_calls": 4,
+  "n_l1_tx": 3,
+  "n_l2_trials": 0,
+  "n_l2_promotions": 0
+}

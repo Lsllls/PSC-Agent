@@ -1,0 +1,32 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volScalarField;
+    location "0";
+    object epsilon;
+}
+
+dimensions [0 2 -3 0 0 0 0];
+internalField uniform 5.18e6;
+
+boundaryField
+{
+    inlet
+    {
+        type turbulentMixingLengthDissipationRateInlet;
+        mixingLength 0.0035;
+        value uniform 5.18e6;
+    }
+    outlet
+    {
+        type inletOutlet;
+        inletValue uniform 5.18e6;
+        value uniform 5.18e6;
+    }
+    walls
+    {
+        type epsilonWallFunction;
+        value uniform 5.18e6;
+    }
+}

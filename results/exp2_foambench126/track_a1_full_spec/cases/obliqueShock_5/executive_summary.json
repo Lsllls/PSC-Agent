@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS for obliqueShock/5, and all listed checks are marked PASS and VERIFIED. No checks are marked unchecked or unverified.",
+  "key_metrics_cited": {
+    "n_pde_calls": 1,
+    "peak_courant": 0.201367480649,
+    "peak_courant_threshold": 0.25
+  },
+  "unchecked_items_acknowledged": []
+}

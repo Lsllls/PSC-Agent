@@ -1,0 +1,15 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS for obliqueShock/10, with all listed checks marked PASS and VERIFIED and no verdict reasons or amendment requests. Peak Courant and transient mass conservation are within their recorded thresholds; no checks are unchecked.",
+  "key_metrics_cited": {
+    "peak_courant": 0.201910867611,
+    "peak_courant_threshold": 0.25,
+    "transient_mass_conservation": 4.929170356986523e-08,
+    "transient_mass_conservation_threshold": 0.001,
+    "n_pde_calls": 1,
+    "n_l1_tx": 0,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

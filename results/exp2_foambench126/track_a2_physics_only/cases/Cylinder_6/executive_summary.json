@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks passed and were verified, including mesh quality, positive cell volume, and field completeness, finiteness, and shape. The open-boundary mass check measured 1.9739998524670457e-10, the peak Courant number was 0.00165851128828, and the final pressure residual of 9.99957763664e-07 was just below its 1e-06 threshold. The thermal energy equation check was not applicable because the solver was isothermal.",
+  "key_metrics_cited": {
+    "mass_open": 1.9739998524670457e-10,
+    "peak_courant": 0.00165851128828,
+    "pressure_final_residual": 9.99957763664e-07,
+    "pressure_final_residual_threshold": 1e-06
+  },
+  "unchecked_items_acknowledged": []
+}

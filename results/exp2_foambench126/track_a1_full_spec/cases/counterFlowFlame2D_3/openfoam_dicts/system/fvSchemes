@@ -1,0 +1,43 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "system";
+    object fvSchemes;
+}
+ddtSchemes
+{
+    default Euler;
+}
+gradSchemes
+{
+    default Gauss linear;
+    grad(U) Gauss linear;
+    grad(p) Gauss linear;
+    grad(T) Gauss linear;
+}
+divSchemes
+{
+    default none;
+    div(phi,U) Gauss linearUpwind grad(U);
+    div(phi,Yi_h) Gauss limitedLinear 1;
+    div(phi,Yi) Gauss limitedLinear 1;
+    div(phi,K) Gauss upwind;
+    div(phi,h) Gauss limitedLinear 1;
+    div(phi,he) Gauss limitedLinear 1;
+    div(phid,p) Gauss upwind;
+    div(((rho*nuEff)*dev2(T(grad(U))))) Gauss linear;
+}
+laplacianSchemes
+{
+    default Gauss linear corrected;
+}
+interpolationSchemes
+{
+    default linear;
+}
+snGradSchemes
+{
+    default corrected;
+}

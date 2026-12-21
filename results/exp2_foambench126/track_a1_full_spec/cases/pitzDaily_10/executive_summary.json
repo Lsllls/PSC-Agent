@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The sole warning was a first-step Courant number of 15.3447262514, above the threshold of 6.25; the post-startup value of 4.98488132237 was below that threshold. All other applicable checks passed, including the final pressure residual of 9.99877192833e-07 against a threshold of 1e-06. The thermal energy equation check was not applicable because the solver is isothermal.",
+  "key_metrics_cited": {
+    "startup_courant": 15.3447262514,
+    "startup_courant_threshold": 6.25,
+    "startup_courant_after": 4.98488132237,
+    "pressure_final_residual": 9.99877192833e-07,
+    "pressure_final_residual_threshold": 1e-06
+  },
+  "unchecked_items_acknowledged": []
+}

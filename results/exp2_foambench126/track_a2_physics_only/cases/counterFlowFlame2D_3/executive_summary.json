@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS; all listed checks are VERIFIED, with no (UNCHECKED, UNVERIFIED) items. Required fields were complete (9 of 9), and peak Courant was 0.24481071695 against a threshold of 5.0.",
+  "key_metrics_cited": {
+    "required_fields_complete_measured": 9,
+    "required_fields_complete_threshold": 9,
+    "peak_courant": 0.24481071695,
+    "peak_courant_threshold": 5.0
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,9 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The locked record reports WARN, driven by peak_courant at 4.4163354303 against a threshold of 1.0, with an implicit-solver advisory. All other applicable checks are VERIFIED/PASS; thermal_energy_equation is NOT_APPLICABLE for the isothermal solver, and no checks are marked (UNCHECKED, UNVERIFIED).",
+  "key_metrics_cited": {
+    "peak_courant": 4.4163354303,
+    "peak_courant_threshold": 1.0
+  },
+  "unchecked_items_acknowledged": []
+}

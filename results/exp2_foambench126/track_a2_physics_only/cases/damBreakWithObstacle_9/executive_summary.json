@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks passed and were verified; the thermal energy equation check was not applicable for the isothermal solver. Required fields were complete (3 of 3), peak Courant was 0.304940672308 against a threshold of 1.0, and the final pressure residual was 9.99700276063e-07 against a threshold of 1e-06.",
+  "key_metrics_cited": {
+    "required_fields_complete": 3,
+    "peak_courant": 0.304940672308,
+    "pressure_final_residual": 9.99700276063e-07
+  },
+  "unchecked_items_acknowledged": []
+}

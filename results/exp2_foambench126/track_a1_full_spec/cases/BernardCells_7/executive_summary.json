@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "Final verdict is WARN, driven by the VERIFIED peak_courant check: measured 1.43870884816 exceeds the threshold of 1.0. All other listed checks are VERIFIED and PASS, including pressure_final_residual at 9.9957370492e-07 against a 1e-06 threshold; no unchecked or unverified items are present.",
+  "key_metrics_cited": {
+    "peak_courant": 1.43870884816,
+    "peak_courant_threshold": 1.0,
+    "pressure_final_residual": 9.9957370492e-07,
+    "pressure_final_residual_threshold": 1e-06
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "BLOCK",
+  "summary": "The locked deterministic verification record reports BLOCK, driven by the verified boussinesq_mass_closed and pressure_final_residual checks, each unresolved after L2. boussinesq_mass_closed measured 0.009662556494559202 against a threshold of 0.001, while pressure_final_residual measured 1.95886907344e-06 against a threshold of 1e-06. All checks have E=VERIFIED; peak_courant is WARN at 1.87897431093, and no checks are marked (UNCHECKED, UNVERIFIED).",
+  "key_metrics_cited": {
+    "boussinesq_mass_closed_measured": 0.009662556494559202,
+    "boussinesq_mass_closed_threshold": 0.001,
+    "pressure_final_residual_measured": 1.95886907344e-06,
+    "pressure_final_residual_threshold": 1e-06,
+    "peak_courant_measured": 1.87897431093
+  },
+  "unchecked_items_acknowledged": []
+}

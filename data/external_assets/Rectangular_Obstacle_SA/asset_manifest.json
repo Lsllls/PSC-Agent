@@ -1,0 +1,30 @@
+{
+  "case_id": "Rectangular_Obstacle_SA",
+  "slug": "Rectangular_Obstacle_SA",
+  "solver": "pimpleFoam",
+  "policy": "option_a_readonly_nontext_assets_only",
+  "assets": [
+    {
+      "rel_path": "system/blockMeshDict",
+      "asset_kind": "geometry_mesh",
+      "sha256": "a8efa37f934bf672b3506994e27615c7c8d4828b7426a44d9dada832e620fb07",
+      "patch_names": [
+        "cylinder",
+        "inlet",
+        "outlet",
+        "wall1",
+        "wall2"
+      ],
+      "patch_types": {
+        "outlet": "patch",
+        "inlet": "patch",
+        "wall1": "wall",
+        "wall2": "wall",
+        "cylinder": "wall"
+      },
+      "summary": "8 hex block(s), nominal_cells=55000",
+      "description": "Read-only non-text multi-block/curved geometry mesh definition (Option a)."
+    }
+  ],
+  "registered_prep_ops": []
+}

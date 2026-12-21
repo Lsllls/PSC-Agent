@@ -1,0 +1,9 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The verified peak Courant number of 1.23959257977 exceeded the threshold of 1.0, triggering the sole warning, an implicit solver advisory. All other applicable checks were verified and passed. The thermal energy equation check was inapplicable because the solver is isothermal.",
+  "key_metrics_cited": {
+    "peak_courant": 1.23959257977,
+    "peak_courant_threshold": 1.0
+  },
+  "unchecked_items_acknowledged": []
+}

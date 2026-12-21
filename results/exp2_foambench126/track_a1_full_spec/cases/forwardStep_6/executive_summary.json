@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All 8 checks are marked PASS and VERIFIED. Required fields are complete (4 of 4); transient mass conservation measured 2.977627845963055e-07 against a threshold of 0.001, and peak Courant measured 0.201396759611 against a threshold of 0.25.",
+  "key_metrics_cited": {
+    "checks_passed": 8,
+    "required_fields_complete": 4,
+    "required_fields_threshold": 4,
+    "transient_mass_conservation": 2.977627845963055e-07,
+    "peak_courant": 0.201396759611,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The final verdict is PASS, and all listed checks are marked PASS and VERIFIED. Peak Courant was 0.216676259228 against a threshold of 5.0, and the final pressure residual was 9.99952760819e-07 against a threshold of 1e-06; no unchecked items are present.",
+  "key_metrics_cited": {
+    "peak_courant": 0.216676259228,
+    "peak_courant_threshold": 5.0,
+    "pressure_final_residual": 9.99952760819e-07,
+    "pressure_final_residual_threshold": 1e-06,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,78 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "system";
+    object fvSolution;
+}
+
+solvers
+{
+    rho
+    {
+        solver diagonal;
+    }
+    rhoFinal
+    {
+        solver diagonal;
+    }
+    p
+    {
+        solver GAMG;
+        smoother GaussSeidel;
+        tolerance 1e-07;
+        relTol 0;
+    }
+    pFinal
+    {
+        solver GAMG;
+        smoother GaussSeidel;
+        tolerance 1e-06;
+        relTol 0;
+    }
+    "(U|h|k|epsilon|nuTilda)"
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-09;
+        relTol 0.01;
+    }
+    "(U|h|k|epsilon|nuTilda)Final"
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-09;
+        relTol 0;
+    }
+    Yi
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-09;
+        relTol 0;
+    }
+    YiFinal
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-09;
+        relTol 0;
+    }
+    "(CH4|O2|N2|CO2|H2O)(Final)?"
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-09;
+        relTol 0;
+    }
+}
+
+PIMPLE
+{
+    momentumPredictor yes;
+    transonic no;
+    nOuterCorrectors 2;
+    nCorrectors 2;
+    nNonOrthogonalCorrectors 0;
+}

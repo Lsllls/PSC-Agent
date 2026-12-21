@@ -1,0 +1,16 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked verification record reports PASS for case counterFlowFlame2D_KE; every listed check is marked V=PASS and E=VERIFIED. Required fields are complete at 12, species normalization is 1.5702994460298214e-12, transient mass-conservation error is 4.146206564026303e-09, peak Courant is 0.00671814414581, and final pressure residual is 9.99978623044e-07. Execution used 3 PDE calls, 2 L1 transactions, 0 L2 trials, and 0 L2 promotions.",
+  "key_metrics_cited": {
+    "required_fields_complete": 12,
+    "species_normalization": 1.5702994460298214e-12,
+    "transient_mass_conservation": 4.146206564026303e-09,
+    "peak_courant": 0.00671814414581,
+    "pressure_final_residual": 9.99978623044e-07,
+    "n_pde_calls": 3,
+    "n_l1_tx": 2,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,115 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "system";
+    object fvSolution;
+}
+solvers
+{
+    rho
+    {
+        solver diagonal;
+    }
+    rhoFinal
+    {
+        solver diagonal;
+    }
+    p
+    {
+        solver GAMG;
+        tolerance 1e-07;
+        relTol 0.05;
+        smoother DICGaussSeidel;
+        nCellsInCoarsestLevel 20;
+        agglomerator faceAreaPair;
+        mergeLevels 1;
+    }
+    pFinal
+    {
+        solver GAMG;
+        tolerance 1e-06;
+        relTol 0;
+        smoother DICGaussSeidel;
+        nCellsInCoarsestLevel 20;
+        agglomerator faceAreaPair;
+        mergeLevels 1;
+    }
+    "(U|h|k|epsilon|nuTilda)"
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-08;
+        relTol 0.1;
+    }
+    "(U|h|k|epsilon|nuTilda)Final"
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-08;
+        relTol 0;
+    }
+    he
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-08;
+        relTol 0.1;
+    }
+    heFinal
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-08;
+        relTol 0;
+    }
+    T
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-08;
+        relTol 0.1;
+    }
+    TFinal
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-08;
+        relTol 0;
+    }
+    Yi
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-09;
+        relTol 0.05;
+    }
+    YiFinal
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-09;
+        relTol 0;
+    }
+    "(CH4|O2|N2|CO2|H2O|Ydefault)"
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-09;
+        relTol 0.05;
+    }
+    "(CH4|O2|N2|CO2|H2O|Ydefault)Final"
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-09;
+        relTol 0;
+    }
+}
+PIMPLE
+{
+    nOuterCorrectors 1;
+    nCorrectors 2;
+    nNonOrthogonalCorrectors 0;
+}

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "psc-agent"
+version = "1.0.0"
+description = "PSC-Agent: Physical Simulation Contract-governed neuro-symbolic dual-loop multi-agent framework for trustworthy end-to-end CFD (orthogonal permission projection, zero template leakage)."
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = [
+    "pydantic>=1.10,<3",
+    "numpy>=1.26,<3",
+    "scipy>=1.11,<2",
+    "requests>=2.31,<3",
+    "PyYAML>=6.0,<7",
+    "psutil>=5.9,<7",
+    "matplotlib>=3.8,<4",
+]
+
+[project.optional-dependencies]
+sdk = [
+    "google-genai>=3.5.0",
+]
+test = [
+    "pytest>=8,<10",
+]
+
+[project.scripts]
+psc-agent = "psc_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"

@@ -1,0 +1,125 @@
+# PSC-Agent Default Configuration
+# API credentials are NEVER stored in this file: resolved from `OPENAI_API_KEY` (or `GEMINI_API_KEY`)
+# environment variables. Override any parameter via environment variables:
+#   OPENAI_API_KEY, GEMINI_API_KEY, PSC_LLM_PROVIDER, PSC_LLM_MODEL, PSC_LLM_BASE_URL,
+#   PSC_LLM_REASONING_EFFORT, PSC_LLM_THINKING_LEVEL
+
+project_root: "."
+data_dir: "data"
+runs_dir: "runs"
+prompt_language: "en"   # "en" or "zh" (both exist in data/prompts/track_a1/a2 JSONL)
+
+llm:
+  display_name: "GPT-6 Sol"
+  # Supported providers: "openai_responses" | "openai_compatible" | "gemini_native" | "mock"
+  provider: "openai_responses"
+  model: "gpt-6-sol"
+  base_url: "https://api.openai.com/v1"
+  api_key_env: "OPENAI_API_KEY"
+  api_key_toml_fallback: null
+  use_env_proxy: true
+  reasoning_effort: "high"
+  thinking_level: "high"         # Used only when provider == "gemini_native"
+  store_interactions: false      # Stateless per-call evaluation hygiene (zero cross-case context)
+  stream_responses: true         # SSE streaming keeps long reasoning connections alive via keepalive
+  strict_model_identity: true    # Fail closed if endpoint substitutes a different model ID
+  seed: null
+  max_output_tokens: 65536
+  timeout_s: 900.0               # Generous timeout for deep reasoning
+  max_retries: 20                # Retry transient API disconnects / timeouts (4xx fail fast)
+  retry_backoff_s: 3.0
+  price_input_per_1m_usd: 0.0
+  price_cached_input_per_1m_usd: 0.0
+  price_output_per_1m_usd: 0.0
+  price_reasoning_per_1m_usd: 0.0
+  strict_json_schema: true
+  enable_dual_pass_contract_check: true
+  enable_readonly_terminal_review: true
+
+openfoam:
+  runtime: "wsl"                 # "wsl" (Windows -> WSL2) or "native" (Linux)
+  wsl_distribution: "Ubuntu-22.04"
+  bashrc: "/opt/openfoam10/etc/bashrc"
+  distribution: "foundation"
+  version: "10"
+  steady_audit_binary: "steadyBudgetAudit"
+  allow_real_execution: true
+  write_precision: 12            # Avoid 6-digit ASCII truncation during fidelity evaluation
+  command_prefix: []
+  # Registered read-only preprocessing tools allowed in PatchOp DSL
+  allowed_tools:
+    - "blockMesh"
+    - "topoSet"
+    - "subsetMesh"
+    - "refineMesh"
+    - "renumberMesh"
+    - "setFields"
+    - "createPatch"
+    - "checkMesh"
+
+execution:
+  max_workers: 8
+  pin_cpus: false
+  telemetry_interval_s: 5.0
+  reuse_prebuilt_mesh: false     # Uniform policy across all methods and tracks
+  use_external_assets: true      # Read-only non-text geometry & chemistry assets only
+  seeds: [1]                     # e.g. [1, 2, 3] for multi-run stochasticity evaluation
+
+budget:
+  # No wall-clock / solver timeout limits (null = unlimited; bounded only by call/iteration counts).
+  max_wall_seconds_per_case: null
+  max_subprocess_timeout_s: null
+  max_pde_calls: 12
+  max_mesh_runs: 14
+  max_l1_transactions: 6
+  max_l2_trials: 4
+  max_cells: 2000000
+  max_synthesis_attempts: 2
+
+thresholds:
+  # CheckMesh limits
+  max_non_orthogonality_block: 85.0
+  max_non_orthogonality_warn: 70.0
+  max_skewness_block: 20.0
+  max_skewness_warn: 4.0
+  # Conservation limits (100% 8-solver coverage)
+  mass_open_rel_tol: 1.0e-3
+  mass_closed_rel_tol: 1.0e-3
+  mass_transient_rel_tol: 1.0e-3
+  volume_alpha_rel_tol: 1.0e-3
+  volume_shallow_rel_tol: 1.0e-3
+  species_sum_tol: 1.0e-5
+  steady_momentum_rel_tol: 1.0e-2
+  steady_energy_rel_tol: 1.0e-2
+  # Three-tier physical boundedness for phase fraction alpha and species mass fraction Y_i
+  boundedness_fp_tol: 1.0e-4     # |overshoot| <= 1e-4 -> PASS (MULES algebraic/FP roundoff)
+  boundedness_hard_tol: 1.0e-2   # 1e-4 < |overshoot| <= 1e-2 -> L2 TRIGGER; > 1e-2 -> hard BLOCK
+  # Stability & convergence limits (solver-regime-aware + OpenFOAM adaptive lag tolerance)
+  courant_explicit_default: 1.0
+  courant_implicit_default: 5.0  # Implicit PISO/PIMPLE/buoyant ceiling (1.0 < Co <= 5.0 -> non-blocking WARN)
+  courant_implicit_warn: 1.0
+  adaptive_co_lag_factor: 1.25   # Tolerates OpenFOAM 1-step flux lag when adjustTimeStep == yes
+  courant_safety_target: 0.8
+  pressure_final_res_tol: 1.0e-6
+  # Lexicographic non-degrading promotion factor (gamma = 0.85)
+  promotion_gamma: 0.85
+  # Reference field fidelity
+  nmse_pass_threshold: 0.1
+  exact_mesh_vertex_tol_m: 1.0e-9
+  # Authorized DEFAULT numerical domain A
+  dt_min_scale: 0.01
+  dt_max_scale: 2.0
+  dt_shrink_factors: [0.5, 0.25, 0.125, 0.05, 0.02, 0.01]
+  pfinal_tol_min: 1.0e-9
+  pfinal_tol_max: 1.0e-4
+  steady_endtime_max_factor: 4.0
+  relax_min: 0.05
+  relax_max: 1.0
+  mesh_scale_min: 0.5
+  mesh_scale_max: 3.0
+
+rag:
+  enabled: true
+  corpus_dir: "data/rag_corpus"
+  top_k: 4
+  enforce_zero_leakage: true

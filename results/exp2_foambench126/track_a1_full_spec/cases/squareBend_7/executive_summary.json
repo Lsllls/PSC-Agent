@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All checks for squareBend/7 passed with verified evidence. The open-boundary mass balance and the steady momentum and energy budgets met their thresholds. The steady SIMPLE convergence check passed with the limiter active.",
+  "key_metrics_cited": {
+    "mass_open": 4.6123957023841624e-06,
+    "steady_momentum_budget": 3.294454109061238e-05,
+    "steady_energy_budget": 1.66751220847757e-05
+  },
+  "unchecked_items_acknowledged": []
+}

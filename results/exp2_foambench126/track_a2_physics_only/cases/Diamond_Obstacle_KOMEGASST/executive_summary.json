@@ -1,0 +1,15 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The locked record reports WARN, driven by mesh_quality measured at 4.13726478495 against a threshold of 4.0 and peak_courant measured at 1.02583137139 against a threshold of 1.0; both checks are VERIFIED WARN. All other applicable checks are VERIFIED PASS, thermal_energy_equation is NOT_APPLICABLE for the isothermal solver, and no checks are marked UNCHECKED or UNVERIFIED.",
+  "key_metrics_cited": {
+    "mesh_quality_measured": 4.13726478495,
+    "mesh_quality_threshold": 4.0,
+    "peak_courant_measured": 1.02583137139,
+    "peak_courant_threshold": 1.0,
+    "n_pde_calls": 4,
+    "n_l1_tx": 4,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

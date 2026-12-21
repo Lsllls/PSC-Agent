@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks passed verification for damBreakWithObstacle/6. The peak Courant number was 0.527994118555, above the nominal limit of 0.5 and within the adaptive-lag limit of 0.625. The final pressure residual was 9.93801179015e-07, below its threshold of 1e-06. The thermal energy equation check was inapplicable because the solver is isothermal.",
+  "key_metrics_cited": {
+    "peak_courant": 0.527994118555,
+    "nominal_maxCo": 0.5,
+    "peak_courant_threshold": 0.625,
+    "pressure_final_residual": 9.93801179015e-07,
+    "pressure_final_residual_threshold": 1e-06
+  },
+  "unchecked_items_acknowledged": []
+}

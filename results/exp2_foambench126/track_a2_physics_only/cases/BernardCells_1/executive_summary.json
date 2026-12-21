@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The verified peak Courant number of 3.24879014371 was the sole reason for WARN: it exceeded the threshold of 1.0 but remained below the implicit-solver advisory ceiling of 5.00. All other checks were verified and passed, including Boussinesq mass closure (8.81807346257973e-05) and the final pressure residual (9.95761271278e-07).",
+  "key_metrics_cited": {
+    "peak_courant": 3.24879014371,
+    "peak_courant_threshold": 1.0,
+    "implicit_solver_advisory_ceiling": 5.0,
+    "boussinesq_mass_closed": 8.81807346257973e-05,
+    "pressure_final_residual": 9.95761271278e-07
+  },
+  "unchecked_items_acknowledged": []
+}

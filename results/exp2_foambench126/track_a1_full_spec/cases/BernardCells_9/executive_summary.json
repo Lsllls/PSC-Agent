@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The run verdict is WARN because peak_courant measured 1.89728374961 against a threshold of 1.0, with an implicit-solver advisory. All other checks passed and are verified, including pressure_final_residual.",
+  "key_metrics_cited": {
+    "peak_courant": 1.89728374961,
+    "peak_courant_threshold": 1.0,
+    "pressure_final_residual": 9.99694919223e-07,
+    "n_pde_calls": 3
+  },
+  "unchecked_items_acknowledged": []
+}

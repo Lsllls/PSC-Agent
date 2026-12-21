@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all listed checks marked PASS and VERIFIED. No (UNCHECKED, UNVERIFIED) items are present; peak Courant is 0.202153954783 against a threshold of 0.25, and the run used 1 PDE call.",
+  "key_metrics_cited": {
+    "peak_courant": 0.202153954783,
+    "peak_courant_threshold": 0.25,
+    "n_pde_calls": 1,
+    "transient_mass_conservation": 5.1263762046777075e-08
+  },
+  "unchecked_items_acknowledged": []
+}

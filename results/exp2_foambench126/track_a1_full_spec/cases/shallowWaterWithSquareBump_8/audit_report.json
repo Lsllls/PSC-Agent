@@ -1,0 +1,91 @@
+{
+  "run_id": "exp1__A1_full_spec__psc_agent__gpt-6-sol__s1__shallowWaterWithSquareBump_8",
+  "case_id": "shallowWaterWithSquareBump/8",
+  "contract_sha256": "3ea94431dc0c5fbfdd34dadef6f5406a1e07b5ccd9cfb7dbd1b3b73d52c000cf",
+  "final_verdict": "PASS",
+  "verdict_reasons": [],
+  "amend_requests": [],
+  "checks": [
+    {
+      "check_id": "mesh_quality",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.0,
+      "threshold": 70.0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "positive_cell_volume",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.00012499999999999951,
+      "threshold": 0.0,
+      "unit": "m3",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "field_finiteness_and_shape",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0,
+      "threshold": 0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "required_fields_complete",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 2,
+      "threshold": 2,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "thermal_energy_equation",
+      "V": "N/A",
+      "E": "NOT_APPLICABLE",
+      "measured": null,
+      "threshold": null,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": "Isothermal solver"
+    },
+    {
+      "check_id": "shallow_water_volume_conservation",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 4.0262099210153224e-10,
+      "threshold": 0.001,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "peak_courant",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.682914051331,
+      "threshold": 1.0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": "source=solver_default"
+    }
+  ],
+  "n_pde_calls": 2,
+  "n_l1_tx": 1,
+  "n_l2_trials": 0,
+  "n_l2_promotions": 0
+}

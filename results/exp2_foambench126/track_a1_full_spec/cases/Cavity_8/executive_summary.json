@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable mesh, field, and solver checks passed verification. The mass closure check measured 2.662317883707766e-07 against a threshold of 0.001, and the peak Courant number was 0.47523801158 against a threshold of 5.0. The final pressure residual was 9.99301158734e-07, just below its threshold of 1e-06. The thermal energy equation check was inapplicable because the solver is isothermal.",
+  "key_metrics_cited": {
+    "mass_closed": 2.662317883707766e-07,
+    "mass_closed_threshold": 0.001,
+    "peak_courant": 0.47523801158,
+    "peak_courant_threshold": 5.0,
+    "pressure_final_residual": 9.99301158734e-07,
+    "pressure_final_residual_threshold": 1e-06
+  },
+  "unchecked_items_acknowledged": []
+}

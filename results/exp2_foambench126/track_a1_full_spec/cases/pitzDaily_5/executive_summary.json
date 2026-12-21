@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "Overall verdict is WARN, driven by the verified startup_courant check: its step-1 measured value was 14.7147177738 against a threshold of 6.0, while the reported post-startup value was 5.00149247803. Mesh quality, positive cell volume, field finiteness and shape, required-field completeness, mass-open, and final pressure residual checks passed. The thermal energy equation was not applicable because the solver is isothermal; no checks were marked (UNCHECKED, UNVERIFIED).",
+  "key_metrics_cited": {
+    "startup_courant": 14.7147177738,
+    "startup_courant_threshold": 6.0,
+    "courant_after_startup": 5.00149247803,
+    "mesh_quality": 5.95044851799,
+    "mass_open": 1.4625807272220265e-08,
+    "pressure_final_residual": 9.99954141713e-07
+  },
+  "unchecked_items_acknowledged": []
+}

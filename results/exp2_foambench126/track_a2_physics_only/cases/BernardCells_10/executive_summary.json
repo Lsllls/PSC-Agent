@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All recorded checks passed and were verified, including mesh quality, field completeness, and positivity of cell volume, temperature, and density. The Boussinesq mass-closure metric (0.00028520037445927505) and peak Courant number (0.206504571884) were within their limits. The final pressure residual of 9.99874627105e-07 was just below its threshold of 1e-06.",
+  "key_metrics_cited": {
+    "boussinesq_mass_closed": 0.00028520037445927505,
+    "peak_courant": 0.206504571884,
+    "pressure_final_residual": 9.99874627105e-07,
+    "pressure_final_residual_threshold": 1e-06
+  },
+  "unchecked_items_acknowledged": []
+}

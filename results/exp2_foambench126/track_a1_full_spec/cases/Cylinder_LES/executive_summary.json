@@ -1,0 +1,14 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked verification record reports PASS for Cylinder_LES, with all applicable checks verified and no verdict reasons or amendment requests. Mesh quality measured 22.1457266653 against a 70.0 threshold, positive cell volume was 0.0047216855886153515 m3, and all four required fields were complete. Mass open, peak Courant, and final pressure residual were recorded as PASS; the thermal energy equation was not applicable for the isothermal solver.",
+  "key_metrics_cited": {
+    "n_pde_calls": 1,
+    "mesh_quality": 22.1457266653,
+    "positive_cell_volume": 0.0047216855886153515,
+    "required_fields_complete": 4,
+    "mass_open": 8.10110001303599e-09,
+    "peak_courant": 0.161100676759,
+    "pressure_final_residual": 9.9951409762e-07
+  },
+  "unchecked_items_acknowledged": []
+}

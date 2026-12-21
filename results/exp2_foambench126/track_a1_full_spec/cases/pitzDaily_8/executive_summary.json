@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The reported verdict is WARN because startup_courant measured 22.9693011934 against a threshold of 6.25; the note reports a later value of 5.56643551075, at or below that threshold. Other applicable checks are reported as PASS, and thermal_energy_equation is NOT_APPLICABLE for the isothermal solver.",
+  "key_metrics_cited": {
+    "startup_courant_measured": 22.9693011934,
+    "startup_courant_threshold": 6.25,
+    "startup_courant_after": 5.56643551075,
+    "pressure_final_residual": 9.99901795433e-07
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks were verified and passed. The final pressure residual of 9.96676404742e-07 was just below its threshold of 1e-06, while the open-boundary mass balance and peak Courant number were well within their limits. The thermal energy equation check was not applicable because the solver is isothermal.",
+  "key_metrics_cited": {
+    "pressure_final_residual": 9.96676404742e-07,
+    "pressure_final_residual_threshold": 1e-06,
+    "mass_open": 1.1297452517933239e-07,
+    "peak_courant": 0.195146535367
+  },
+  "unchecked_items_acknowledged": []
+}

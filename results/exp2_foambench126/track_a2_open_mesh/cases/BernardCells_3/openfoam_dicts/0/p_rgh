@@ -1,0 +1,38 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    object      p_rgh;
+}
+
+dimensions      [1 -1 -2 0 0 0 0];
+internalField   uniform 100000;
+
+boundaryField
+{
+    lowerWall
+    {
+        type fixedFluxPressure;
+        value uniform 100000;
+    }
+    upperWall
+    {
+        type fixedFluxPressure;
+        value uniform 100000;
+    }
+    leftWall
+    {
+        type fixedFluxPressure;
+        value uniform 100000;
+    }
+    rightWall
+    {
+        type fixedFluxPressure;
+        value uniform 100000;
+    }
+    frontAndBack
+    {
+        type empty;
+    }
+}

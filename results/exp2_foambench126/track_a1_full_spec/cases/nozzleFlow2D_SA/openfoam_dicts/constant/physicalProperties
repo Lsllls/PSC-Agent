@@ -1,0 +1,26 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "constant";
+    object physicalProperties;
+}
+
+phases (fuel air);
+
+fuel
+{
+    viscosityModel constant;
+    rho 840;
+    nu 5.5e-06;
+}
+
+air
+{
+    viscosityModel constant;
+    rho 1.2;
+    nu 1.5e-05;
+}
+
+sigma 0.0261;

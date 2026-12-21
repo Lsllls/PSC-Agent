@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with no verdict reasons or amendment requests. All applicable checks are VERIFIED and PASS; thermal_energy_equation is NOT_APPLICABLE for the isothermal solver, and the run recorded 2 PDE calls.",
+  "key_metrics_cited": {
+    "peak_courant": 0.153338374175,
+    "vof_phase_volume_conservation": 1.1194419107396885e-06,
+    "pressure_final_residual": 9.97702192679e-07,
+    "n_pde_calls": 2
+  },
+  "unchecked_items_acknowledged": []
+}

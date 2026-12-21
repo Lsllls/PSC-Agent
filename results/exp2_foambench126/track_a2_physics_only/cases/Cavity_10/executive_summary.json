@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all applicable checks passing and verified; the thermal energy equation is not applicable for the isothermal solver. Mass closure measured 6.213492962160257e-08 against a threshold of 0.001, and the final pressure residual measured 9.99964913969e-07 against a threshold of 1e-06.",
+  "key_metrics_cited": {
+    "mass_closed": 6.213492962160257e-08,
+    "pressure_final_residual": 9.99964913969e-07,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

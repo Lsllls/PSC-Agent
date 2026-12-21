@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, and all listed checks are marked PASS/VERIFIED. The peak Courant check is noted as within the adaptive lag allowance; no (UNCHECKED, UNVERIFIED) items are present.",
+  "key_metrics_cited": {
+    "transient_mass_conservation_measured": 5.671055886893397e-08,
+    "peak_courant_measured": 0.201623290127,
+    "n_pde_calls": 2,
+    "n_l1_tx": 2
+  },
+  "unchecked_items_acknowledged": []
+}

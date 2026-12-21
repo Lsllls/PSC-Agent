@@ -1,0 +1,115 @@
+{
+  "run_id": "exp1__A1_full_spec__psc_agent__gpt-6-sol__s1__wedge_1",
+  "case_id": "wedge/1",
+  "contract_sha256": "0233021d89988a8ae4e27e9c1798cd68beb019dba71868629663b79185a8e82e",
+  "final_verdict": "BLOCK",
+  "verdict_reasons": [
+    "transient_mass_conservation"
+  ],
+  "amend_requests": [
+    {
+      "case_id": "wedge/1",
+      "contract_digest": "0233021d89988a8ae4e27e9c1798cd68beb019dba71868629663b79185a8e82e",
+      "locked_field": "control.deltaT",
+      "current_value": 0.0001,
+      "reason": "Triggered ['transient_mass_conservation'] cannot be reduced because control.deltaT is locked or at lower bound.",
+      "suggested_action": "Unlock or lower control.deltaT minimum bound.",
+      "suggested_interval": "",
+      "requires_human_approval": true
+    }
+  ],
+  "checks": [
+    {
+      "check_id": "mesh_quality",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 14.8208012227,
+      "threshold": 70.0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "positive_cell_volume",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 6.785565169635025e-08,
+      "threshold": 0.0,
+      "unit": "m3",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "field_finiteness_and_shape",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0,
+      "threshold": 0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "required_fields_complete",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 4,
+      "threshold": 4,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "temperature_positivity",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.999899168804,
+      "threshold": 0.0,
+      "unit": "K",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "density_positivity",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.999788199456,
+      "threshold": 0.0,
+      "unit": "kg/m3",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "transient_mass_conservation",
+      "V": "BLOCK",
+      "E": "VERIFIED",
+      "measured": 0.00221531298298013,
+      "threshold": 0.001,
+      "unit": "",
+      "tunable": true,
+      "exceedance_ratio": 2.215313,
+      "note": " [unresolved after L2]"
+    },
+    {
+      "check_id": "peak_courant",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0.205893074422,
+      "threshold": 1.0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": "source=solver_default"
+    }
+  ],
+  "n_pde_calls": 1,
+  "n_l1_tx": 0,
+  "n_l2_trials": 0,
+  "n_l2_promotions": 0
+}

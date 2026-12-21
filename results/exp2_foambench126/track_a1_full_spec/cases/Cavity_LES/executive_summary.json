@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks passed and were verified. The thermal energy equation check was not applicable because this is an isothermal solver.",
+  "key_metrics_cited": {
+    "mass_closed": 1.1563655431129259e-07,
+    "peak_courant": 0.259709892457,
+    "pressure_final_residual": 9.99975067195e-07,
+    "n_pde_calls": 2
+  },
+  "unchecked_items_acknowledged": []
+}

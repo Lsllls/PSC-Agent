@@ -1,0 +1,22 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volScalarField;
+    location "0";
+    object k;
+}
+
+dimensions [0 2 -2 0 0 0 0];
+internalField uniform 0.00015;
+
+boundaryField
+{
+    left         { type fixedValue; value uniform 0.00015; }
+    right        { type zeroGradient; }
+    down         { type fixedValue; value uniform 0; }
+    up           { type fixedValue; value uniform 0; }
+    cylinder     { type fixedValue; value uniform 0; }
+    defaultFaces { type empty; }
+    empty        { type empty; }
+}

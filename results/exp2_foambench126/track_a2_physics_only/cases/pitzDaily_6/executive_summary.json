@@ -1,0 +1,9 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The run is WARN because peak_courant measured 2.15028174713 against a threshold of 1.0; the record notes an implicit-solver advisory. All other applicable verified checks passed, while thermal_energy_equation was not applicable for the isothermal solver.",
+  "key_metrics_cited": {
+    "peak_courant_measured": 2.15028174713,
+    "peak_courant_threshold": 1.0
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "BLOCK",
+  "summary": "The run is BLOCK because the verified boussinesq_mass_closed and peak_courant checks exceed their thresholds and remain unresolved after L2. All other listed checks pass, and no checks are marked (UNCHECKED, UNVERIFIED).",
+  "key_metrics_cited": {
+    "boussinesq_mass_closed_measured": 0.003840319296016641,
+    "boussinesq_mass_closed_threshold": 0.001,
+    "peak_courant_measured": 7.57983837107,
+    "peak_courant_threshold": 5.0,
+    "n_l2_trials": 4,
+    "n_l2_promotions": 1
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,14 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks for nozzleFlow2D_SA were verified and passed, including mesh quality, field integrity, phase-volume conservation, and Courant limits. The final pressure residual of 9.99935543179e-07 was just below the threshold of 1e-06. The thermal energy equation was not applicable because the solver is isothermal.",
+  "key_metrics_cited": {
+    "mesh_quality": 46.4756790804,
+    "alpha_boundedness": 2.613707722791e-05,
+    "vof_phase_volume_conservation": 0.00013734957674924197,
+    "peak_courant": 0.397160160684,
+    "alpha_courant": 0.21892075231,
+    "pressure_final_residual": 9.99935543179e-07,
+    "pressure_final_residual_threshold": 1e-06
+  },
+  "unchecked_items_acknowledged": []
+}

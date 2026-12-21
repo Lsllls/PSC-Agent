@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The final verdict is WARN, driven by peak_courant measured at 2.63276336053 against a threshold of 1.0; the record notes an implicit-solver advisory. Other applicable checks are PASS/VERIFIED, while thermal_energy_equation is NOT_APPLICABLE for the isothermal solver. The run reports 2 PDE calls, 2 L1 transactions, 0 L2 trials, and 0 L2 promotions.",
+  "key_metrics_cited": {
+    "peak_courant_measured": 2.63276336053,
+    "peak_courant_threshold": 1.0,
+    "n_pde_calls": 2,
+    "n_l1_tx": 2,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

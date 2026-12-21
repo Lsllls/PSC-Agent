@@ -1,0 +1,44 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "system";
+    object controlDict;
+}
+
+application pimpleFoam;
+startFrom startTime;
+startTime 0;
+stopAt endTime;
+endTime 0.3;
+deltaT 0.00002;
+adjustTimeStep false;
+writeControl runTime;
+writeInterval 0.01;
+purgeWrite 0;
+writeFormat ascii;
+writePrecision 12;
+writeCompression off;
+timeFormat general;
+timePrecision 12;
+runTimeModifiable true;
+functions
+{
+    readNuTilda
+    {
+        type readFields;
+        libs ("libfieldFunctionObjects.so");
+        fields (nuTilda);
+    }
+    writeNuTilda
+    {
+        type writeObjects;
+        libs ("libutilityFunctionObjects.so");
+        objects (nuTilda);
+        writeControl writeTime;
+        writeInterval 1;
+        writeOption anyWrite;
+    }
+}
+

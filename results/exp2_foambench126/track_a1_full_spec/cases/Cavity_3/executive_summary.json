@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked verification record reports PASS for case Cavity/3, with all applicable checks marked PASS and VERIFIED. The thermal_energy_equation check was NOT_APPLICABLE because the solver is isothermal, and no unchecked or unverified items are present.",
+  "key_metrics_cited": {
+    "n_pde_calls": 1,
+    "n_l1_tx": 0,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0,
+    "peak_courant_measured": 0.783691373836,
+    "pressure_final_residual_measured": 9.99747324374e-07
+  },
+  "unchecked_items_acknowledged": []
+}

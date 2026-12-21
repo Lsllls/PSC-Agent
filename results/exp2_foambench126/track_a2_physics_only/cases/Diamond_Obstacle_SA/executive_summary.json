@@ -1,0 +1,9 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The locked record reports WARN due to mesh_quality: measured maximum skewness of 4.13726478495 exceeds the 4.0 warn limit. All other applicable checks are PASS; thermal_energy_equation is NOT_APPLICABLE for the isothermal solver. No checks are marked (UNCHECKED, UNVERIFIED).",
+  "key_metrics_cited": {
+    "mesh_quality_measured": 4.13726478495,
+    "mesh_quality_threshold": 4.0
+  },
+  "unchecked_items_acknowledged": []
+}

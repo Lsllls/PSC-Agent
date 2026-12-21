@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks passed verification. The peak Courant number was 0.516202068814, above the nominal limit of 0.5 and within the adaptive-lag threshold of 0.6. The final pressure residual was 9.95426478308e-07, below its threshold of 1e-06. The thermal energy equation check was inapplicable because the solver is isothermal.",
+  "key_metrics_cited": {
+    "peak_courant": 0.516202068814,
+    "peak_courant_nominal_limit": 0.5,
+    "peak_courant_threshold": 0.6,
+    "pressure_final_residual": 9.95426478308e-07,
+    "pressure_final_residual_threshold": 1e-06
+  },
+  "unchecked_items_acknowledged": []
+}

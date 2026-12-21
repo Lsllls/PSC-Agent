@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all 10 listed checks marked PASS and VERIFIED. The run used 1 PDE call; mass_open was 3.941610639837058e-05, and the steady momentum and energy budget measurements were 0.0007362667597302557 and 0.0004074309454369901, respectively.",
+  "key_metrics_cited": {
+    "checks_passed": 10,
+    "n_pde_calls": 1,
+    "mass_open": 3.941610639837058e-05,
+    "steady_momentum_budget": 0.0007362667597302557,
+    "steady_energy_budget": 0.0004074309454369901
+  },
+  "unchecked_items_acknowledged": []
+}

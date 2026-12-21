@@ -1,0 +1,9 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks passed and were verified, including mesh quality, positive cell volume, and field completeness, finiteness, and shape. The shallow-water volume conservation metric was 1.7679704000708035e-09, below its threshold of 0.001, and the peak Courant number was 0.339596729577, below its threshold of 1.0. The thermal energy equation check was not applicable because the solver is isothermal.",
+  "key_metrics_cited": {
+    "shallow_water_volume_conservation": 1.7679704000708035e-09,
+    "peak_courant": 0.339596729577
+  },
+  "unchecked_items_acknowledged": []
+}

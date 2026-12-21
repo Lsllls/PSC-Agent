@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all applicable checks verified; thermal_energy_equation is not applicable for the isothermal solver. Required fields are complete (3 of 3), VOF phase-volume conservation measured 6.121636460796931e-07, peak Courant measured 0.511393878548, and final pressure residual measured 9.85015274722e-07; no checks are marked (UNCHECKED, UNVERIFIED).",
+  "key_metrics_cited": {
+    "required_fields_complete": 3,
+    "vof_phase_volume_conservation": 6.121636460796931e-07,
+    "peak_courant": 0.511393878548,
+    "pressure_final_residual": 9.85015274722e-07
+  },
+  "unchecked_items_acknowledged": []
+}

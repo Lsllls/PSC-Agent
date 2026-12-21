@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks passed and were verified; thermal_energy_equation was not applicable for the isothermal solver. Mesh quality and final pressure residual were below their respective thresholds.",
+  "key_metrics_cited": {
+    "mesh_quality": 39.5079769501,
+    "mesh_quality_threshold": 70.0,
+    "pressure_final_residual": 9.97730973659e-07,
+    "pressure_final_residual_threshold": 1e-06
+  },
+  "unchecked_items_acknowledged": []
+}

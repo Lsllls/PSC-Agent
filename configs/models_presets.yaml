@@ -1,0 +1,42 @@
+# Backend Presets for PSC-Agent
+# Copy the desired `llm:` block into configs/default.yaml or override via environment variables:
+#   OPENAI_API_KEY, GEMINI_API_KEY, PSC_LLM_PROVIDER, PSC_LLM_MODEL, PSC_LLM_BASE_URL,
+#   PSC_LLM_REASONING_EFFORT, PSC_LLM_THINKING_LEVEL
+
+presets:
+  openai_responses:
+    display_name: "GPT-6 Sol"
+    provider: "openai_responses"
+    model: "gpt-6-sol"
+    base_url: "https://api.openai.com/v1"
+    api_key_env: "OPENAI_API_KEY"
+    use_env_proxy: true
+    reasoning_effort: "high"
+    store_interactions: false
+    stream_responses: true
+    strict_model_identity: true
+    max_output_tokens: 65536
+    timeout_s: 900.0
+
+  gemini_native_interactions_v1:
+    display_name: "Gemini 4 Neon"
+    provider: "gemini_native"
+    model: "gemini-4-neon"
+    base_url: "https://generativelanguage.googleapis.com/v1"
+    api_key_env: "GEMINI_API_KEY"
+    use_env_proxy: true
+    thinking_level: "high"
+    store_interactions: false
+    max_output_tokens: 65536
+    timeout_s: 600.0
+
+  openai_compatible_gateway:
+    display_name: "OpenAI-Compatible Gateway"
+    provider: "openai_compatible"
+    model: "gpt-6-sol"
+    base_url: "https://your-gateway.example.com/v1"
+    api_key_env: "OPENAI_API_KEY"
+    reasoning_effort: "high"
+    store_interactions: false
+    max_output_tokens: 65536
+    timeout_s: 900.0

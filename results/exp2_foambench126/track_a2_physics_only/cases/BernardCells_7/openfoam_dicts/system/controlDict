@@ -1,0 +1,39 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "system";
+    object controlDict;
+}
+
+application buoyantFoam;
+startFrom startTime;
+startTime 0;
+stopAt endTime;
+endTime 1000;
+deltaT 5.0;
+adjustTimeStep no;
+maxCo 5;
+
+writeControl runTime;
+writeInterval 50;
+purgeWrite 0;
+writeFormat ascii;
+writePrecision 12;
+writeCompression off;
+timeFormat general;
+timePrecision 10;
+runTimeModifiable true;
+
+functions
+{
+    writeRho
+    {
+        type writeObjects;
+        libs ("libutilityFunctionObjects.so");
+        objects (rho);
+        writeControl writeTime;
+        writeInterval 1;
+    }
+}

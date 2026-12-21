@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, and every listed check is marked PASS and VERIFIED. Positive cell volume, required-field completeness, transient mass conservation, and peak Courant satisfy their recorded thresholds.",
+  "key_metrics_cited": {
+    "positive_cell_volume_m3": 0.0001138888888821936,
+    "required_fields_complete_measured": 4,
+    "transient_mass_conservation_measured": 6.210073456904964e-14,
+    "peak_courant_measured": 0.200634136903,
+    "peak_courant_threshold": 0.25
+  },
+  "unchecked_items_acknowledged": []
+}

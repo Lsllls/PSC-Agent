@@ -1,0 +1,32 @@
+{
+  "case_id": "Cylinder/1",
+  "slug": "Cylinder_1",
+  "solver": "pimpleFoam",
+  "policy": "option_a_readonly_nontext_assets_only",
+  "assets": [
+    {
+      "rel_path": "system/blockMeshDict",
+      "asset_kind": "geometry_mesh",
+      "sha256": "4252c416bf1b5dae75132209d82b2e2c7e15088210e0c0f8aa48dda80c284682",
+      "patch_names": [
+        "cylinder",
+        "defaultFaces",
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "patch_types": {
+        "left": "patch",
+        "right": "patch",
+        "down": "wall",
+        "up": "wall",
+        "cylinder": "wall",
+        "defaultFaces": "empty"
+      },
+      "summary": "20 hex block(s), nominal_cells=1800",
+      "description": "Read-only non-text multi-block/curved geometry mesh definition (Option a)."
+    }
+  ],
+  "registered_prep_ops": []
+}

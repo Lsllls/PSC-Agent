@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The deterministic record reports PASS, and all listed checks are PASS/VERIFIED with no verdict reasons or amendment requests. No (UNCHECKED, UNVERIFIED) items are present.",
+  "key_metrics_cited": {
+    "mesh_quality_measured": 14.8208012227,
+    "transient_mass_conservation_measured": 1.6862429845677722e-07,
+    "peak_courant_measured": 0.408674206876,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

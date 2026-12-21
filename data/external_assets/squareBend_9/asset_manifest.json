@@ -1,0 +1,32 @@
+{
+  "case_id": "squareBend/9",
+  "slug": "squareBend_9",
+  "solver": "rhoSimpleFoam",
+  "policy": "option_a_readonly_nontext_assets_only",
+  "assets": [
+    {
+      "rel_path": "system/blockMeshDict",
+      "asset_kind": "geometry_mesh",
+      "sha256": "8f4ba4b0f3b1012a342892e3cba3175bd328f66290354e08f524edb8a619dbdd",
+      "patch_names": [
+        "inlet",
+        "outlet",
+        "walls"
+      ],
+      "patch_types": {
+        "inlet": "patch",
+        "outlet": "patch",
+        "walls": "wall"
+      },
+      "summary": "4 hex block(s), nominal_cells=112000",
+      "description": "Read-only non-text multi-block/curved geometry mesh definition (Option a)."
+    },
+    {
+      "rel_path": "system/fvConstraints",
+      "asset_kind": "fv_constraints",
+      "sha256": "3abcc30558a19766bfa63d9ddfc2955db8bc5bdc27c3c42e51f5597862ddcaf6",
+      "description": "Read-only steady pressure limiter constraint dict."
+    }
+  ],
+  "registered_prep_ops": []
+}

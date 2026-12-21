@@ -1,0 +1,246 @@
+{
+  "n_paired": 126,
+  "a1_pass": 89,
+  "a2_pass": 90,
+  "rescued_by_a2_count": 17,
+  "regressed_in_a2_count": 14,
+  "mcnemar_exact_p": 0.720100131817162,
+  "rescued_cases": [
+    {
+      "case_id": "BernardCells/10",
+      "a1_verdict": "WARN",
+      "a1_reasons": [
+        "peak_courant"
+      ],
+      "a2_l2_trials": 2
+    },
+    {
+      "case_id": "BernardCells/5",
+      "a1_verdict": "WARN",
+      "a1_reasons": [
+        "peak_courant"
+      ],
+      "a2_l2_trials": 1
+    },
+    {
+      "case_id": "BernardCells/6",
+      "a1_verdict": "WARN",
+      "a1_reasons": [
+        "peak_courant"
+      ],
+      "a2_l2_trials": 0
+    },
+    {
+      "case_id": "BernardCells/7",
+      "a1_verdict": "WARN",
+      "a1_reasons": [
+        "peak_courant"
+      ],
+      "a2_l2_trials": 1
+    },
+    {
+      "case_id": "BernardCells/8",
+      "a1_verdict": "WARN",
+      "a1_reasons": [
+        "peak_courant"
+      ],
+      "a2_l2_trials": 1
+    },
+    {
+      "case_id": "BernardCells/9",
+      "a1_verdict": "WARN",
+      "a1_reasons": [
+        "peak_courant"
+      ],
+      "a2_l2_trials": 3
+    },
+    {
+      "case_id": "Cavity/10",
+      "a1_verdict": "WARN",
+      "a1_reasons": [
+        "peak_courant"
+      ],
+      "a2_l2_trials": 0
+    },
+    {
+      "case_id": "Cavity/4",
+      "a1_verdict": "WARN",
+      "a1_reasons": [
+        "peak_courant"
+      ],
+      "a2_l2_trials": 0
+    },
+    {
+      "case_id": "Cavity/7",
+      "a1_verdict": "WARN",
+      "a1_reasons": [
+        "peak_courant"
+      ],
+      "a2_l2_trials": 0
+    },
+    {
+      "case_id": "Cylinder/6",
+      "a1_verdict": "BLOCK",
+      "a1_reasons": [
+        "L1_BLOCK"
+      ],
+      "a2_l2_trials": 0
+    },
+    {
+      "case_id": "counterFlowFlame2D/5",
+      "a1_verdict": "BLOCK",
+      "a1_reasons": [
+        "species_normalization"
+      ],
+      "a2_l2_trials": 0
+    },
+    {
+      "case_id": "squareBend/1",
+      "a1_verdict": "WARN",
+      "a1_reasons": [
+        "steady_simple_convergence"
+      ],
+      "a2_l2_trials": 0
+    },
+    {
+      "case_id": "squareBend/10",
+      "a1_verdict": "WARN",
+      "a1_reasons": [
+        "steady_simple_convergence"
+      ],
+      "a2_l2_trials": 0
+    },
+    {
+      "case_id": "squareBend/2",
+      "a1_verdict": "WARN",
+      "a1_reasons": [
+        "steady_simple_convergence"
+      ],
+      "a2_l2_trials": 0
+    },
+    {
+      "case_id": "squareBend/3",
+      "a1_verdict": "WARN",
+      "a1_reasons": [
+        "steady_simple_convergence"
+      ],
+      "a2_l2_trials": 0
+    },
+    {
+      "case_id": "squareBend/4",
+      "a1_verdict": "WARN",
+      "a1_reasons": [
+        "steady_simple_convergence"
+      ],
+      "a2_l2_trials": 0
+    },
+    {
+      "case_id": "wedge/1",
+      "a1_verdict": "BLOCK",
+      "a1_reasons": [
+        "transient_mass_conservation"
+      ],
+      "a2_l2_trials": 0
+    }
+  ],
+  "regressed_cases": [
+    {
+      "case_id": "BernardCells/1",
+      "a2_verdict": "WARN",
+      "a2_reasons": [
+        "peak_courant"
+      ]
+    },
+    {
+      "case_id": "Cylinder/10",
+      "a2_verdict": "BLOCK",
+      "a2_reasons": [
+        "L1_BLOCK"
+      ]
+    },
+    {
+      "case_id": "Cylinder/4",
+      "a2_verdict": "WARN",
+      "a2_reasons": [
+        "peak_courant"
+      ]
+    },
+    {
+      "case_id": "Cylinder/8",
+      "a2_verdict": "BLOCK",
+      "a2_reasons": [
+        "peak_courant"
+      ]
+    },
+    {
+      "case_id": "counterFlowFlame2D/7",
+      "a2_verdict": "BLOCK",
+      "a2_reasons": [
+        "L1_BLOCK"
+      ]
+    },
+    {
+      "case_id": "counterFlowFlame2D/8",
+      "a2_verdict": "BLOCK",
+      "a2_reasons": [
+        "L1_BLOCK"
+      ]
+    },
+    {
+      "case_id": "damBreakWithObstacle/10",
+      "a2_verdict": "BLOCK",
+      "a2_reasons": [
+        "BLOCK_DIM_ERROR"
+      ]
+    },
+    {
+      "case_id": "forwardStep/8",
+      "a2_verdict": "BLOCK",
+      "a2_reasons": [
+        "L1_BLOCK"
+      ]
+    },
+    {
+      "case_id": "obliqueShock/1",
+      "a2_verdict": "BLOCK",
+      "a2_reasons": [
+        "L1_BLOCK"
+      ]
+    },
+    {
+      "case_id": "pitzDaily/4",
+      "a2_verdict": "WARN",
+      "a2_reasons": [
+        "peak_courant"
+      ]
+    },
+    {
+      "case_id": "shallowWaterWithSquareBump/6",
+      "a2_verdict": "BLOCK",
+      "a2_reasons": [
+        "L1_BLOCK"
+      ]
+    },
+    {
+      "case_id": "shallowWaterWithSquareBump/7",
+      "a2_verdict": "BLOCK",
+      "a2_reasons": [
+        "L1_BLOCK"
+      ]
+    },
+    {
+      "case_id": "wedge/2",
+      "a2_verdict": "BLOCK",
+      "a2_reasons": [
+        "BLOCK_DIM_ERROR"
+      ]
+    },
+    {
+      "case_id": "wedge_SA",
+      "a2_verdict": "BLOCK",
+      "a2_reasons": [
+        "BLOCK_DIM_ERROR"
+      ]
+    }
+  ]
+}

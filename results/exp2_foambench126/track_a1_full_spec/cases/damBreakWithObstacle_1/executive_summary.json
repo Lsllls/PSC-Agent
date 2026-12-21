@@ -1,0 +1,17 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The deterministic record reports PASS, with all applicable verification checks passing; thermal_energy_equation was not applicable for the isothermal solver. Peak Courant was 0.570594883291 against threshold 0.625, alpha Courant was 0.429509530668 against threshold 0.5, and the final pressure residual was 9.96804979056e-07 against threshold 1e-06. The run used 1 PDE call, with 0 L1 transactions, 0 L2 trials, and 0 L2 promotions.",
+  "key_metrics_cited": {
+    "peak_courant": 0.570594883291,
+    "peak_courant_threshold": 0.625,
+    "alpha_courant": 0.429509530668,
+    "alpha_courant_threshold": 0.5,
+    "pressure_final_residual": 9.96804979056e-07,
+    "pressure_final_residual_threshold": 1e-06,
+    "n_pde_calls": 1,
+    "n_l1_tx": 0,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

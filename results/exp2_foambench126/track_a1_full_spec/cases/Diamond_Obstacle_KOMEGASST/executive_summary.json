@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The final verdict is WARN, with mesh_quality and startup_courant reported as warnings: mesh quality measured 4.13726478495 against a 4.0 limit, and startup Courant measured 40.7663198759 against a 6.25 limit; the record notes it later reached 1.02252170624. Positive cell volume, field finiteness and shape, required-field completeness, mass-open, and final pressure residual passed; the thermal energy equation was not applicable for the isothermal solver.",
+  "key_metrics_cited": {
+    "mesh_quality_measured": 4.13726478495,
+    "mesh_quality_threshold": 4.0,
+    "startup_courant_measured": 40.7663198759,
+    "startup_courant_threshold": 6.25,
+    "startup_courant_after": 1.02252170624,
+    "n_pde_calls": 3
+  },
+  "unchecked_items_acknowledged": []
+}

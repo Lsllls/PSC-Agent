@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked verification record reports PASS, with all applicable checks marked PASS and VERIFIED. Mass closure measured 5.4836488434121894e-08, peak Courant measured 0.263349623886, and the final pressure residual measured 9.99785385345e-07, all within their recorded thresholds. The thermal energy equation is NOT_APPLICABLE because the solver is isothermal.",
+  "key_metrics_cited": {
+    "mass_closed": 5.4836488434121894e-08,
+    "peak_courant": 0.263349623886,
+    "pressure_final_residual": 9.99785385345e-07
+  },
+  "unchecked_items_acknowledged": []
+}

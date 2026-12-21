@@ -1,0 +1,7 @@
+{
+  "doc_count": 10,
+  "checked_against_reference_file_hashes": 497,
+  "overlapping_doc_ids": [],
+  "zero_leakage_passed": true,
+  "policy": "Generic OpenFOAM Foundation 10 syntax reference sheets only; zero FoamBench target case files."
+}

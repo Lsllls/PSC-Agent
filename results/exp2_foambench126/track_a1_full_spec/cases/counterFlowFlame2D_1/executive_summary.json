@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with every listed check marked PASS/VERIFIED and no verdict reasons or amendment requests. Required fields are complete (9 of 9), peak Courant is 0.061790032391 against a 0.4 threshold, and pressure final residual is 9.99620710237e-07 against a 1e-06 threshold; no unchecked items are present.",
+  "key_metrics_cited": {
+    "required_fields_complete": 9,
+    "peak_courant": 0.061790032391,
+    "pressure_final_residual": 9.99620710237e-07
+  },
+  "unchecked_items_acknowledged": []
+}

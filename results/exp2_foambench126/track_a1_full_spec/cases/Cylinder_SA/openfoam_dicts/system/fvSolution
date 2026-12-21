@@ -1,0 +1,67 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "system";
+    object      fvSolution;
+}
+
+solvers
+{
+    p
+    {
+        solver              GAMG;
+        tolerance           1e-07;
+        relTol              0.01;
+        smoother            GaussSeidel;
+        agglomerator        faceAreaPair;
+        nCellsInCoarsestLevel 10;
+        mergeLevels         1;
+    }
+    pFinal
+    {
+        solver              GAMG;
+        tolerance           1e-06;
+        relTol              0;
+        smoother            GaussSeidel;
+        agglomerator        faceAreaPair;
+        nCellsInCoarsestLevel 10;
+        mergeLevels         1;
+    }
+    U
+    {
+        solver              smoothSolver;
+        smoother            symGaussSeidel;
+        tolerance           1e-08;
+        relTol              0.1;
+    }
+    UFinal
+    {
+        solver              smoothSolver;
+        smoother            symGaussSeidel;
+        tolerance           1e-08;
+        relTol              0;
+    }
+    nuTilda
+    {
+        solver              smoothSolver;
+        smoother            symGaussSeidel;
+        tolerance           1e-08;
+        relTol              0.1;
+    }
+    nuTildaFinal
+    {
+        solver              smoothSolver;
+        smoother            symGaussSeidel;
+        tolerance           1e-08;
+        relTol              0;
+    }
+}
+
+PIMPLE
+{
+    nOuterCorrectors     1;
+    nCorrectors          2;
+    nNonOrthogonalCorrectors 0;
+}

@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "BLOCK",
+  "summary": "The run is BLOCKED because the verified peak Courant value exceeded its threshold and remained unresolved after L2. All other applicable checks passed; the thermal energy equation was not applicable for the isothermal solver.",
+  "key_metrics_cited": {
+    "peak_courant": 6.29303646181,
+    "peak_courant_threshold": 5.0,
+    "n_l2_trials": 4,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

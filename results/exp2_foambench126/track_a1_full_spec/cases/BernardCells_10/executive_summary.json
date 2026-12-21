@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The sole warning was the peak Courant number of 2.07053012368, which exceeded the 1.0 threshold but remained below the implicit-solver advisory ceiling of 5.00. All checks were verified, and every other check passed, including Boussinesq mass closure and the final pressure residual.",
+  "key_metrics_cited": {
+    "peak_courant": 2.07053012368,
+    "peak_courant_threshold": 1.0,
+    "implicit_solver_advisory_ceiling": 5.0
+  },
+  "unchecked_items_acknowledged": []
+}

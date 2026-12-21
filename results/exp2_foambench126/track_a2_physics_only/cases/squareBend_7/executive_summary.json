@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with every listed check marked PASS and VERIFIED. Required fields are complete, and the mass, momentum, and energy checks are within their recorded thresholds; no unchecked or unverified items are present.",
+  "key_metrics_cited": {
+    "required_fields_complete": 7,
+    "required_fields_threshold": 7,
+    "mass_open": 4.564279410698216e-06,
+    "steady_momentum_budget": 3.299420346484764e-05,
+    "steady_energy_budget": 1.660866238329976e-05
+  },
+  "unchecked_items_acknowledged": []
+}

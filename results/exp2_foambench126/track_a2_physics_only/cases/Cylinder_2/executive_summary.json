@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all applicable checks marked PASS/VERIFIED. The thermal_energy_equation check is N/A/NOT_APPLICABLE for the isothermal solver; no (UNCHECKED, UNVERIFIED) items are present.",
+  "key_metrics_cited": {
+    "mesh_quality": 39.5079769501,
+    "pressure_final_residual": 9.99986119077e-07,
+    "n_pde_calls": 2,
+    "n_l1_tx": 1
+  },
+  "unchecked_items_acknowledged": []
+}

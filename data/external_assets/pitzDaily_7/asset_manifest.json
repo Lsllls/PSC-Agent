@@ -1,0 +1,30 @@
+{
+  "case_id": "pitzDaily/7",
+  "slug": "pitzDaily_7",
+  "solver": "pimpleFoam",
+  "policy": "option_a_readonly_nontext_assets_only",
+  "assets": [
+    {
+      "rel_path": "system/blockMeshDict",
+      "asset_kind": "geometry_mesh",
+      "sha256": "ef1e860b394c65efbe804e8416cde32eb9c25295cff2d5ba58193b65cbc029aa",
+      "patch_names": [
+        "frontAndBack",
+        "inlet",
+        "lowerWall",
+        "outlet",
+        "upperWall"
+      ],
+      "patch_types": {
+        "inlet": "patch",
+        "outlet": "patch",
+        "upperWall": "wall",
+        "lowerWall": "wall",
+        "frontAndBack": "empty"
+      },
+      "summary": "5 hex block(s), nominal_cells=12225",
+      "description": "Read-only non-text multi-block/curved geometry mesh definition (Option a)."
+    }
+  ],
+  "registered_prep_ops": []
+}

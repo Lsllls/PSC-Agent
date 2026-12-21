@@ -1,0 +1,15 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "Every listed check is PASS and VERIFIED, including field integrity, positivity, species normalization, mass conservation, Courant number, and final pressure residual. The run reports 4 PDE calls, 3 L1 transactions, 0 L2 trials, and 0 L2 promotions; no (UNCHECKED, UNVERIFIED) items are present.",
+  "key_metrics_cited": {
+    "required_fields_complete": 11,
+    "peak_courant": 0.0494665619085,
+    "pressure_final_residual": 9.99893639741e-07,
+    "transient_mass_conservation": 2.1287983671449228e-05,
+    "n_pde_calls": 4,
+    "n_l1_tx": 3,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,33 @@
+{
+  "case_id": "counterFlowFlame2D/8",
+  "slug": "counterFlowFlame2D_8",
+  "solver": "reactingFoam",
+  "policy": "option_a_readonly_nontext_assets_only",
+  "assets": [
+    {
+      "rel_path": "constant/thermo.compressibleGas",
+      "asset_kind": "chemistry_thermo",
+      "sha256": "60ee70e52d696ba2af893971c3c7276ff7506c1eec2fddd78edd6af1f0f31740",
+      "description": "Read-only JANAF species thermodynamics & Arrhenius reaction database (Option a)."
+    },
+    {
+      "rel_path": "constant/reactions",
+      "asset_kind": "chemistry_thermo",
+      "sha256": "59449fa7bc29eeeb14350f36bd725958af4fdb65a29245e47e62e856c4382f8e",
+      "description": "Read-only JANAF species thermodynamics & Arrhenius reaction database (Option a)."
+    },
+    {
+      "rel_path": "constant/chemistryProperties",
+      "asset_kind": "chemistry_thermo",
+      "sha256": "60533bdbf9043ba69272e44c07b5004dfd892e00cf32a00f16ec97ea69ec2a7c",
+      "description": "Read-only JANAF species thermodynamics & Arrhenius reaction database (Option a)."
+    },
+    {
+      "rel_path": "constant/combustionProperties",
+      "asset_kind": "chemistry_thermo",
+      "sha256": "5403bc9f3dc7bbab1bf196d1b78228949f51f569e27df0478292477cf791edf6",
+      "description": "Read-only JANAF species thermodynamics & Arrhenius reaction database (Option a)."
+    }
+  ],
+  "registered_prep_ops": []
+}

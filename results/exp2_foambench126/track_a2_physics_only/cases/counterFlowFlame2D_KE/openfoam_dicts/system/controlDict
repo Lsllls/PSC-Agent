@@ -1,0 +1,41 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "system";
+    object controlDict;
+}
+
+application reactingFoam;
+startFrom startTime;
+startTime 0;
+stopAt endTime;
+endTime 0.5;
+deltaT 2e-7;
+adjustTimeStep no;
+maxCo 5;
+writeControl runTime;
+writeInterval 0.05;
+purgeWrite 0;
+writeFormat ascii;
+writePrecision 12;
+writeCompression off;
+timeFormat general;
+timePrecision 10;
+runTimeModifiable true;
+functions
+{
+    exportState
+    {
+        type writeObjects;
+        libs ("libutilityFunctionObjects.so");
+        objects (U p T rho CH4 O2 N2 CO2 H2O k epsilon nut);
+        writeOption anyWrite;
+        executeControl writeTime;
+        executeInterval 1;
+        writeControl writeTime;
+        writeInterval 1;
+    }
+}
+

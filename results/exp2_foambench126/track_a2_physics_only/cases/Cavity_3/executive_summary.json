@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The run reports PASS for Cavity/3, with all applicable checks verified. The thermal energy equation check is not applicable because the solver is isothermal; no checks are marked UNCHECKED or UNVERIFIED.",
+  "key_metrics_cited": {
+    "n_pde_calls": 1,
+    "mass_closed": 5.726318560887311e-08,
+    "peak_courant": 0.157278624241,
+    "pressure_final_residual": 9.99980311251e-07
+  },
+  "unchecked_items_acknowledged": []
+}

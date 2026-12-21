@@ -1,0 +1,16 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked verification record reports PASS for Cavity/4, with all applicable checks verified, including mesh quality, positive cell volume, field completeness, mass closure, peak Courant, and final pressure residual. The thermal_energy_equation check was not applicable because the solver is isothermal. No (UNCHECKED, UNVERIFIED) items are present.",
+  "key_metrics_cited": {
+    "positive_cell_volume": 9.99999999999974e-10,
+    "required_fields_complete": 5,
+    "mass_closed": 2.8802018463923507e-08,
+    "peak_courant": 0.725329413242,
+    "pressure_final_residual": 9.99995742479e-07,
+    "n_pde_calls": 2,
+    "n_l1_tx": 1,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

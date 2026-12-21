@@ -1,0 +1,3 @@
+phase,calls,tokens_in,tokens_cached,tokens_out,tokens_reasoning,tokens_visible_out,tokens_total
+planning,80,309516,49391,1269041,1032938,236103,1578557
+dual_pass,79,362107,89136,81164,69500,11664,443271

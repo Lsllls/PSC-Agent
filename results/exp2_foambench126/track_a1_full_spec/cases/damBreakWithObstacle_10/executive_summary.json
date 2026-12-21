@@ -1,0 +1,16 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks were verified and passed, covering mesh quality, positive cell volume, field integrity and completeness, VOF boundedness and phase-volume conservation, Courant limits, and the final pressure residual. The peak Courant number exceeded its nominal target but stayed within the recorded adaptive-lag allowance. The thermal energy equation check was not applicable because the solver is isothermal; no checks were marked unchecked or unverified.",
+  "key_metrics_cited": {
+    "mesh_quality": 0.0,
+    "positive_cell_volume": 4.7683715820312495e-07,
+    "alpha_boundedness": 6.861919092961e-06,
+    "vof_phase_volume_conservation": 3.976291575872362e-07,
+    "peak_courant": 0.535671969966,
+    "peak_courant_threshold": 0.6,
+    "alpha_courant": 0.48136216894,
+    "pressure_final_residual": 9.95109602247e-07,
+    "pressure_final_residual_threshold": 1e-06
+  },
+  "unchecked_items_acknowledged": []
+}

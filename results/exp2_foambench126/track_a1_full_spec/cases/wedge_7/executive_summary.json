@@ -1,0 +1,15 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with every listed check marked PASS and VERIFIED. Mesh quality, positive cell volume, field validity and completeness, temperature and density positivity, transient mass conservation, and peak Courant were verified.",
+  "key_metrics_cited": {
+    "mesh_quality_measured": 14.8208012227,
+    "positive_cell_volume_measured": 6.785565169635025e-08,
+    "transient_mass_conservation_measured": 1.1241647372132266e-07,
+    "peak_courant_measured": 0.305652519891,
+    "n_pde_calls": 1,
+    "n_l1_tx": 1,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

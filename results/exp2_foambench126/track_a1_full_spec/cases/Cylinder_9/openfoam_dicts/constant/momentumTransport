@@ -1,0 +1,19 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "constant";
+    object      momentumTransport;
+}
+
+simulationType  laminar;
+
+laminar
+{
+    model           generalisedNewtonian;
+    viscosityModel  CrossPowerLaw;
+    nuInf           10;
+    m               0.4;
+    n               3;
+}

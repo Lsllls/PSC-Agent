@@ -1,0 +1,129 @@
+{
+  "case_id": "damBreakWithObstacle/2",
+  "independent": true,
+  "kind": "independently solved numerical benchmark reference",
+  "solver": "interFoam",
+  "end_label": "0.1",
+  "input_digest": "c6a010b3115680c1c5c25ee3256c64ca29bf562eabfbf88c88a098128e377147",
+  "nominal_bounds_m": [
+    [
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      1.0
+    ]
+  ],
+  "steady_converged": false,
+  "archive": "reference.tar.gz",
+  "archive_sha256": "94353fd44f66f80812ba93aee91023792d0ab1e560402b70ed58399e0873293f",
+  "selected_prefix": "case/0.1",
+  "solver_log": "case/logs/interFoam-1791811093096771300.log",
+  "commands": [
+    {
+      "argv": [
+        "printenv",
+        "WM_PROJECT_VERSION"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.5150000000139698,
+      "synthetic": false,
+      "log": "case/logs/printenv-1791811089098232700.log"
+    },
+    {
+      "argv": [
+        "blockMesh",
+        "-case",
+        "case"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.6719999999622814,
+      "synthetic": false,
+      "log": "case/logs/blockMesh-1791811089616051000.log"
+    },
+    {
+      "argv": [
+        "topoSet",
+        "-case",
+        "case"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.6720000000204891,
+      "synthetic": false,
+      "log": "case/logs/topoSet-1791811090293260100.log"
+    },
+    {
+      "argv": [
+        "subsetMesh",
+        "-case",
+        "case",
+        "-overwrite",
+        "c0",
+        "-patch",
+        "walls",
+        "-noFields"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.7029999999795109,
+      "synthetic": false,
+      "log": "case/logs/subsetMesh-1791811090969694100.log"
+    },
+    {
+      "argv": [
+        "setFields",
+        "-case",
+        "case"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.6880000000237487,
+      "synthetic": false,
+      "log": "case/logs/setFields-1791811091664122100.log"
+    },
+    {
+      "argv": [
+        "checkMesh",
+        "-case",
+        "case"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.7339999999967404,
+      "synthetic": false,
+      "log": "case/logs/checkMesh-1791811092359229900.log"
+    },
+    {
+      "argv": [
+        "interFoam",
+        "-case",
+        "case"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 69.46799999999348,
+      "synthetic": false,
+      "log": "case/logs/interFoam-1791811093096771300.log"
+    }
+  ],
+  "member_sha256": {
+    "case/0.1/polyMesh/points": "035a914a713dcbb422729ea34110f35a94c673e29b9907df91113d73f53c2ee5",
+    "case/0.1/polyMesh/faces": "fb2b29b5a9737f5e38b172dc3f30b0afd19b96d15fd07ba84f0fdffac76f1327",
+    "case/0.1/polyMesh/owner": "23bdad5b389c02524342ec29200641ee14996d97440dc6cf0f3453727973bc2e",
+    "case/0.1/polyMesh/neighbour": "8386f5bb150a97f4bf0c94ee6ef426768b2b3cce103e65da90e4e7f996601874",
+    "case/0.1/U": "055b505282b7b20229c58abb4c6d83668050c76d2424fc7ca3c6b3b08e406a82",
+    "case/0.1/alpha.water": "2d3496fe07c9b3521c7657c0dd9c01956d4c6807cac956fe7f7dc9a916b45ac3",
+    "case/0.1/p_rgh": "0f1c123e19cc9c532fd2f1c0a1bc335e430f456dc5066bf05386ccd0e44ede17"
+  },
+  "derived_field_paths": {},
+  "initial_files": "initial_files.json",
+  "initial_files_sha256": "a61f64b9a17cee7550ae48b0318f8beb4bccfdd378347debc74ac5cfd3db0e48"
+}

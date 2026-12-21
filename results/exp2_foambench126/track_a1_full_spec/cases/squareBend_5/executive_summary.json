@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The locked record reports WARN, driven by steady_simple_convergence; all other listed checks are PASS and VERIFIED. The convergence check is VERIFIED but warns that the run reached fixed pseudo-time cap 500 with limiter=True; no checks are marked unchecked.",
+  "key_metrics_cited": {
+    "steady_simple_pseudo_time_cap": 500,
+    "n_pde_calls": 1,
+    "n_l1_tx": 0,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

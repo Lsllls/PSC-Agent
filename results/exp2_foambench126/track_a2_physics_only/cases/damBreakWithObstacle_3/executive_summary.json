@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all applicable checks marked PASS/VERIFIED; thermal_energy_equation is N/A/NOT_APPLICABLE because the solver is isothermal. The run completed with 1 PDE call, and reported peak Courant 0.305050393343, alpha Courant 0.291558806958, and final pressure residual 9.92277213989e-07.",
+  "key_metrics_cited": {
+    "n_pde_calls": 1,
+    "peak_courant": 0.305050393343,
+    "alpha_courant": 0.291558806958,
+    "pressure_final_residual": 9.92277213989e-07
+  },
+  "unchecked_items_acknowledged": []
+}

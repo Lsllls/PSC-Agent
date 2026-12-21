@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The reported verdict is WARN, driven by the verified peak_courant check: measured 1.18728920661 against a threshold of 1.0. Mesh quality, positive cell volume, field finiteness and shape, required fields completeness, mass closure, and final pressure residual passed; thermal_energy_equation was not applicable for the isothermal solver. No checks were marked UNCHECKED or UNVERIFIED.",
+  "key_metrics_cited": {
+    "peak_courant": 1.18728920661,
+    "peak_courant_threshold": 1.0,
+    "n_pde_calls": 1,
+    "n_l1_tx": 0,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

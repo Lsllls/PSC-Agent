@@ -1,0 +1,17 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked deterministic record reports PASS for Cylinder/4, with all applicable checks marked PASS/VERIFIED. The thermal_energy_equation check is N/A/NOT_APPLICABLE because the solver is isothermal. No check is marked (UNCHECKED, UNVERIFIED), and no verdict reasons or amendment requests are recorded.",
+  "key_metrics_cited": {
+    "mesh_quality_measured": 39.507765398,
+    "positive_cell_volume_measured_m3": 0.004088644315031866,
+    "required_fields_complete_measured": 2,
+    "mass_open_measured": 3.3086588328382993e-07,
+    "peak_courant_measured": 0.14822306762,
+    "pressure_final_residual_measured": 9.90730697077e-07,
+    "n_pde_calls": 2,
+    "n_l1_tx": 2,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

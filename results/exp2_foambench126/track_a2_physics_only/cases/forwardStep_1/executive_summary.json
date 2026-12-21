@@ -1,0 +1,18 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All recorded checks are PASS and VERIFIED, covering mesh and cell volume, field completeness and positivity, transient mass conservation, and peak Courant. The locked record reports one PDE call and no L1 transactions, L2 trials, or L2 promotions; no checks are marked (UNCHECKED, UNVERIFIED).",
+  "key_metrics_cited": {
+    "mesh_quality": 0.0,
+    "positive_cell_volume": 1.562499999999938e-05,
+    "required_fields_complete": 4,
+    "temperature_positivity": 0.999991239272,
+    "density_positivity": 0.0632351872587,
+    "transient_mass_conservation": 1.4143698812422353e-07,
+    "peak_courant": 0.52232409516,
+    "n_pde_calls": 1,
+    "n_l1_tx": 0,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

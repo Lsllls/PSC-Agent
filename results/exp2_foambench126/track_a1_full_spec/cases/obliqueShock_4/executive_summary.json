@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all listed checks marked PASS and VERIFIED and no verdict reasons or amend requests. Peak Courant measured 0.200673612789 against a threshold of 0.25; there are no unchecked checks.",
+  "key_metrics_cited": {
+    "peak_courant_measured": 0.200673612789,
+    "peak_courant_threshold": 0.25,
+    "n_pde_calls": 1,
+    "required_fields_complete_measured": 4
+  },
+  "unchecked_items_acknowledged": []
+}

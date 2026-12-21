@@ -1,0 +1,20 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked verification record reports PASS, with every listed check marked V=PASS and E=VERIFIED. Mesh, field completeness, positivity, species normalization, transient mass conservation, Courant, and final pressure-residual checks satisfied their recorded thresholds. No (UNCHECKED, UNVERIFIED) items are present.",
+  "key_metrics_cited": {
+    "n_pde_calls": 7,
+    "n_l1_tx": 6,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0,
+    "mesh_quality_measured": 0.0,
+    "positive_cell_volume_measured": 9.999999999999912e-11,
+    "required_fields_complete_measured": 12,
+    "temperature_positivity_measured": 294.540660885,
+    "density_positivity_measured": 521.424861314,
+    "species_normalization_measured": 1.3107293028724598e-12,
+    "transient_mass_conservation_measured": 8.26518357276047e-11,
+    "peak_courant_measured": 0.0298914133454,
+    "pressure_final_residual_measured": 9.99985053412e-07
+  },
+  "unchecked_items_acknowledged": []
+}

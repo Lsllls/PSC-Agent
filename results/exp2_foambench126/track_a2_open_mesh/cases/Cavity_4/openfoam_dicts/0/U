@@ -1,0 +1,26 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volVectorField;
+    location "0";
+    object U;
+}
+dimensions [0 1 -1 0 0 0 0];
+internalField uniform (0 0 0);
+boundaryField
+{
+    lid
+    {
+        type fixedValue;
+        value uniform (1.5 0 0);
+    }
+    walls
+    {
+        type noSlip;
+    }
+    frontAndBack
+    {
+        type empty;
+    }
+}

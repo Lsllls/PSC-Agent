@@ -1,0 +1,15 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked deterministic record reports PASS; every listed check is marked PASS and VERIFIED, with no verdict reasons or amend requests. Mesh quality measured 14.8208012227 against a 70.0 threshold, and peak Courant measured 0.522863711576 against a 1.0 threshold. The run recorded 3 PDE calls, 2 L1 transmissions, 0 L2 trials, and 0 L2 promotions; no checks were marked (UNCHECKED, UNVERIFIED).",
+  "key_metrics_cited": {
+    "mesh_quality_measured": 14.8208012227,
+    "mesh_quality_threshold": 70.0,
+    "peak_courant": 0.522863711576,
+    "peak_courant_threshold": 1.0,
+    "n_pde_calls": 3,
+    "n_l1_tx": 2,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

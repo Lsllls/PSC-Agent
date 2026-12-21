@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS: mesh quality measured 39.507765398 against a threshold of 70.0, required fields were complete at 2 of 2, and mass_open was 7.490150166766797e-09. Pressure final residual was 9.99721077596e-07 against a threshold of 1e-06; the thermal energy equation is not applicable for the isothermal solver, and no checks are marked (UNCHECKED, UNVERIFIED).",
+  "key_metrics_cited": {
+    "mesh_quality": 39.507765398,
+    "required_fields_complete": 2,
+    "mass_open": 7.490150166766797e-09,
+    "pressure_final_residual": 9.99721077596e-07
+  },
+  "unchecked_items_acknowledged": []
+}

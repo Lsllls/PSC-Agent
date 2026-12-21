@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "BLOCK",
+  "summary": "The final verdict is BLOCK because transient_mass_conservation is BLOCK (VERIFIED): measured 0.00221531298298013 exceeds the threshold of 0.001, and the check is unresolved after L2. The other listed checks are PASS/VERIFIED; the amendment request identifies locked control.deltaT at 0.0001 and requires human approval.",
+  "key_metrics_cited": {
+    "transient_mass_conservation_measured": 0.00221531298298013,
+    "transient_mass_conservation_threshold": 0.001,
+    "transient_mass_conservation_exceedance_ratio": 2.215313,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

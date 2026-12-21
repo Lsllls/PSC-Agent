@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked verification record reports PASS, with all applicable checks verified as passing. Thermal energy was not applicable because the solver is isothermal; the peak Courant number was 0.318990992001 and the final pressure residual was 9.89296402394e-07.",
+  "key_metrics_cited": {
+    "peak_courant": 0.318990992001,
+    "pressure_final_residual": 9.89296402394e-07,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

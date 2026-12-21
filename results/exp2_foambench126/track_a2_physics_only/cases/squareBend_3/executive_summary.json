@@ -1,0 +1,16 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all listed checks marked PASS and VERIFIED. Required fields are complete at 7 of 7; no unchecked items are present.",
+  "key_metrics_cited": {
+    "required_fields_complete": 7,
+    "required_fields_threshold": 7,
+    "mass_open": 3.439871131346294e-07,
+    "steady_momentum_budget": 2.253386835340492e-06,
+    "steady_energy_budget": 6.997186159767015e-07,
+    "n_pde_calls": 1,
+    "n_l1_tx": 0,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

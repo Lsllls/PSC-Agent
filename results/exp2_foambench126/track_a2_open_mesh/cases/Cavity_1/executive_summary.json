@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all applicable checks marked PASS/VERIFIED, including field completeness, mass closure, peak Courant, and final pressure residual. The thermal energy equation check is NOT_APPLICABLE for the isothermal solver; no (UNCHECKED, UNVERIFIED) items are present.",
+  "key_metrics_cited": {
+    "n_pde_calls": 1,
+    "required_fields_complete": 5,
+    "mass_closed_measured": 2.0278422795509832e-08,
+    "peak_courant": 0.684769934376,
+    "pressure_final_residual": 9.99913386422e-07
+  },
+  "unchecked_items_acknowledged": []
+}

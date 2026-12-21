@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The deterministic verification record reports WARN, with verdict reason peak_courant. All listed checks are VERIFIED; peak_courant is WARN at measured 1.04327205161 versus threshold 1.0, while the other listed checks are PASS, including pressure_final_residual at 9.99040934444e-07 versus 1e-06.",
+  "key_metrics_cited": {
+    "peak_courant": 1.04327205161,
+    "peak_courant_threshold": 1.0,
+    "pressure_final_residual": 9.99040934444e-07,
+    "pressure_final_residual_threshold": 1e-06
+  },
+  "unchecked_items_acknowledged": []
+}

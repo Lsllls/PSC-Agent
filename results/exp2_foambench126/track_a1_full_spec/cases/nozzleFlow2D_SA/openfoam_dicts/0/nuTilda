@@ -1,0 +1,49 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volScalarField;
+    location "0";
+    object nuTilda;
+}
+
+dimensions [0 2 -1 0 0 0 0];
+
+internalField uniform 4.5e-05;
+
+boundaryField
+{
+    inlet
+    {
+        type fixedValue;
+        value uniform 1.65e-05;
+    }
+
+    atmosphere
+    {
+        type inletOutlet;
+        inletValue uniform 4.5e-05;
+        value uniform 4.5e-05;
+    }
+
+    walls
+    {
+        type fixedValue;
+        value uniform 0;
+    }
+
+    axis
+    {
+        type empty;
+    }
+
+    front
+    {
+        type wedge;
+    }
+
+    back
+    {
+        type wedge;
+    }
+}

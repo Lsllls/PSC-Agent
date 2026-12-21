@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS: all applicable checks are PASS/VERIFIED, while thermal_energy_equation is N/A/NOT_APPLICABLE for an isothermal solver. Shallow-water volume conservation measured 6.170851369936622e-08 against a threshold of 0.001, and peak Courant measured 0.780655644507 against a threshold of 1.0; no checks are marked UNCHECKED or UNVERIFIED.",
+  "key_metrics_cited": {
+    "shallow_water_volume_conservation_measured": 6.170851369936622e-08,
+    "shallow_water_volume_conservation_threshold": 0.001,
+    "peak_courant_measured": 0.780655644507,
+    "peak_courant_threshold": 1.0
+  },
+  "unchecked_items_acknowledged": []
+}

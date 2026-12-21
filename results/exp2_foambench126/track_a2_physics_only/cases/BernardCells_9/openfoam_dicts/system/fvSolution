@@ -1,0 +1,98 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "system";
+    object fvSolution;
+}
+
+solvers
+{
+    rho
+    {
+        solver diagonal;
+    }
+    rhoFinal
+    {
+        solver diagonal;
+    }
+    p_rgh
+    {
+        solver PCG;
+        preconditioner DIC;
+        tolerance 1e-06;
+        relTol 0;
+    }
+    p_rghFinal
+    {
+        solver PCG;
+        preconditioner DIC;
+        tolerance 1e-06;
+        relTol 0;
+    }
+    p
+    {
+        solver PCG;
+        preconditioner DIC;
+        tolerance 1e-06;
+        relTol 0;
+    }
+    pFinal
+    {
+        solver PCG;
+        preconditioner DIC;
+        tolerance 1e-06;
+        relTol 0;
+    }
+    U
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-09;
+        relTol 0.01;
+    }
+    UFinal
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-09;
+        relTol 0;
+    }
+    h
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-09;
+        relTol 0.01;
+    }
+    hFinal
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-09;
+        relTol 0;
+    }
+}
+
+PIMPLE
+{
+    momentumPredictor yes;
+    transonic no;
+    nOuterCorrectors 5;
+    nCorrectors 2;
+    nNonOrthogonalCorrectors 0;
+    pRefCell 0;
+    pRefValue 0.0;
+}
+
+relaxationFactors
+{
+    equations
+    {
+        U 0.7;
+        h 0.7;
+        UFinal 1;
+        hFinal 1;
+    }
+}

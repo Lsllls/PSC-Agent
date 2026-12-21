@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked verification record reports PASS, with all listed checks marked PASS and VERIFIED. Mesh quality measured 14.8208012227, transient mass conservation measured 3.372483813534801e-07, and peak Courant measured 0.257276649063.",
+  "key_metrics_cited": {
+    "mesh_quality": 14.8208012227,
+    "transient_mass_conservation": 3.372483813534801e-07,
+    "peak_courant": 0.257276649063
+  },
+  "unchecked_items_acknowledged": []
+}

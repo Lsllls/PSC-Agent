@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All checks passed with verified evidence, and no amendments were requested. The final pressure residual was 9.99996507385e-07, just below the threshold of 1e-06. The peak Courant number was 1.54578528182, below the solver-default limit of 5.0. The transient mass conservation metric was 2.066335264111646e-11, well below its threshold of 0.001.",
+  "key_metrics_cited": {
+    "pressure_final_residual": 9.99996507385e-07,
+    "peak_courant": 1.54578528182,
+    "transient_mass_conservation": 2.066335264111646e-11
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,115 @@
+{
+  "run_id": "exp1__A1_full_spec__psc_agent__gpt-6-sol__s1__pitzDaily_6",
+  "case_id": "pitzDaily/6",
+  "contract_sha256": "84303970a4adf41baf5c512959be5527a25356f9698d37ae0e65d1b0ab332852",
+  "final_verdict": "BLOCK",
+  "verdict_reasons": [
+    "peak_courant"
+  ],
+  "amend_requests": [
+    {
+      "case_id": "pitzDaily/6",
+      "contract_digest": "84303970a4adf41baf5c512959be5527a25356f9698d37ae0e65d1b0ab332852",
+      "locked_field": "control.deltaT",
+      "current_value": 0.0001,
+      "reason": "Peak Courant 16.96 exceeds limit 5.0, but control.deltaT is EXPLICIT (frozen in x_fix under Scheme A).",
+      "suggested_action": "Authorize unlocking control.deltaT into x_adj (allow monotonic shrinkage).",
+      "suggested_interval": "[5e-06, 0.0001] s",
+      "requires_human_approval": true
+    }
+  ],
+  "checks": [
+    {
+      "check_id": "mesh_quality",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 5.95044851799,
+      "threshold": 70.0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "positive_cell_volume",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 1.6902025012250295e-10,
+      "threshold": 0.0,
+      "unit": "m3",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "field_finiteness_and_shape",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 0,
+      "threshold": 0,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "required_fields_complete",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 5,
+      "threshold": 5,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "thermal_energy_equation",
+      "V": "N/A",
+      "E": "NOT_APPLICABLE",
+      "measured": null,
+      "threshold": null,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": "Isothermal solver"
+    },
+    {
+      "check_id": "mass_open",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 9.546965343816243e-08,
+      "threshold": 0.001,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    },
+    {
+      "check_id": "peak_courant",
+      "V": "BLOCK",
+      "E": "VERIFIED",
+      "measured": 16.9627108199,
+      "threshold": 6.25,
+      "unit": "",
+      "tunable": true,
+      "exceedance_ratio": 2.714034,
+      "note": "implicit_exceeds_ceil=6.25 (step1=16.9627108199, after=7.45572666836) [unresolved after L2]"
+    },
+    {
+      "check_id": "pressure_final_residual",
+      "V": "PASS",
+      "E": "VERIFIED",
+      "measured": 9.99988499341e-07,
+      "threshold": 1e-06,
+      "unit": "",
+      "tunable": false,
+      "exceedance_ratio": 0.0,
+      "note": ""
+    }
+  ],
+  "n_pde_calls": 1,
+  "n_l1_tx": 0,
+  "n_l2_trials": 0,
+  "n_l2_promotions": 0
+}

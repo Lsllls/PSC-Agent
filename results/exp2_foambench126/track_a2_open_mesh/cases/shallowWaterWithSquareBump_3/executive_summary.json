@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all applicable checks marked PASS/VERIFIED and no verdict reasons or amendment requests. The thermal energy equation check was N/A/NOT_APPLICABLE because the solver is isothermal.",
+  "key_metrics_cited": {
+    "positive_cell_volume": 2.4999999999998933e-08,
+    "shallow_water_volume_conservation": 1.8779952229799835e-08,
+    "peak_courant": 0.0969964693329
+  },
+  "unchecked_items_acknowledged": []
+}

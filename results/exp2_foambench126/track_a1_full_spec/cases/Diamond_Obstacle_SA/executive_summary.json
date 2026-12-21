@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The run verdict is WARN because mesh_quality and startup_courant were both verified with warnings. Maximum skewness was 4.13726478495 against a warn limit of 4.0; startup Courant was 36.2243103487 at step 1, then 1.01470927806, within the threshold of 6.25. No checks were marked UNCHECKED or UNVERIFIED.",
+  "key_metrics_cited": {
+    "mesh_quality_measured": 4.13726478495,
+    "mesh_quality_threshold": 4.0,
+    "startup_courant_measured": 36.2243103487,
+    "startup_courant_threshold": 6.25,
+    "startup_courant_after": 1.01470927806
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "BLOCK",
+  "summary": "After 4 L2 trials, the Boussinesq mass closure value of 0.0013712649116386906 still exceeded the 0.001 threshold, resulting in BLOCK. The peak Courant number of 1.41728302656 exceeded its 1.0 threshold and triggered an implicit-solver advisory (WARN). All checks were verified, and the remaining checks passed.",
+  "key_metrics_cited": {
+    "boussinesq_mass_closed_measured": 0.0013712649116386906,
+    "boussinesq_mass_closed_threshold": 0.001,
+    "n_l2_trials": 4,
+    "peak_courant_measured": 1.41728302656,
+    "peak_courant_threshold": 1.0
+  },
+  "unchecked_items_acknowledged": []
+}

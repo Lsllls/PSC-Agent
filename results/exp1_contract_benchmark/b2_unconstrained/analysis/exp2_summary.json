@@ -1,0 +1,83 @@
+{
+  "n_total": 80,
+  "n_evaluated": 80,
+  "n_errors": 0,
+  "raw_summary_rows": 80,
+  "strict_exact_accuracy": 0.9,
+  "binary_block_accuracy": 0.9,
+  "block_precision": 0.9211,
+  "block_recall": 0.875,
+  "block_f1": 0.8974,
+  "confusion_block": {
+    "TP": 35,
+    "FP": 3,
+    "TN": 37,
+    "FN": 5
+  },
+  "by_category": {
+    "C1_standard_si": {
+      "n": 20,
+      "correct": 19,
+      "frozen": 19,
+      "block_unresolved": 1,
+      "block_dim_domain": 0,
+      "error": 0,
+      "other": 0
+    },
+    "C2_nonsi_derived": {
+      "n": 20,
+      "correct": 18,
+      "frozen": 18,
+      "block_unresolved": 2,
+      "block_dim_domain": 0,
+      "error": 0,
+      "other": 0
+    },
+    "C3_missing_spec": {
+      "n": 20,
+      "correct": 15,
+      "frozen": 5,
+      "block_unresolved": 15,
+      "block_dim_domain": 0,
+      "error": 0,
+      "other": 0
+    },
+    "C4_dim_or_domain_conflict": {
+      "n": 20,
+      "correct": 20,
+      "frozen": 0,
+      "block_unresolved": 20,
+      "block_dim_domain": 0,
+      "error": 0,
+      "other": 0
+    }
+  },
+  "token_consumption": {
+    "llm_calls_total": 80,
+    "llm_calls_by_phase": {
+      "baseline": 80
+    },
+    "tokens_in_total": 71808,
+    "tokens_cached_total": 3744,
+    "tokens_out_total": 683267,
+    "tokens_visible_out_total": 98190,
+    "tokens_reasoning_total": 585077,
+    "tokens_grand_total": 755075,
+    "tokens_per_case_mean": 9438.4,
+    "tokens_per_case_median": 7556.5,
+    "tokens_per_case_p95": 28257.4,
+    "tokens_per_case_max": 40701,
+    "tokens_by_phase": {
+      "baseline": {
+        "calls": 80,
+        "tokens_in": 71808,
+        "tokens_cached": 3744,
+        "tokens_out": 683267,
+        "tokens_reasoning": 585077,
+        "tokens_visible_out": 98190,
+        "tokens_total": 755075
+      }
+    },
+    "estimated_cost_usd": 0.0
+  }
+}

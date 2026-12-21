@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Secrets & local overrides
+.env
+*.local.yaml
+*.key
+
+# Large runtime OpenFOAM outputs & binary reference archives
+runs/
+data/reference/*/reference.tar.gz
+data/reference/*/initial_files.json
+*.foam
+processor*/
+postProcessing/

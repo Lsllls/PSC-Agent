@@ -1,0 +1,2 @@
+phase,calls,tokens_in,tokens_cached,tokens_out,tokens_reasoning,tokens_visible_out,tokens_total
+baseline,80,71808,3744,683267,585077,98190,755075

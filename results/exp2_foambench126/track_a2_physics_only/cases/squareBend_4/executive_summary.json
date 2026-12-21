@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all listed checks marked PASS and VERIFIED. Required fields are complete, positivity checks pass, mass and steady-budget checks meet their thresholds, and steady SIMPLE convergence is confirmed; no unchecked items are present.",
+  "key_metrics_cited": {
+    "required_fields_complete": 7,
+    "mass_open": 1.8250845168311854e-06,
+    "steady_momentum_budget": 8.718914555383714e-06,
+    "steady_energy_budget": 3.95488100669299e-06,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,128 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "constant";
+    object physicalProperties;
+}
+
+thermoType
+{
+    type hePsiThermo;
+    mixture multiComponentMixture;
+    transport sutherland;
+    thermo janaf;
+    equationOfState perfectGas;
+    specie specie;
+    energy sensibleEnthalpy;
+}
+
+species (O2 H2O CH4 CO2 N2);
+inertSpecie N2;
+defaultSpecie N2;
+O2
+{
+    specie
+    {
+        molWeight 31.9988;
+    }
+    thermodynamics
+    {
+        Tlow 200;
+        Thigh 5000;
+        Tcommon 1000;
+        highCpCoeffs (3.69758 0.00061352 -1.25884e-07 1.77528e-11 -1.13644e-15 -1233.93 3.18917);
+        lowCpCoeffs (3.21294 0.00112749 -5.75615e-07 1.31388e-09 -8.76855e-13 -1005.25 6.03474);
+    }
+    transport
+    {
+        As 1.753e-06;
+        Ts 139;
+    }
+}
+
+H2O
+{
+    specie
+    {
+        molWeight 18.0153;
+    }
+    thermodynamics
+    {
+        Tlow 200;
+        Thigh 5000;
+        Tcommon 1000;
+        highCpCoeffs (3.03399249 0.00217691804 -1.64072518e-07 -9.70419870e-11 1.68200992e-14 -30004.2971 4.96677010);
+        lowCpCoeffs (4.19864056 -0.00203643410 6.52040211e-06 -5.48797062e-09 1.77197817e-12 -30293.7267 -0.849032208);
+    }
+    transport
+    {
+        As 1.7096e-06;
+        Ts 111;
+    }
+}
+
+CH4
+{
+    specie
+    {
+        molWeight 16.043;
+    }
+    thermodynamics
+    {
+        Tlow 200;
+        Thigh 5000;
+        Tcommon 1000;
+        highCpCoeffs (0.074851495 0.0133909467 -5.73285809e-06 1.22292535e-09 -1.01815230e-13 -9468.34459 18.4373180);
+        lowCpCoeffs (5.14987613 -0.0136709788 4.91800599e-05 -4.84743026e-08 1.66693956e-11 -10246.6476 -4.64130376);
+    }
+    transport
+    {
+        As 1.672e-06;
+        Ts 170.7;
+    }
+}
+
+CO2
+{
+    specie
+    {
+        molWeight 44.0095;
+    }
+    thermodynamics
+    {
+        Tlow 200;
+        Thigh 5000;
+        Tcommon 1000;
+        highCpCoeffs (3.85746029 0.00441437026 -2.21481404e-06 5.23490188e-10 -4.72084164e-14 -48759.1660 2.27163806);
+        lowCpCoeffs (2.35677352 0.00898459677 -7.12356269e-06 2.45919022e-09 -1.43699548e-13 -48371.9697 9.90105222);
+    }
+    transport
+    {
+        As 1.48e-06;
+        Ts 240;
+    }
+}
+
+N2
+{
+    specie
+    {
+        molWeight 28.0134;
+    }
+    thermodynamics
+    {
+        Tlow 200;
+        Thigh 5000;
+        Tcommon 1000;
+        highCpCoeffs (2.95257626 1.39690040e-03 -4.92631603e-07 7.86010195e-11 -4.60755204e-15 -923.948688 5.87188762);
+        lowCpCoeffs (3.53100528 -0.000123660987 -5.02999433e-07 2.43530612e-09 -1.40881235e-12 -1046.97628 2.96747468);
+    }
+    transport
+    {
+        As 1.67212e-06;
+        Ts 170.672;
+    }
+}
+

@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "BLOCK",
+  "summary": "The verdict is BLOCK: the Boussinesq mass-closure metric was 0.015694272385430506, above its 0.001 limit, and the first-step Courant number was 9.16099532417, above its 5.0 ceiling. Both violations remained unresolved after 4 L2 trials with 0 promotions. Every check was verified, and all other checks passed.",
+  "key_metrics_cited": {
+    "boussinesq_mass_closed": 0.015694272385430506,
+    "boussinesq_mass_closed_threshold": 0.001,
+    "peak_courant": 9.16099532417,
+    "peak_courant_threshold": 5.0,
+    "n_l2_trials": 4,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

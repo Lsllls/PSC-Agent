@@ -1,0 +1,59 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "system";
+    object      fvSolution;
+}
+
+solvers
+{
+    p
+    {
+        solver          GAMG;
+        smoother        DILU;
+        tolerance       1e-8;
+        relTol          0.1;
+    }
+
+    pFinal
+    {
+        solver          GAMG;
+        smoother        DILU;
+        tolerance       1e-8;
+        relTol          0;
+    }
+
+    "(U|h|k|epsilon)"
+    {
+        solver          PBiCGStab;
+        preconditioner  DILU;
+        tolerance       1e-8;
+        relTol          0.1;
+    }
+}
+
+SIMPLE
+{
+    transonic                   yes;
+    consistent                  yes;
+    nNonOrthogonalCorrectors    0;
+}
+
+relaxationFactors
+{
+    fields
+    {
+        p           1;
+    }
+
+    equations
+    {
+        p           1;
+        U           0.9;
+        h           0.9;
+        k           0.9;
+        epsilon     0.9;
+    }
+}

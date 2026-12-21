@@ -1,0 +1,42 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volScalarField;
+    location "0";
+    object T;
+}
+
+dimensions [0 0 0 1 0 0 0];
+internalField uniform 1;
+boundaryField
+{
+    inlet
+    {
+        type fixedValue;
+        value uniform 1;
+    }
+    outlet
+    {
+        type zeroGradient;
+    }
+    obstacle
+    {
+        type zeroGradient;
+    }
+    bottom
+    {
+        type symmetryPlane;
+        patchType symmetryPlane;
+    }
+    top
+    {
+        type symmetryPlane;
+        patchType symmetryPlane;
+    }
+    defaultFaces
+    {
+        type empty;
+    }
+}
+

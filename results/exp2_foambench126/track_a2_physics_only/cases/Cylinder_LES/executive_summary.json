@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all applicable checks PASS and VERIFIED; for example, mesh_quality measured 22.1457266653 against a threshold of 70.0, and peak_courant measured 0.684927915269 against a threshold of 5.0. thermal_energy_equation is NOT_APPLICABLE for the isothermal solver; no checks are marked (UNCHECKED, UNVERIFIED).",
+  "key_metrics_cited": {
+    "mesh_quality_measured": 22.1457266653,
+    "mesh_quality_threshold": 70.0,
+    "peak_courant_measured": 0.684927915269,
+    "peak_courant_threshold": 5.0
+  },
+  "unchecked_items_acknowledged": []
+}

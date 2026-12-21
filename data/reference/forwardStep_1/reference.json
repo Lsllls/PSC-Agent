@@ -1,0 +1,89 @@
+{
+  "case_id": "forwardStep/1",
+  "independent": true,
+  "kind": "independently solved numerical benchmark reference",
+  "solver": "rhoCentralFoam",
+  "end_label": "4",
+  "input_digest": "2ad24b7099de39eeff84a4707e7c6d91373a245dab8560e146ce1b9b729888e9",
+  "nominal_bounds_m": [
+    [
+      0.0,
+      3.0
+    ],
+    [
+      0.0,
+      1.0
+    ],
+    [
+      -0.05,
+      0.05
+    ]
+  ],
+  "steady_converged": false,
+  "archive": "reference.tar.gz",
+  "archive_sha256": "05eb947ec69a2706123cb2182a2b43f136f65703a5c84ffbcac041a97b985b44",
+  "selected_prefix": "case/4",
+  "solver_log": "case/logs/rhoCentralFoam-1791704372170104600.log",
+  "commands": [
+    {
+      "argv": [
+        "printenv",
+        "WM_PROJECT_VERSION"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.5470000000204891,
+      "synthetic": false,
+      "log": "case/logs/printenv-1791704370130709300.log"
+    },
+    {
+      "argv": [
+        "blockMesh",
+        "-case",
+        "case"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.7029999999795109,
+      "synthetic": false,
+      "log": "case/logs/blockMesh-1791704370683116900.log"
+    },
+    {
+      "argv": [
+        "checkMesh",
+        "-case",
+        "case"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.7810000000172295,
+      "synthetic": false,
+      "log": "case/logs/checkMesh-1791704371374065100.log"
+    },
+    {
+      "argv": [
+        "rhoCentralFoam",
+        "-case",
+        "case"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 68.39000000001397,
+      "synthetic": false,
+      "log": "case/logs/rhoCentralFoam-1791704372170104600.log"
+    }
+  ],
+  "member_sha256": {
+    "case/constant/polyMesh/points": "cdd7a6480290b9b3bb8da5d3c01dd1f363d9620e3ab61d950244c6f68e9d9ca1",
+    "case/constant/polyMesh/faces": "c5766ae89fd9d150cf97db0a2f3829f7c3bb2cfafd0993d0cfd93ab3c48a7019",
+    "case/constant/polyMesh/owner": "87c62140cd587a3cd4c57be8f855f682ae6e5884b73e6f27bfe89052deee6b6b",
+    "case/constant/polyMesh/neighbour": "38c6645a7ffe5cacd7846dfb21c509250dee29d8c1179b7fe3d855cf893fcb57",
+    "case/4/U": "c09cf78a3953296b7768786a66fc9f129302ac86b522847cc673d3217abf9c4e",
+    "case/4/p": "76b789fd4e93483e053b125375aa5bf89221b031dea2966b5e45d413e02896fc",
+    "case/4/T": "7897c22acac49331c1c92cd6ae9f182f76d3d3e1dc2ee2ba5395f25c4452f3ba",
+    "case/4/rho": "7a435e23e9041d816b0e914b88731791bfc81f7f7856ee6e74791ae0d69bc0a5"
+  },
+  "derived_field_paths": {},
+  "initial_files": "initial_files.json",
+  "initial_files_sha256": "a3ed17b625e69347df47ee69e02d81835d4bd8852a24c6a0f983306b9c90a822"
+}

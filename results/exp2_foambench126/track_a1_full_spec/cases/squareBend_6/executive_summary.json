@@ -1,0 +1,9 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The locked record reports WARN because steady_simple_convergence did not pass: the run reached the fixed pseudo-time cap of 500 with limiter=True. All checks are VERIFIED, and the other listed checks passed.",
+  "key_metrics_cited": {
+    "pseudo_time_cap": 500,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

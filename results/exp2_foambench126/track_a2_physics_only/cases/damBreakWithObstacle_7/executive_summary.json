@@ -1,0 +1,14 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The final verdict is PASS, with all applicable checks verified and passed; thermal_energy_equation was NOT_APPLICABLE because this is an isothermal solver. Required fields were complete (3 of 3), peak Courant was 0.160492485859 against a threshold of 1.0, and pressure final residual was 9.94623599943e-07 against a threshold of 1e-06; the run used 2 PDE calls.",
+  "key_metrics_cited": {
+    "required_fields_complete_measured": 3,
+    "required_fields_complete_threshold": 3,
+    "peak_courant_measured": 0.160492485859,
+    "peak_courant_threshold": 1.0,
+    "pressure_final_residual_measured": 9.94623599943e-07,
+    "pressure_final_residual_threshold": 1e-06,
+    "n_pde_calls": 2
+  },
+  "unchecked_items_acknowledged": []
+}

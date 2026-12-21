@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with each listed check marked V=PASS and E=VERIFIED; verdict_reasons and amend_requests are empty. Peak Courant measured 0.498072214102 against 5.0, and final pressure residual measured 9.999920804e-07 against 1e-06; no unchecked items are listed.",
+  "key_metrics_cited": {
+    "peak_courant": 0.498072214102,
+    "pressure_final_residual": 9.999920804e-07,
+    "n_pde_calls": 4,
+    "n_l1_tx": 0,
+    "n_l2_trials": 3,
+    "n_l2_promotions": 1
+  },
+  "unchecked_items_acknowledged": []
+}

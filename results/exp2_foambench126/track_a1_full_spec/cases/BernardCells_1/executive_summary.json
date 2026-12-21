@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All checks passed with verified evidence, and no amendments were requested. The Boussinesq mass-closure check measured 0.00014506431325986358 against a limit of 0.001, and the peak Courant number was 0.661570400363 against a limit of 5.0. The final pressure residual was 9.99771771506e-07, just below its 1e-06 threshold.",
+  "key_metrics_cited": {
+    "boussinesq_mass_closed": 0.00014506431325986358,
+    "peak_courant": 0.661570400363,
+    "pressure_final_residual": 9.99771771506e-07
+  },
+  "unchecked_items_acknowledged": []
+}

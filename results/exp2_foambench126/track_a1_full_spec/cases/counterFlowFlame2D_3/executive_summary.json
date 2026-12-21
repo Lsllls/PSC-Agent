@@ -1,0 +1,9 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All checks passed with verified evidence, and no amendments were requested. The peak Courant number was 0.059468402219, below its limit of 0.4. The final pressure residual was 9.99995125872e-07, just below its limit of 1e-06.",
+  "key_metrics_cited": {
+    "peak_courant": 0.059468402219,
+    "pressure_final_residual": 9.99995125872e-07
+  },
+  "unchecked_items_acknowledged": []
+}

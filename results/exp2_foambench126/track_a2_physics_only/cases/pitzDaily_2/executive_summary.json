@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The sole warning was an implicit-solver advisory: the Courant number reached 2.06264509646 on the first step, above the 1.0 threshold, then fell to 0.50033374409. All other applicable checks passed. The thermal energy equation was not applicable because the solver is isothermal.",
+  "key_metrics_cited": {
+    "peak_courant": 2.06264509646,
+    "peak_courant_threshold": 1.0,
+    "peak_courant_after_first_step": 0.50033374409
+  },
+  "unchecked_items_acknowledged": []
+}

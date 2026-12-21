@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks passed and were verified; the thermal energy equation was not applicable because this is an isothermal solver. The run recorded 1 PDE call, with peak Courant 0.603688822009 and final pressure residual 9.95324868453e-07.",
+  "key_metrics_cited": {
+    "n_pde_calls": 1,
+    "peak_courant_measured": 0.603688822009,
+    "pressure_final_residual_measured": 9.95324868453e-07
+  },
+  "unchecked_items_acknowledged": []
+}

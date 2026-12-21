@@ -1,0 +1,39 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volScalarField;
+    location "0";
+    object k;
+}
+
+dimensions [0 2 -2 0 0 0 0];
+internalField uniform 0.00375;
+
+boundaryField
+{
+    lid
+    {
+        type kqRWallFunction;
+        value uniform 0.00375;
+    }
+    leftWall
+    {
+        type kqRWallFunction;
+        value uniform 0.00375;
+    }
+    rightWall
+    {
+        type kqRWallFunction;
+        value uniform 0.00375;
+    }
+    bottomWall
+    {
+        type kqRWallFunction;
+        value uniform 0.00375;
+    }
+    frontAndBack
+    {
+        type empty;
+    }
+}

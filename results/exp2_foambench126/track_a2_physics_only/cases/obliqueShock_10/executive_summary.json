@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with no verdict reasons or amendment requests. All listed checks are PASS and VERIFIED, including transient mass conservation (4.9210108732112894e-08 against 0.001) and peak Courant (0.516222611818 against 1.0). No unchecked items are present.",
+  "key_metrics_cited": {
+    "transient_mass_conservation_measured": 4.9210108732112894e-08,
+    "transient_mass_conservation_threshold": 0.001,
+    "peak_courant_measured": 0.516222611818,
+    "peak_courant_threshold": 1.0,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

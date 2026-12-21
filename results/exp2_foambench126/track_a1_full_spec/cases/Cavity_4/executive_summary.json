@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The locked verification record reports WARN, with peak_courant as the sole verdict reason. peak_courant was VERIFIED with measured 1.22702457218 against threshold 1.0 and carries an implicit_solver_advisory note. The remaining applicable checks are PASS, thermal_energy_equation is NOT_APPLICABLE for the isothermal solver, and no checks are marked UNCHECKED or UNVERIFIED.",
+  "key_metrics_cited": {
+    "peak_courant_measured": 1.22702457218,
+    "peak_courant_threshold": 1.0,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

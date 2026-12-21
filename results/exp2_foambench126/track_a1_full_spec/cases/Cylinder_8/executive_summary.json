@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS for Cylinder/8, with all applicable checks marked PASS and VERIFIED. The thermal energy equation check is NOT_APPLICABLE because the solver is isothermal. No checks are marked UNCHECKED or UNVERIFIED.",
+  "key_metrics_cited": {
+    "mesh_quality": 39.5079769501,
+    "mass_open": 1.551924542949242e-07,
+    "peak_courant": 0.289905221412,
+    "pressure_final_residual": 9.97267609295e-07,
+    "n_pde_calls": 2
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,86 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    object fvSolution;
+}
+
+solvers
+{
+    p_rgh
+    {
+        solver GAMG;
+        tolerance 1e-8;
+        relTol 0.05;
+        smoother GaussSeidel;
+    }
+    p_rghFinal
+    {
+        solver GAMG;
+        tolerance 1e-6;
+        relTol 0;
+        smoother GaussSeidel;
+    }
+    p
+    {
+        solver GAMG;
+        tolerance 1e-8;
+        relTol 0.05;
+        smoother GaussSeidel;
+    }
+    pFinal
+    {
+        solver GAMG;
+        tolerance 1e-6;
+        relTol 0;
+        smoother GaussSeidel;
+    }
+    U
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-8;
+        relTol 0.1;
+    }
+    UFinal
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-8;
+        relTol 0;
+    }
+    h
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-8;
+        relTol 0.1;
+    }
+    hFinal
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-8;
+        relTol 0;
+    }
+    rhoFinal
+    {
+        solver diagonal;
+    }
+    rho
+    {
+        solver diagonal;
+    }
+}
+
+PIMPLE
+{
+    nOuterCorrectors 1;
+    nCorrectors 2;
+    nNonOrthogonalCorrectors 0;
+    momentumPredictor yes;
+    pRefCell 0;
+    pRefValue 100000;
+}
+

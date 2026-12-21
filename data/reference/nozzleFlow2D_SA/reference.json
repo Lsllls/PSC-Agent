@@ -1,0 +1,148 @@
+{
+  "case_id": "nozzleFlow2D_SA",
+  "independent": true,
+  "kind": "independently solved numerical benchmark reference",
+  "solver": "interFoam",
+  "end_label": "1e-05",
+  "input_digest": "b8b2f3baba7010cc493cd9e474004b3543b62b78c73b8988a184d17ac5dd3fb7",
+  "nominal_bounds_m": [
+    [
+      0.0,
+      0.003
+    ],
+    [
+      0.0,
+      0.0015999999999999999
+    ],
+    [
+      -6.985750865359999e-05,
+      6.985750865359999e-05
+    ]
+  ],
+  "steady_converged": false,
+  "archive": "reference.tar.gz",
+  "archive_sha256": "7946c90ca6930ee593c45dbe6512f49b654b7f2cfec0ea6d77079887c1b2287a",
+  "selected_prefix": "case/1e-05",
+  "solver_log": "case/logs/interFoam-1792392624887009800.log",
+  "commands": [
+    {
+      "argv": [
+        "printenv",
+        "WM_PROJECT_VERSION"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.5149999999557622,
+      "synthetic": false,
+      "log": "case/logs/printenv-1792392619872101000.log"
+    },
+    {
+      "argv": [
+        "blockMesh",
+        "-case",
+        "case"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.7190000000409782,
+      "synthetic": false,
+      "log": "case/logs/blockMesh-1792392620387525100.log"
+    },
+    {
+      "argv": [
+        "topoSet",
+        "-case",
+        "case",
+        "-dict",
+        "system/topoSetDict.1"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.6099999999860302,
+      "synthetic": false,
+      "log": "case/logs/topoSet-1792392621105736400.log"
+    },
+    {
+      "argv": [
+        "refineMesh",
+        "-case",
+        "case",
+        "-dict",
+        "system/refineMeshDict",
+        "-overwrite"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.8429999999934807,
+      "synthetic": false,
+      "log": "case/logs/refineMesh-1792392621722545500.log"
+    },
+    {
+      "argv": [
+        "topoSet",
+        "-case",
+        "case",
+        "-dict",
+        "system/topoSetDict.2"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.7970000000204891,
+      "synthetic": false,
+      "log": "case/logs/topoSet-1792392622563319800.log"
+    },
+    {
+      "argv": [
+        "refineMesh",
+        "-case",
+        "case",
+        "-dict",
+        "system/refineMeshDict",
+        "-overwrite"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.7660000000032596,
+      "synthetic": false,
+      "log": "case/logs/refineMesh-1792392623360398400.log"
+    },
+    {
+      "argv": [
+        "checkMesh",
+        "-case",
+        "case"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.75,
+      "synthetic": false,
+      "log": "case/logs/checkMesh-1792392624116905200.log"
+    },
+    {
+      "argv": [
+        "interFoam",
+        "-case",
+        "case"
+      ],
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 23.92200000002049,
+      "synthetic": false,
+      "log": "case/logs/interFoam-1792392624887009800.log"
+    }
+  ],
+  "member_sha256": {
+    "case/constant/polyMesh/points": "77d8e373ef2ed1a3e7ddda61f93bf6b51d6e7f10565e9a42e919af40f37e5449",
+    "case/constant/polyMesh/faces": "bfd662de6c641f9408b08ab01cbb80085dca4b4eca03561537b7382ec34be728",
+    "case/constant/polyMesh/owner": "8f2123e5760a2f4e267a327d292d0fca241bf3d13736ef1fc16a193d3f224e54",
+    "case/constant/polyMesh/neighbour": "338237df560be82dad07a6d495a1d7c9c0bef9d115b4706e8b02a10d33a02536",
+    "case/1e-05/U": "f4fddad1f49aa20d87ee85a13bb754dcfcd566eac7351632e47843ca58e80dab",
+    "case/1e-05/alpha.fuel": "f1e9326c6f4c2bbcff4731d635d5147b54d98d65a983de487d07a280c7711c20",
+    "case/1e-05/p_rgh": "320e4531e634090db8931ece989df1088de6c38f26c5afd0bf9d9284cba50774",
+    "case/1e-05/nuTilda": "0d8a8a8bb487577b6c13ab6c44e9281302feaaee5cbfa3c5b91e483e58823b8f",
+    "case/1e-05/nut": "43595cd0d9aa8528674e89423276eb05f0c3b547692145d13d28dc4930ad76d5"
+  },
+  "derived_field_paths": {},
+  "initial_files": "initial_files.json",
+  "initial_files_sha256": "e75711cc96939c221a07cf52a6c30bb3260ddb270432cc3c0d36b8b2da881a7a"
+}

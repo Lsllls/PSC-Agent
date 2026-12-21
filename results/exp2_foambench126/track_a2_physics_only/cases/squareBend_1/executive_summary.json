@@ -1,0 +1,17 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS; all listed checks are marked PASS and VERIFIED, with no verdict reasons or amendment requests. The execution record includes a PDE call and no L1 transactions, L2 trials, or L2 promotions.",
+  "key_metrics_cited": {
+    "mesh_quality": 0.783311547348,
+    "positive_cell_volume": 8.586383804927642e-09,
+    "required_fields_complete": 7,
+    "mass_open": 1.8732419411380212e-05,
+    "steady_momentum_budget": 0.00048104518024855576,
+    "steady_energy_budget": 0.0002946170532005478,
+    "n_pde_calls": 1,
+    "n_l1_tx": 0,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

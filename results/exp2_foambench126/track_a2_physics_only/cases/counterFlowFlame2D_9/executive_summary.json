@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all listed checks marked PASS and VERIFIED. Mesh and field integrity, positivity, species normalization, transient mass conservation, peak Courant, and final pressure residual checks are reported as passing; no unchecked checks are present.",
+  "key_metrics_cited": {
+    "species_normalization": 1.5620837956475953e-12,
+    "transient_mass_conservation": 7.390651529531315e-06,
+    "peak_courant": 0.186627540524,
+    "pressure_final_residual": 9.99958939932e-07,
+    "n_pde_calls": 6
+  },
+  "unchecked_items_acknowledged": []
+}

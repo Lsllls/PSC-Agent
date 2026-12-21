@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All listed checks are PASS and VERIFIED. Peak Courant measured 0.202355484869 against a threshold of 0.25, and transient mass conservation measured 5.325406246415201e-08 against a threshold of 0.001.",
+  "key_metrics_cited": {
+    "peak_courant_measured": 0.202355484869,
+    "peak_courant_threshold": 0.25,
+    "transient_mass_conservation_measured": 5.325406246415201e-08,
+    "transient_mass_conservation_threshold": 0.001
+  },
+  "unchecked_items_acknowledged": []
+}

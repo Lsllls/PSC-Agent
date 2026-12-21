@@ -1,0 +1,48 @@
+{
+  "case_id": "damBreakWithObstacle/6",
+  "slug": "damBreakWithObstacle_6",
+  "solver": "interFoam",
+  "policy": "option_a_readonly_nontext_assets_only",
+  "assets": [
+    {
+      "rel_path": "system/blockMeshDict",
+      "asset_kind": "geometry_mesh",
+      "sha256": "0afd8000cfa34d503439121a590745c2c85cb889a27a1d9af5202b6e374b3cff",
+      "patch_names": [
+        "atmosphere",
+        "walls"
+      ],
+      "patch_types": {
+        "atmosphere": "patch",
+        "walls": "wall"
+      },
+      "summary": "1 hex block(s), nominal_cells=106393",
+      "description": "Read-only non-text multi-block/curved geometry mesh definition (Option a)."
+    },
+    {
+      "rel_path": "system/topoSetDict",
+      "asset_kind": "prep_dict",
+      "sha256": "14a9603a220704160f31c07c7bf88b0e77d0c08de3c6470171340ce546c15d78",
+      "description": "Read-only region selection / refinement mesh geometry dict."
+    },
+    {
+      "rel_path": "constant/dynamicMeshDict",
+      "asset_kind": "dynamic_mesh",
+      "sha256": "9cb479db3898097321415f07f5971795faf27ea223610eb813d57ae6544d228f",
+      "description": "Read-only interface AMR configuration dict."
+    }
+  ],
+  "registered_prep_ops": [
+    [
+      "topoSet"
+    ],
+    [
+      "subsetMesh",
+      "fluidCells",
+      "-overwrite",
+      "-patch",
+      "walls",
+      "-noFields"
+    ]
+  ]
+}

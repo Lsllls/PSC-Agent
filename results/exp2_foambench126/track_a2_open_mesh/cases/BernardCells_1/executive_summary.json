@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "BLOCK",
+  "summary": "The run is blocked because boussinesq_mass_closed measured 0.0011090203786155253 against a limit of 0.001, and the peak Courant number reached 6.62217904564 against a ceiling of 5.0. Both exceedances remained unresolved after 4 L2 trials with 0 promotions. All checks were verified, and all other checks passed.",
+  "key_metrics_cited": {
+    "boussinesq_mass_closed": 0.0011090203786155253,
+    "boussinesq_mass_closed_threshold": 0.001,
+    "peak_courant": 6.62217904564,
+    "peak_courant_threshold": 5.0,
+    "n_l2_trials": 4,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

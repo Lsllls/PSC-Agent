@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "BLOCK",
+  "summary": "The verified record reports BLOCK, driven by peak_courant measured at 85.4423514127 against a threshold of 5.0; the check note says it remained unresolved after L2. All other listed checks are PASS and VERIFIED; the record reports 4 L2 trials and 0 L2 promotions.",
+  "key_metrics_cited": {
+    "peak_courant": 85.4423514127,
+    "peak_courant_threshold": 5.0,
+    "n_l2_trials": 4,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

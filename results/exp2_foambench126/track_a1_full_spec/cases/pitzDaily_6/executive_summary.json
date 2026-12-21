@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "BLOCK",
+  "summary": "The run is BLOCKED on the verified peak_courant check, measured at 16.9627108199 against a threshold of 6.25. Other applicable listed checks pass; the thermal energy equation is not applicable for the isothermal solver. The proposed control.deltaT change requires human approval.",
+  "key_metrics_cited": {
+    "peak_courant_measured": 16.9627108199,
+    "peak_courant_threshold": 6.25,
+    "n_pde_calls": 1,
+    "n_l2_trials": 0
+  },
+  "unchecked_items_acknowledged": []
+}

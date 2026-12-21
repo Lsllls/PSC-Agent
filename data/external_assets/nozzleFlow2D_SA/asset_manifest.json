@@ -1,0 +1,69 @@
+{
+  "case_id": "nozzleFlow2D_SA",
+  "slug": "nozzleFlow2D_SA",
+  "solver": "interFoam",
+  "policy": "option_a_readonly_nontext_assets_only",
+  "assets": [
+    {
+      "rel_path": "system/blockMeshDict",
+      "asset_kind": "geometry_mesh",
+      "sha256": "a1c94400768fe6472048a27796619da533ebba62f160656ae0725dd27b36e1cf",
+      "patch_names": [
+        "atmosphere",
+        "axis",
+        "back",
+        "front",
+        "inlet",
+        "walls"
+      ],
+      "patch_types": {
+        "axis": "empty",
+        "inlet": "patch",
+        "walls": "wall",
+        "atmosphere": "patch",
+        "front": "wedge",
+        "back": "wedge"
+      },
+      "summary": "4 hex block(s), nominal_cells=4925",
+      "description": "Read-only non-text multi-block/curved geometry mesh definition (Option a)."
+    },
+    {
+      "rel_path": "system/topoSetDict.1",
+      "asset_kind": "prep_dict",
+      "sha256": "a7fe3487f8f83ade931b262491cdbd86363ac0b8d604712de21f2914a41ed72a",
+      "description": "Read-only region selection / refinement mesh geometry dict."
+    },
+    {
+      "rel_path": "system/topoSetDict.2",
+      "asset_kind": "prep_dict",
+      "sha256": "d853598fb5480ffcaa141b40806fa402c164e5444f21c6bb3344650e42e4630e",
+      "description": "Read-only region selection / refinement mesh geometry dict."
+    },
+    {
+      "rel_path": "system/refineMeshDict",
+      "asset_kind": "prep_dict",
+      "sha256": "69ac84d5f6f8f577daee9e93bfbbe0068798e49322ebcd2f9f55a4ba80c3236d",
+      "description": "Read-only region selection / refinement mesh geometry dict."
+    }
+  ],
+  "registered_prep_ops": [
+    [
+      "topoSet",
+      "-dict",
+      "system/topoSetDict.1"
+    ],
+    [
+      "refineMesh",
+      "-overwrite"
+    ],
+    [
+      "topoSet",
+      "-dict",
+      "system/topoSetDict.2"
+    ],
+    [
+      "refineMesh",
+      "-overwrite"
+    ]
+  ]
+}

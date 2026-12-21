@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The deterministic verification record reports PASS, with all applicable checks marked PASS and VERIFIED. The thermal_energy_equation check was NOT_APPLICABLE because the solver is isothermal; no checks are marked unchecked or unverified.",
+  "key_metrics_cited": {
+    "n_pde_calls": 1,
+    "n_l1_tx": 0,
+    "peak_courant_measured": 0.505224325554,
+    "pressure_final_residual_measured": 9.87057420489e-07
+  },
+  "unchecked_items_acknowledged": []
+}

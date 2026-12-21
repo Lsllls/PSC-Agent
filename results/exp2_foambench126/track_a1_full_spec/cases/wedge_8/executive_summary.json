@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports a PASS, with all listed checks marked PASS and VERIFIED. Mesh quality, transient mass conservation, and peak Courant are within their recorded thresholds; no checks are listed as unchecked or unverified.",
+  "key_metrics_cited": {
+    "mesh_quality": 14.8208012227,
+    "transient_mass_conservation": 8.431161963449084e-08,
+    "peak_courant": 0.407440623352,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

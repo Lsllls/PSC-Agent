@@ -1,0 +1,18 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS; all applicable verification checks are PASS/VERIFIED, including mesh quality, positive cell volume, field finiteness and shape, required fields, shallow-water volume conservation, and peak Courant. The thermal energy equation is NOT_APPLICABLE for the isothermal solver, and no checks are marked UNCHECKED or UNVERIFIED.",
+  "key_metrics_cited": {
+    "positive_cell_volume_m3": 0.0024999999999999896,
+    "required_fields_complete_measured": 2,
+    "required_fields_complete_threshold": 2,
+    "shallow_water_volume_conservation_measured": 4.099873218699202e-11,
+    "shallow_water_volume_conservation_threshold": 0.001,
+    "peak_courant_measured": 0.755758578986,
+    "peak_courant_threshold": 1.0,
+    "n_pde_calls": 1,
+    "n_l1_tx": 0,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

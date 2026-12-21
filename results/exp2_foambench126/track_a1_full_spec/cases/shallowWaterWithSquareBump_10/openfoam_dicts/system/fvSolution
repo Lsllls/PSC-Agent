@@ -1,0 +1,54 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    object fvSolution;
+}
+
+solvers
+{
+    h
+    {
+        solver PBiCGStab;
+        preconditioner DIC;
+        tolerance 1e-08;
+        relTol 0;
+    }
+    hFinal
+    {
+        solver PBiCGStab;
+        preconditioner DIC;
+        tolerance 1e-06;
+        relTol 0;
+    }
+    p
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-08;
+        relTol 0;
+    }
+    pFinal
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-06;
+        relTol 0;
+    }
+}
+
+PISO
+{
+    nCorrectors 2;
+    nNonOrthogonalCorrectors 0;
+}
+
+PIMPLE
+{
+    nOuterCorrectors 1;
+    nCorrectors 2;
+    nNonOrthogonalCorrectors 0;
+    momentumPredictor no;
+}
+

@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The run is WARN because startup_courant measured 8.17230269834 against a threshold of 6.25, due to a step-1 startup spike; the subsequent value was 5.01067076664, at or below the threshold. All other applicable checks passed; thermal_energy_equation was not applicable for the isothermal solver, and no items were marked unchecked or unverified.",
+  "key_metrics_cited": {
+    "startup_courant_measured": 8.17230269834,
+    "startup_courant_threshold": 6.25,
+    "startup_courant_after": 5.01067076664
+  },
+  "unchecked_items_acknowledged": []
+}

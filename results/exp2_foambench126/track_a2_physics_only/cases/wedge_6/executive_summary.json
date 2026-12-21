@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All eight checks passed and were verified, including mesh quality, field completeness, positive temperature and density, transient mass conservation, and peak Courant. The peak Courant was 0.525180068354 against a threshold of 1.0; no unchecked items were present.",
+  "key_metrics_cited": {
+    "peak_courant": 0.525180068354,
+    "transient_mass_conservation": 1.9294459584476428e-13,
+    "n_pde_calls": 2,
+    "n_l1_tx": 2,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

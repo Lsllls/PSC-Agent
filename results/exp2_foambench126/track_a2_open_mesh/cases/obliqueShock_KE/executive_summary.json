@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All listed checks are PASS and VERIFIED, including required-field completeness, positivity, and transient mass conservation. No unchecked or unverified items are present.",
+  "key_metrics_cited": {
+    "required_fields_complete": 7,
+    "transient_mass_conservation": 5.2129814223688475e-08,
+    "peak_courant": 0.410226661934,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

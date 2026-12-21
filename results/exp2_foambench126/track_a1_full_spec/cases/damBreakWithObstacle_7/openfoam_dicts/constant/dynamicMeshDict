@@ -1,0 +1,31 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "constant";
+    object dynamicMeshDict;
+}
+
+topoChanger
+{
+    type refiner;
+    libs ("libfvMeshTopoChangers.so");
+    mover none;
+    refineInterval 1;
+    field alpha.water;
+    lowerRefineLevel 0.001;
+    upperRefineLevel 0.999;
+    nBufferLayers 1;
+    maxRefinement 2;
+    maxCells 200000;
+    correctFluxes
+    (
+        (phi none)
+        (nHatf none)
+        (rhoPhi none)
+        (alphaPhi.water none)
+        (ghf none)
+    );
+    dumpLevel true;
+}

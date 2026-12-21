@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS for counterFlowFlame2D/5, with every listed check marked PASS and VERIFIED. No verdict reasons or amendment requests are recorded, and no unchecked or unverified checks are present.",
+  "key_metrics_cited": {
+    "required_fields_complete": 9,
+    "transient_mass_conservation": 3.650011361567993e-07,
+    "peak_courant": 0.146161300758,
+    "pressure_final_residual": 9.99909644916e-07
+  },
+  "unchecked_items_acknowledged": []
+}

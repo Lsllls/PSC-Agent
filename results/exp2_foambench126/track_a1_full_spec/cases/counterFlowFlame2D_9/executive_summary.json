@@ -1,0 +1,14 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with no verdict reasons or amendment requests. All checks are marked PASS and VERIFIED; the record reports 2 PDE calls, 1 L1 transaction, and 0 L2 trials or promotions. No (UNCHECKED, UNVERIFIED) items are present.",
+  "key_metrics_cited": {
+    "peak_courant": 0.0474853334201,
+    "pressure_final_residual": 9.99889945759e-07,
+    "transient_mass_conservation": 1.5839464911487704e-09,
+    "n_pde_calls": 2,
+    "n_l1_tx": 1,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

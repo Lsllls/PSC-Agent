@@ -1,0 +1,17 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked verification record reports PASS, and every listed check is marked V=PASS and E=VERIFIED. Recorded values for Boussinesq mass closure (0.00012176610856933167 against 0.001), peak Courant (0.0822260816236 against 5.0), and final pressure residual (9.99666824138e-07 against 1e-06) satisfy their thresholds. The run recorded 3 PDE calls, 1 L1 transaction, 1 L2 trial, and 1 L2 promotion; no unchecked or unverified items are present.",
+  "key_metrics_cited": {
+    "boussinesq_mass_closed_measured": 0.00012176610856933167,
+    "boussinesq_mass_closed_threshold": 0.001,
+    "peak_courant_measured": 0.0822260816236,
+    "peak_courant_threshold": 5.0,
+    "pressure_final_residual_measured": 9.99666824138e-07,
+    "pressure_final_residual_threshold": 1e-06,
+    "n_pde_calls": 3,
+    "n_l1_tx": 1,
+    "n_l2_trials": 1,
+    "n_l2_promotions": 1
+  },
+  "unchecked_items_acknowledged": []
+}

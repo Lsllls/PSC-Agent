@@ -1,0 +1,28 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "constant";
+    object momentumTransport;
+}
+
+simulationType LES;
+
+LES
+{
+    model dynamicKEqn;
+    turbulence on;
+    printCoeffs on;
+    delta cubeRootVol;
+
+    cubeRootVolCoeffs
+    {
+        deltaCoeff 1;
+    }
+
+    dynamicKEqnCoeffs
+    {
+        filter simple;
+    }
+}

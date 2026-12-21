@@ -1,0 +1,22 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "constant";
+    object physicalProperties;
+}
+phases (water air);
+water
+{
+    viscosityModel constant;
+    nu [0 2 -1 0 0 0 0] 1e-05;
+    rho [1 -3 0 0 0 0 0] 1000.0;
+}
+air
+{
+    viscosityModel constant;
+    nu [0 2 -1 0 0 0 0] 0.0001;
+    rho [1 -3 0 0 0 0 0] 1.0;
+}
+sigma [1 0 -2 0 0 0 0] 0.07;

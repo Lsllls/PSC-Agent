@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks for Cylinder_SA passed and were verified, including mesh quality, positive cell volume, field integrity and completeness, and mass balance. The peak Courant number was 0.120833655288, and the final pressure residual of 9.99198019566e-07 was below its threshold of 1e-06. The thermal energy equation check was inapplicable because the solver is isothermal.",
+  "key_metrics_cited": {
+    "peak_courant": 0.120833655288,
+    "pressure_final_residual": 9.99198019566e-07,
+    "pressure_final_residual_threshold": 1e-06
+  },
+  "unchecked_items_acknowledged": []
+}

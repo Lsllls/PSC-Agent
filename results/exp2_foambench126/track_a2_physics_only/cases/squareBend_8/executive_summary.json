@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The final verdict is PASS, and every listed check is marked PASS/VERIFIED. The reported mass-open and steady momentum and energy budget measurements are below their respective thresholds; steady convergence is PASS/VERIFIED with limiter_active=True.",
+  "key_metrics_cited": {
+    "mass_open_measured": 4.807824020789517e-06,
+    "steady_momentum_budget_measured": 2.6817331776253024e-05,
+    "steady_energy_budget_measured": 1.4136270451808931e-05,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

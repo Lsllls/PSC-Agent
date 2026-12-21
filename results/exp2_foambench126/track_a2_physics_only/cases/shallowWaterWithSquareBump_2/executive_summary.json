@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The final verdict is PASS, with all applicable checks marked PASS and VERIFIED. The thermal energy equation is NOT_APPLICABLE for the isothermal solver; no checks are marked unchecked.",
+  "key_metrics_cited": {
+    "shallow_water_volume_conservation": 3.577858495584784e-11,
+    "peak_courant": 0.154294317042,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

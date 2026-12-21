@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "BLOCK",
+  "summary": "The final verdict is BLOCK because boussinesq_mass_closed is BLOCK (VERIFIED): measured 0.0017485997521190667 exceeds the threshold of 0.001, with an exceedance ratio of 1.7486, and is noted as unresolved after L2. All listed checks are VERIFIED; no (UNCHECKED, UNVERIFIED) items are present.",
+  "key_metrics_cited": {
+    "boussinesq_mass_closed_measured": 0.0017485997521190667,
+    "boussinesq_mass_closed_threshold": 0.001,
+    "boussinesq_mass_closed_exceedance_ratio": 1.7486
+  },
+  "unchecked_items_acknowledged": []
+}

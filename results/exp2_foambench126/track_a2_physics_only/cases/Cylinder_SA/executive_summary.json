@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The verification record reports PASS, with all applicable checks marked VERIFIED; the thermal energy equation check is NOT_APPLICABLE for the isothermal solver. No checks are marked (UNCHECKED, UNVERIFIED).",
+  "key_metrics_cited": {
+    "mesh_quality": 39.5080694262,
+    "mass_open": 3.706999818220425e-09,
+    "peak_courant": 0.0483323627879,
+    "pressure_final_residual": 9.9817046691e-07,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

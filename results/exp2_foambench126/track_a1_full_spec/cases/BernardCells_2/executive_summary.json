@@ -1,0 +1,15 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The locked deterministic record reports WARN, with verdict reason peak_courant: the measured peak Courant value is 1.08185747381 against a threshold of 1.0, and the check is VERIFIED with an implicit_solver_advisory. All other recorded checks are PASS and VERIFIED, including pressure_final_residual at 9.99835736353e-07 against 1e-06. No checks are marked UNCHECKED or UNVERIFIED; the run recorded 1 PDE call, 0 L1 transactions, 0 L2 trials, and 0 L2 promotions.",
+  "key_metrics_cited": {
+    "peak_courant": 1.08185747381,
+    "peak_courant_threshold": 1.0,
+    "pressure_final_residual": 9.99835736353e-07,
+    "pressure_final_residual_threshold": 1e-06,
+    "n_pde_calls": 1,
+    "n_l1_tx": 0,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

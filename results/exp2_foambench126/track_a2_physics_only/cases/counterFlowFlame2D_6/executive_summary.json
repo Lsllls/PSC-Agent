@@ -1,0 +1,14 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with every listed check marked VERIFIED. No unchecked items are present.",
+  "key_metrics_cited": {
+    "required_fields_complete": 9,
+    "temperature_positivity_K": 293.000041248,
+    "density_positivity_kg_m3": 0.149243419454,
+    "species_normalization": 1.297184581972033e-12,
+    "transient_mass_conservation": 4.403508654080491e-09,
+    "peak_courant": 0.330088475588,
+    "pressure_final_residual": 9.99999367852e-07
+  },
+  "unchecked_items_acknowledged": []
+}

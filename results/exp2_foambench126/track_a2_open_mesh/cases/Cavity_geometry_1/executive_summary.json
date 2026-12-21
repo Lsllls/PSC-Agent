@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks passed and were verified, including mesh quality, positive cell volume, field finiteness and shape, and required field completeness. The mass closure metric was 7.05182790775483e-11, the peak Courant number was 0.227524051835, and the final pressure residual was 9.99996670105e-07, just below its 1e-06 threshold. The thermal energy equation check was not applicable because the solver is isothermal.",
+  "key_metrics_cited": {
+    "mass_closed": 7.05182790775483e-11,
+    "peak_courant": 0.227524051835,
+    "pressure_final_residual": 9.99996670105e-07,
+    "pressure_final_residual_threshold": 1e-06
+  },
+  "unchecked_items_acknowledged": []
+}

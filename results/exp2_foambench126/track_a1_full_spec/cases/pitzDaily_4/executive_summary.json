@@ -1,0 +1,9 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks passed and were verified, including the mesh, field integrity, and open-boundary mass balance checks. The peak Courant number was 2.7104118645 against a limit of 5.0, and the final pressure residual was 9.99994326844e-07, just below its limit of 1e-06. The thermal energy equation check was not applicable because the solver is isothermal.",
+  "key_metrics_cited": {
+    "peak_courant": 2.7104118645,
+    "pressure_final_residual": 9.99994326844e-07
+  },
+  "unchecked_items_acknowledged": []
+}

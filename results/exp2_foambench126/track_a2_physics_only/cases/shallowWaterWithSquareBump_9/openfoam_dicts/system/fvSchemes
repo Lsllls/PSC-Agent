@@ -1,0 +1,34 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    object fvSchemes;
+}
+ddtSchemes
+{
+    default Euler;
+}
+gradSchemes
+{
+    default Gauss linear;
+}
+divSchemes
+{
+    default Gauss upwind;
+    div(hU) Gauss upwind;
+    div(phiv,h) Gauss limitedLinear 1;
+    div(phiv,hU) Gauss limitedLinearV 1;
+}
+laplacianSchemes
+{
+    default Gauss linear orthogonal;
+}
+interpolationSchemes
+{
+    default linear;
+}
+snGradSchemes
+{
+    default orthogonal;
+}

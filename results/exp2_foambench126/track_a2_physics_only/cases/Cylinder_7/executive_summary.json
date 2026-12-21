@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "Mesh quality, positive cell volume, field finiteness and shape, required fields, open-mass balance, peak Courant, and final pressure residual all passed verification. The thermal energy equation was not applicable for the isothermal solver, and no checks were marked unchecked or unverified.",
+  "key_metrics_cited": {
+    "mesh_quality_measured": 39.5079769501,
+    "positive_cell_volume_m3": 0.0040886362622747745,
+    "mass_open_measured": 4.126865515985401e-11,
+    "peak_courant_measured": 0.00794523081769,
+    "pressure_final_residual_measured": 9.99172462621e-07,
+    "n_pde_calls": 3
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks passed and were VERIFIED; thermal_energy_equation was NOT_APPLICABLE because the solver is isothermal. Peak Courant, VOF phase-volume conservation, and final pressure residual were within their recorded thresholds.",
+  "key_metrics_cited": {
+    "peak_courant": 0.523141851921,
+    "vof_phase_volume_conservation": 0.0004342099167035267,
+    "pressure_final_residual": 9.99743047854e-09,
+    "n_pde_calls": 2
+  },
+  "unchecked_items_acknowledged": []
+}

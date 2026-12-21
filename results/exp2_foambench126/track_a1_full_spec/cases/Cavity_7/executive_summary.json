@@ -1,0 +1,9 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The sole reason for WARN was the verified peak Courant number of 1.59665001793, which exceeded the 1.0 threshold and was flagged as an implicit-solver advisory. All other applicable checks passed, including mass closure and the final pressure residual. The thermal energy equation check was not applicable because the solver is isothermal.",
+  "key_metrics_cited": {
+    "peak_courant": 1.59665001793,
+    "peak_courant_threshold": 1.0
+  },
+  "unchecked_items_acknowledged": []
+}

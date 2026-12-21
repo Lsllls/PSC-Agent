@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The final verdict is PASS, with no verdict reasons or amendment requests; all listed checks report PASS and VERIFIED. Peak Courant measured 0.252762753732 against a threshold of 1.0, and transient mass conservation measured 1.686240053342042e-07 against a threshold of 0.001.",
+  "key_metrics_cited": {
+    "mesh_quality": 14.8208012227,
+    "transient_mass_conservation": 1.686240053342042e-07,
+    "peak_courant": 0.252762753732,
+    "n_pde_calls": 2
+  },
+  "unchecked_items_acknowledged": []
+}

@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with every listed check marked PASS and VERIFIED. Transient mass conservation and peak Courant are within their recorded thresholds, and all required fields are complete; no unchecked or unverified items are present.",
+  "key_metrics_cited": {
+    "transient_mass_conservation_measured": 5.025834246919787e-08,
+    "transient_mass_conservation_threshold": 0.001,
+    "peak_courant_measured": 0.251181081206,
+    "peak_courant_threshold": 1.0,
+    "required_fields_complete_measured": 4,
+    "required_fields_complete_threshold": 4
+  },
+  "unchecked_items_acknowledged": []
+}

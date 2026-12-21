@@ -1,0 +1,105 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "system";
+    object blockMeshDict;
+}
+
+convertToMeters 1;
+
+vertices
+(
+    (0   0   -0.05)
+    (0.6 0   -0.05)
+    (0.6 0.2 -0.05)
+    (0   0.2 -0.05)
+    (3   0.2 -0.05)
+    (3   1   -0.05)
+    (0.6 1   -0.05)
+    (0   1   -0.05)
+    (0   0    0.05)
+    (0.6 0    0.05)
+    (0.6 0.2  0.05)
+    (0   0.2  0.05)
+    (3   0.2  0.05)
+    (3   1    0.05)
+    (0.6 1    0.05)
+    (0   1    0.05)
+);
+
+blocks
+(
+    hex (0 1 2 3 8 9 10 11) (48 16 1) simpleGrading (1 1 1)
+    hex (3 2 6 7 11 10 14 15) (48 64 1) simpleGrading (1 1 1)
+    hex (2 4 5 6 10 12 13 14) (192 64 1) simpleGrading (1 1 1)
+);
+
+edges
+(
+);
+
+boundary
+(
+    inlet
+    {
+        type patch;
+        faces
+        (
+            (0 8 11 3)
+            (3 11 15 7)
+        );
+    }
+    outlet
+    {
+        type patch;
+        faces
+        (
+            (4 5 13 12)
+        );
+    }
+    bottom
+    {
+        type symmetryPlane;
+        faces
+        (
+            (0 1 9 8)
+        );
+    }
+    top
+    {
+        type symmetryPlane;
+        faces
+        (
+            (7 15 14 6)
+            (6 14 13 5)
+        );
+    }
+    obstacle
+    {
+        type patch;
+        faces
+        (
+            (1 2 10 9)
+            (2 4 12 10)
+        );
+    }
+    defaultFaces
+    {
+        type empty;
+        faces
+        (
+            (0 3 2 1)
+            (8 9 10 11)
+            (3 7 6 2)
+            (11 10 14 15)
+            (2 6 5 4)
+            (10 12 13 14)
+        );
+    }
+);
+
+mergePatchPairs
+(
+);

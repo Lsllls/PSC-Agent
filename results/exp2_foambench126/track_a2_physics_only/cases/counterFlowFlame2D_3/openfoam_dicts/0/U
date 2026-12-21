@@ -1,0 +1,18 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volVectorField;
+    location "0";
+    object U;
+}
+dimensions [0 1 -1 0 0 0 0];
+internalField uniform (0 0 0);
+boundaryField
+{
+    fuelInlet { type fixedValue; value uniform (0.1 0 0); }
+    airInlet { type fixedValue; value uniform (-0.2 0 0); }
+    outletBottom { type pressureInletOutletVelocity; value uniform (0 0 0); }
+    outletTop { type pressureInletOutletVelocity; value uniform (0 0 0); }
+    frontAndBack { type empty; }
+}

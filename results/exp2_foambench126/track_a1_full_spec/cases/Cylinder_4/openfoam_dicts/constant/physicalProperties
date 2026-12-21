@@ -1,0 +1,19 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      physicalProperties;
+}
+
+viscosityModel  constant;
+nu              [0 2 -1 0 0 0 0] 0.1;
+
+transportModel  CrossPowerLaw;
+CrossPowerLawCoeffs
+{
+    nu0     [0 2 -1 0 0 0 0] 0.1;
+    nuInf   [0 2 -1 0 0 0 0] 10.0;
+    m       [0 0 1 0 0 0 0] 0.4;
+    n       [0 0 0 0 0 0 0] 3.0;
+}

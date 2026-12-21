@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "BLOCK",
+  "summary": "The sole reason for the BLOCK verdict was boussinesq_mass_closed: its verified value of 0.0012481412150503169 exceeded the threshold of 0.001. The check remained unresolved after 4 L2 trials with 0 promotions. All other checks were verified and passed.",
+  "key_metrics_cited": {
+    "boussinesq_mass_closed_measured": 0.0012481412150503169,
+    "boussinesq_mass_closed_threshold": 0.001,
+    "n_l2_trials": 4,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

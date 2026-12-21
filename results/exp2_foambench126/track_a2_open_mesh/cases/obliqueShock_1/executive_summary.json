@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all listed checks marked PASS and VERIFIED. Required fields were complete (4 of 4); peak Courant was 0.443974336248 against 1.0, and transient mass conservation measured 6.412380988069416e-14 against 0.001.",
+  "key_metrics_cited": {
+    "required_fields_complete": 4,
+    "peak_courant": 0.443974336248,
+    "transient_mass_conservation": 6.412380988069416e-14
+  },
+  "unchecked_items_acknowledged": []
+}

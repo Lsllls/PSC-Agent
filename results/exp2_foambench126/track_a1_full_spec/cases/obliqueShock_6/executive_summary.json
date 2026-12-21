@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked deterministic verification record reports PASS, with every listed check marked PASS and VERIFIED. No checks are marked UNCHECKED or UNVERIFIED, and the run recorded 1 PDE call, 0 L1 transactions, 0 L2 trials, and 0 L2 promotions.",
+  "key_metrics_cited": {
+    "n_pde_calls": 1,
+    "n_l1_tx": 0,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

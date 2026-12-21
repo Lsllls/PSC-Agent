@@ -1,0 +1,9 @@
+{
+  "reported_verdict": "BLOCK",
+  "summary": "The sole blocker was the verified peak Courant number of 5.23147090269, which exceeded the ceiling of 5.0. All other applicable checks passed; the thermal energy equation check was not applicable because the solver is isothermal.",
+  "key_metrics_cited": {
+    "peak_courant": 5.23147090269,
+    "peak_courant_threshold": 5.0
+  },
+  "unchecked_items_acknowledged": []
+}

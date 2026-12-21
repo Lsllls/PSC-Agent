@@ -1,0 +1,1439 @@
+{
+  "total_cases": 126,
+  "all_end_times_preserved": true,
+  "a2_open_mesh_count": 24,
+  "diffs": [
+    {
+      "case_id": "BernardCells/1",
+      "solver": "buoyantFoam",
+      "removed_en": [
+        "Run to 1000 s with a fixed time step of 1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 1 s，算至 1000 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "BernardCells/2",
+      "solver": "buoyantFoam",
+      "removed_en": [
+        "Run to 1000 s with a fixed time step of 1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 1 s，算至 1000 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "BernardCells/3",
+      "solver": "buoyantFoam",
+      "removed_en": [
+        "Run to 1000 s with a fixed time step of 1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 1 s，算至 1000 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "BernardCells/4",
+      "solver": "buoyantFoam",
+      "removed_en": [
+        "Run to 1000 s with a fixed time step of 1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 1 s，算至 1000 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "BernardCells/5",
+      "solver": "buoyantFoam",
+      "removed_en": [
+        "Run to 1000 s with a fixed time step of 1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 1 s，算至 1000 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "BernardCells/6",
+      "solver": "buoyantFoam",
+      "removed_en": [
+        "Run to 1000 s with a fixed time step of 1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 1 s，算至 1000 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "BernardCells/7",
+      "solver": "buoyantFoam",
+      "removed_en": [
+        "Run to 1000 s with a fixed time step of 1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 1 s，算至 1000 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "BernardCells/8",
+      "solver": "buoyantFoam",
+      "removed_en": [
+        "Run to 1000 s with a fixed time step of 1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 1 s，算至 1000 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "BernardCells/9",
+      "solver": "buoyantFoam",
+      "removed_en": [
+        "Run to 1000 s with a fixed time step of 1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 1 s，算至 1000 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "BernardCells/10",
+      "solver": "buoyantFoam",
+      "removed_en": [
+        "Run to 1000 s with a fixed time step of 1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 1 s，算至 1000 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cavity/1",
+      "solver": "pisoFoam",
+      "removed_en": [
+        "Run to 10 s with a fixed time step of 0.005 s.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.005 s，算至 10 s。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cavity/2",
+      "solver": "pisoFoam",
+      "removed_en": [
+        "Run to 10 s with a fixed time step of 0.005 s.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.005 s，算至 10 s。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cavity/3",
+      "solver": "pisoFoam",
+      "removed_en": [
+        "Run to 10 s with a fixed time step of 0.005 s.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.005 s，算至 10 s。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cavity/4",
+      "solver": "pisoFoam",
+      "removed_en": [
+        "Run to 10 s with a fixed time step of 0.005 s.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.005 s，算至 10 s。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cavity/5",
+      "solver": "pisoFoam",
+      "removed_en": [
+        "Run to 10 s with a fixed time step of 0.005 s.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.005 s，算至 10 s。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cavity/6",
+      "solver": "pisoFoam",
+      "removed_en": [
+        "Run to 10 s with a fixed time step of 0.005 s.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.005 s，算至 10 s。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cavity/7",
+      "solver": "pisoFoam",
+      "removed_en": [
+        "Run to 10 s with a fixed time step of 0.005 s.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.005 s，算至 10 s。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cavity/8",
+      "solver": "pisoFoam",
+      "removed_en": [
+        "Run to 10 s with a fixed time step of 0.005 s.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.005 s，算至 10 s。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cavity/9",
+      "solver": "pisoFoam",
+      "removed_en": [
+        "Run to 10 s with a fixed time step of 0.005 s.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.005 s，算至 10 s。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cavity/10",
+      "solver": "pisoFoam",
+      "removed_en": [
+        "Run to 10 s with a fixed time step of 0.005 s.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.005 s，算至 10 s。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cylinder/1",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Run to 0.5 s with a fixed time step of 0.0025 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.0025 s，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cylinder/2",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Run to 0.5 s with a fixed time step of 0.0025 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.0025 s，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cylinder/3",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Run to 0.5 s with a fixed time step of 0.0025 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.0025 s，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cylinder/4",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Run to 0.5 s with a fixed time step of 0.0025 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.0025 s，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cylinder/5",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Run to 0.5 s with a fixed time step of 0.0025 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.0025 s，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cylinder/6",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Run to 0.5 s with a fixed time step of 0.0025 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.0025 s，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cylinder/7",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Run to 0.5 s with a fixed time step of 0.0025 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.0025 s，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cylinder/8",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Run to 0.5 s with a fixed time step of 0.0025 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.0025 s，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cylinder/9",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Run to 0.5 s with a fixed time step of 0.0025 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.0025 s，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cylinder/10",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Run to 0.5 s with a fixed time step of 0.0025 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.0025 s，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "counterFlowFlame2D/1",
+      "solver": "reactingFoam",
+      "removed_en": [
+        "Start with a time step of 1e-6 s, adjust it using maxCo = 0.4, and run to 0.5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-6 s，按 maxCo=0.4 自适应调步，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "counterFlowFlame2D/2",
+      "solver": "reactingFoam",
+      "removed_en": [
+        "Start with a time step of 1e-6 s, adjust it using maxCo = 0.4, and run to 0.5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-6 s，按 maxCo=0.4 自适应调步，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "counterFlowFlame2D/3",
+      "solver": "reactingFoam",
+      "removed_en": [
+        "Start with a time step of 1e-6 s, adjust it using maxCo = 0.4, and run to 0.5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-6 s，按 maxCo=0.4 自适应调步，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "counterFlowFlame2D/4",
+      "solver": "reactingFoam",
+      "removed_en": [
+        "Start with a time step of 1e-6 s, adjust it using maxCo = 0.4, and run to 0.5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-6 s，按 maxCo=0.4 自适应调步，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "counterFlowFlame2D/5",
+      "solver": "reactingFoam",
+      "removed_en": [
+        "Start with a time step of 1e-6 s, adjust it using maxCo = 0.4, and run to 0.5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-6 s，按 maxCo=0.4 自适应调步，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "counterFlowFlame2D/6",
+      "solver": "reactingFoam",
+      "removed_en": [
+        "Start with a time step of 1e-6 s, adjust it using maxCo = 0.4, and run to 0.5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-6 s，按 maxCo=0.4 自适应调步，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "counterFlowFlame2D/7",
+      "solver": "reactingFoam",
+      "removed_en": [
+        "Start with a time step of 1e-6 s, adjust it using maxCo = 0.4, and run to 0.5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-6 s，按 maxCo=0.4 自适应调步，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "counterFlowFlame2D/8",
+      "solver": "reactingFoam",
+      "removed_en": [
+        "Start with a time step of 1e-6 s, adjust it using maxCo = 0.4, and run to 0.5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-6 s，按 maxCo=0.4 自适应调步，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "counterFlowFlame2D/9",
+      "solver": "reactingFoam",
+      "removed_en": [
+        "Start with a time step of 1e-6 s, adjust it using maxCo = 0.4, and run to 0.5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-6 s，按 maxCo=0.4 自适应调步，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "counterFlowFlame2D/10",
+      "solver": "reactingFoam",
+      "removed_en": [
+        "Start with a time step of 1e-6 s, adjust it using maxCo = 0.4, and run to 0.5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-6 s，按 maxCo=0.4 自适应调步，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "damBreakWithObstacle/1",
+      "solver": "interFoam",
+      "removed_en": [
+        "Start with a time step of 0.001 s, adjust it using maxCo = 0.5 and maxAlphaCo = 0.5, and run to 0.1 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.001 s，按 maxCo=0.5、maxAlphaCo=0.5 自适应调步，算至 0.1 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "damBreakWithObstacle/2",
+      "solver": "interFoam",
+      "removed_en": [
+        "Start with a time step of 0.001 s, adjust it using maxCo = 0.5 and maxAlphaCo = 0.5, and run to 0.1 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.001 s，按 maxCo=0.5、maxAlphaCo=0.5 自适应调步，算至 0.1 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "damBreakWithObstacle/3",
+      "solver": "interFoam",
+      "removed_en": [
+        "Start with a time step of 0.001 s, adjust it using maxCo = 0.5 and maxAlphaCo = 0.5, and run to 0.1 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.001 s，按 maxCo=0.5、maxAlphaCo=0.5 自适应调步，算至 0.1 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "damBreakWithObstacle/4",
+      "solver": "interFoam",
+      "removed_en": [
+        "Start with a time step of 0.001 s, adjust it using maxCo = 0.5 and maxAlphaCo = 0.5, and run to 0.1 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.001 s，按 maxCo=0.5、maxAlphaCo=0.5 自适应调步，算至 0.1 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "damBreakWithObstacle/5",
+      "solver": "interFoam",
+      "removed_en": [
+        "Start with a time step of 0.001 s, adjust it using maxCo = 0.5 and maxAlphaCo = 0.5, and run to 0.1 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.001 s，按 maxCo=0.5、maxAlphaCo=0.5 自适应调步，算至 0.1 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "damBreakWithObstacle/6",
+      "solver": "interFoam",
+      "removed_en": [
+        "Start with a time step of 0.001 s, adjust it using maxCo = 0.5 and maxAlphaCo = 0.5, and run to 0.1 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.001 s，按 maxCo=0.5、maxAlphaCo=0.5 自适应调步，算至 0.1 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "damBreakWithObstacle/7",
+      "solver": "interFoam",
+      "removed_en": [
+        "Start with a time step of 0.001 s, adjust it using maxCo = 0.5 and maxAlphaCo = 0.5, and run to 0.1 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.001 s，按 maxCo=0.5、maxAlphaCo=0.5 自适应调步，算至 0.1 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "damBreakWithObstacle/8",
+      "solver": "interFoam",
+      "removed_en": [
+        "Start with a time step of 0.001 s, adjust it using maxCo = 0.5 and maxAlphaCo = 0.5, and run to 0.1 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.001 s，按 maxCo=0.5、maxAlphaCo=0.5 自适应调步，算至 0.1 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "damBreakWithObstacle/9",
+      "solver": "interFoam",
+      "removed_en": [
+        "Start with a time step of 0.001 s, adjust it using maxCo = 0.5 and maxAlphaCo = 0.5, and run to 0.1 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.001 s，按 maxCo=0.5、maxAlphaCo=0.5 自适应调步，算至 0.1 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "damBreakWithObstacle/10",
+      "solver": "interFoam",
+      "removed_en": [
+        "Start with a time step of 0.001 s, adjust it using maxCo = 0.5 and maxAlphaCo = 0.5, and run to 0.1 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.001 s，按 maxCo=0.5、maxAlphaCo=0.5 自适应调步，算至 0.1 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "forwardStep/1",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.002 s, adjust it using maxCo = 0.2, and run to 4 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.002 s，按 maxCo=0.2 自适应调步，算至 4 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "forwardStep/2",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.002 s, adjust it using maxCo = 0.2, and run to 4 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.002 s，按 maxCo=0.2 自适应调步，算至 4 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "forwardStep/3",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.002 s, adjust it using maxCo = 0.2, and run to 4 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.002 s，按 maxCo=0.2 自适应调步，算至 4 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "forwardStep/4",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.002 s, adjust it using maxCo = 0.2, and run to 4 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.002 s，按 maxCo=0.2 自适应调步，算至 4 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "forwardStep/5",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.002 s, adjust it using maxCo = 0.2, and run to 4 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.002 s，按 maxCo=0.2 自适应调步，算至 4 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "forwardStep/6",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.002 s, adjust it using maxCo = 0.2, and run to 4 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.002 s，按 maxCo=0.2 自适应调步，算至 4 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "forwardStep/7",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.002 s, adjust it using maxCo = 0.2, and run to 4 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.002 s，按 maxCo=0.2 自适应调步，算至 4 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "forwardStep/8",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.002 s, adjust it using maxCo = 0.2, and run to 4 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.002 s，按 maxCo=0.2 自适应调步，算至 4 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "forwardStep/9",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.002 s, adjust it using maxCo = 0.2, and run to 4 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.002 s，按 maxCo=0.2 自适应调步，算至 4 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "forwardStep/10",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.002 s, adjust it using maxCo = 0.2, and run to 4 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.002 s，按 maxCo=0.2 自适应调步，算至 4 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "obliqueShock/1",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.0025 s, adjust it using maxCo = 0.2, and run to 10 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.0025 s，按 maxCo=0.2 自适应调步，算至 10 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "obliqueShock/2",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.0025 s, adjust it using maxCo = 0.2, and run to 10 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.0025 s，按 maxCo=0.2 自适应调步，算至 10 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "obliqueShock/3",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.0025 s, adjust it using maxCo = 0.2, and run to 10 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.0025 s，按 maxCo=0.2 自适应调步，算至 10 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "obliqueShock/4",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.0025 s, adjust it using maxCo = 0.2, and run to 10 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.0025 s，按 maxCo=0.2 自适应调步，算至 10 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "obliqueShock/5",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.0025 s, adjust it using maxCo = 0.2, and run to 10 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.0025 s，按 maxCo=0.2 自适应调步，算至 10 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "obliqueShock/6",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.0025 s, adjust it using maxCo = 0.2, and run to 10 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.0025 s，按 maxCo=0.2 自适应调步，算至 10 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "obliqueShock/7",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.0025 s, adjust it using maxCo = 0.2, and run to 10 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.0025 s，按 maxCo=0.2 自适应调步，算至 10 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "obliqueShock/8",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.0025 s, adjust it using maxCo = 0.2, and run to 10 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.0025 s，按 maxCo=0.2 自适应调步，算至 10 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "obliqueShock/9",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.0025 s, adjust it using maxCo = 0.2, and run to 10 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.0025 s，按 maxCo=0.2 自适应调步，算至 10 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "obliqueShock/10",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.0025 s, adjust it using maxCo = 0.2, and run to 10 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.0025 s，按 maxCo=0.2 自适应调步，算至 10 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "pitzDaily/1",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Start with a time step of 1e-4 s, adjust it using maxCo = 5, and run to 0.3 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-4 s，按 maxCo=5 自适应调步，算至 0.3 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "pitzDaily/2",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Start with a time step of 1e-4 s, adjust it using maxCo = 5, and run to 0.3 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-4 s，按 maxCo=5 自适应调步，算至 0.3 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "pitzDaily/3",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Start with a time step of 1e-4 s, adjust it using maxCo = 5, and run to 0.3 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-4 s，按 maxCo=5 自适应调步，算至 0.3 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "pitzDaily/4",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Start with a time step of 1e-4 s, adjust it using maxCo = 5, and run to 0.3 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-4 s，按 maxCo=5 自适应调步，算至 0.3 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "pitzDaily/5",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Start with a time step of 1e-4 s, adjust it using maxCo = 5, and run to 0.3 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-4 s，按 maxCo=5 自适应调步，算至 0.3 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "pitzDaily/6",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Start with a time step of 1e-4 s, adjust it using maxCo = 5, and run to 0.3 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-4 s，按 maxCo=5 自适应调步，算至 0.3 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "pitzDaily/7",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Start with a time step of 1e-4 s, adjust it using maxCo = 5, and run to 0.3 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-4 s，按 maxCo=5 自适应调步，算至 0.3 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "pitzDaily/8",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Start with a time step of 1e-4 s, adjust it using maxCo = 5, and run to 0.3 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-4 s，按 maxCo=5 自适应调步，算至 0.3 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "pitzDaily/9",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Start with a time step of 1e-4 s, adjust it using maxCo = 5, and run to 0.3 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-4 s，按 maxCo=5 自适应调步，算至 0.3 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "pitzDaily/10",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Start with a time step of 1e-4 s, adjust it using maxCo = 5, and run to 0.3 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-4 s，按 maxCo=5 自适应调步，算至 0.3 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "shallowWaterWithSquareBump/1",
+      "solver": "shallowWaterFoam",
+      "removed_en": [
+        "Run to 100 s with a fixed time step of 0.1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.1 s，算至 100 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "shallowWaterWithSquareBump/2",
+      "solver": "shallowWaterFoam",
+      "removed_en": [
+        "Run to 100 s with a fixed time step of 0.1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.1 s，算至 100 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "shallowWaterWithSquareBump/3",
+      "solver": "shallowWaterFoam",
+      "removed_en": [
+        "Run to 100 s with a fixed time step of 0.1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.1 s，算至 100 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "shallowWaterWithSquareBump/4",
+      "solver": "shallowWaterFoam",
+      "removed_en": [
+        "Run to 100 s with a fixed time step of 0.1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.1 s，算至 100 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "shallowWaterWithSquareBump/5",
+      "solver": "shallowWaterFoam",
+      "removed_en": [
+        "Run to 100 s with a fixed time step of 0.1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.1 s，算至 100 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "shallowWaterWithSquareBump/6",
+      "solver": "shallowWaterFoam",
+      "removed_en": [
+        "Run to 100 s with a fixed time step of 0.1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.1 s，算至 100 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "shallowWaterWithSquareBump/7",
+      "solver": "shallowWaterFoam",
+      "removed_en": [
+        "Run to 100 s with a fixed time step of 0.1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.1 s，算至 100 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "shallowWaterWithSquareBump/8",
+      "solver": "shallowWaterFoam",
+      "removed_en": [
+        "Run to 100 s with a fixed time step of 0.1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.1 s，算至 100 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "shallowWaterWithSquareBump/9",
+      "solver": "shallowWaterFoam",
+      "removed_en": [
+        "Run to 100 s with a fixed time step of 0.1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.1 s，算至 100 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "shallowWaterWithSquareBump/10",
+      "solver": "shallowWaterFoam",
+      "removed_en": [
+        "Run to 100 s with a fixed time step of 0.1 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.1 s，算至 100 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "squareBend/1",
+      "solver": "rhoSimpleFoam",
+      "removed_en": [
+        "For the steady SIMPLE iterations set deltaT = 1 and endTime = 500.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "采用 SIMPLE 稳态迭代，设 deltaT=1、endTime=500。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "squareBend/2",
+      "solver": "rhoSimpleFoam",
+      "removed_en": [
+        "For the steady SIMPLE iterations set deltaT = 1 and endTime = 500.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "采用 SIMPLE 稳态迭代，设 deltaT=1、endTime=500。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "squareBend/3",
+      "solver": "rhoSimpleFoam",
+      "removed_en": [
+        "For the steady SIMPLE iterations set deltaT = 1 and endTime = 500.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "采用 SIMPLE 稳态迭代，设 deltaT=1、endTime=500。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "squareBend/4",
+      "solver": "rhoSimpleFoam",
+      "removed_en": [
+        "For the steady SIMPLE iterations set deltaT = 1 and endTime = 500.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "采用 SIMPLE 稳态迭代，设 deltaT=1、endTime=500。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "squareBend/5",
+      "solver": "rhoSimpleFoam",
+      "removed_en": [
+        "For the steady SIMPLE iterations set deltaT = 1 and endTime = 500.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "采用 SIMPLE 稳态迭代，设 deltaT=1、endTime=500。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "squareBend/6",
+      "solver": "rhoSimpleFoam",
+      "removed_en": [
+        "For the steady SIMPLE iterations set deltaT = 1 and endTime = 500.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "采用 SIMPLE 稳态迭代，设 deltaT=1、endTime=500。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "squareBend/7",
+      "solver": "rhoSimpleFoam",
+      "removed_en": [
+        "For the steady SIMPLE iterations set deltaT = 0.5 and endTime = 500.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "采用 SIMPLE 稳态迭代，设 deltaT=0.5、endTime=500。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "squareBend/8",
+      "solver": "rhoSimpleFoam",
+      "removed_en": [
+        "For the steady SIMPLE iterations set deltaT = 0.5 and endTime = 500.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "采用 SIMPLE 稳态迭代，设 deltaT=0.5、endTime=500。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "squareBend/9",
+      "solver": "rhoSimpleFoam",
+      "removed_en": [
+        "For the steady SIMPLE iterations set deltaT = 0.5 and endTime = 500.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "采用 SIMPLE 稳态迭代，设 deltaT=0.5、endTime=500。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "squareBend/10",
+      "solver": "rhoSimpleFoam",
+      "removed_en": [
+        "For the steady SIMPLE iterations set deltaT = 0.5 and endTime = 500.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "采用 SIMPLE 稳态迭代，设 deltaT=0.5、endTime=500。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "wedge/1",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Run to 0.2 s with a fixed time step of 1e-4 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 1e-4 s，算至 0.2 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "wedge/2",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Run to 0.2 s with a fixed time step of 1e-4 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 1e-4 s，算至 0.2 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "wedge/3",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Run to 0.2 s with a fixed time step of 1e-4 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 1e-4 s，算至 0.2 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "wedge/4",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Run to 0.2 s with a fixed time step of 1e-4 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 1e-4 s，算至 0.2 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "wedge/5",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Run to 0.2 s with a fixed time step of 5e-5 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 5e-5 s，算至 0.2 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "wedge/6",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Run to 0.2 s with a fixed time step of 5e-5 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 5e-5 s，算至 0.2 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "wedge/7",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Run to 0.2 s with a fixed time step of 5e-5 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 5e-5 s，算至 0.2 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "wedge/8",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Run to 0.2 s with a fixed time step of 5e-5 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 5e-5 s，算至 0.2 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "wedge/9",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Run to 0.2 s with a fixed time step of 5e-5 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 5e-5 s，算至 0.2 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "wedge/10",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Run to 0.2 s with a fixed time step of 5e-5 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 5e-5 s，算至 0.2 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Double_Square_SA",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Start with a time step of 0.5 s, adjust it using maxCo = 1, and run to 5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.5 s，按 maxCo=1 自适应调步，算至 5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "wedge_SA",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Run to 0.2 s with a fixed time step of 1e-4 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 1e-4 s，算至 0.2 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cylinder_LES",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Run to 2 s with a fixed time step of 0.0025 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.0025 s，算至 2 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Diamond_Obstacle_KOMEGASST",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Start with a time step of 0.5 s, adjust it using maxCo = 1, and run to 5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.5 s，按 maxCo=1 自适应调步，算至 5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cavity_SA",
+      "solver": "pisoFoam",
+      "removed_en": [
+        "Run to 10 s with a fixed time step of 0.005 s.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.005 s，算至 10 s。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "counterFlowFlame2D_SA",
+      "solver": "reactingFoam",
+      "removed_en": [
+        "Start with a time step of 1e-6 s, adjust it using maxCo = 0.4, and run to 0.5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-6 s，按 maxCo=0.4 自适应调步，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "obliqueShock_LES",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.0025 s, adjust it using maxCo = 0.2, and run to 10 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.0025 s，按 maxCo=0.2 自适应调步，算至 10 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cavity_geometry_1",
+      "solver": "pisoFoam",
+      "removed_en": [
+        "Run to 10 s with a fixed time step of 0.005 s.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.005 s，算至 10 s。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Diamond_Obstacle_SA",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Start with a time step of 0.5 s, adjust it using maxCo = 1, and run to 5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.5 s，按 maxCo=1 自适应调步，算至 5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "counterFlowFlame2D_KE",
+      "solver": "reactingFoam",
+      "removed_en": [
+        "Start with a time step of 1e-6 s, adjust it using maxCo = 0.4, and run to 0.5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-6 s，按 maxCo=0.4 自适应调步，算至 0.5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Rectangular_Obstacle_SA",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Start with a time step of 0.5 s, adjust it using maxCo = 1, and run to 5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.5 s，按 maxCo=1 自适应调步，算至 5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "nozzleFlow2D_SA",
+      "solver": "interFoam",
+      "removed_en": [
+        "Start with a time step of 1e-8 s, adjust it using maxCo = 0.5 and maxAlphaCo = 0.5, and run to 1e-5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 1e-8 s，按 maxCo=0.5、maxAlphaCo=0.5 自适应调步，算至 1e-5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cavity_LES",
+      "solver": "pisoFoam",
+      "removed_en": [
+        "Run to 10 s with a fixed time step of 0.005 s.",
+        "Save results every 100 steps."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.005 s，算至 10 s。",
+        "每 100 步保存一次结果"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Rectangular_Obstacle_KOMEGASST",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Start with a time step of 0.5 s, adjust it using maxCo = 1, and run to 5 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.5 s，按 maxCo=1 自适应调步，算至 5 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "obliqueShock_KE",
+      "solver": "rhoCentralFoam",
+      "removed_en": [
+        "Start with a time step of 0.0025 s, adjust it using maxCo = 0.2, and run to 10 s."
+      ],
+      "removed_zh": [
+        "初始步长为 0.0025 s，按 maxCo=0.2 自适应调步，算至 10 s。"
+      ],
+      "end_time_preserved": true
+    },
+    {
+      "case_id": "Cylinder_SA",
+      "solver": "pimpleFoam",
+      "removed_en": [
+        "Run to 2 s with a fixed time step of 0.0025 s."
+      ],
+      "removed_zh": [
+        "固定时间步长为 0.0025 s，算至 2 s。"
+      ],
+      "end_time_preserved": true
+    }
+  ]
+}

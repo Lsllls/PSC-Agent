@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS: all listed checks are marked PASS and VERIFIED, covering mesh and field validity, positive temperature and density, Boussinesq mass closure, peak Courant number, and final pressure residual. No verdict reasons or amendment requests are recorded, and no (UNCHECKED, UNVERIFIED) items are present.",
+  "key_metrics_cited": {
+    "n_pde_calls": 2,
+    "n_l1_tx": 0,
+    "n_l2_trials": 1,
+    "n_l2_promotions": 1,
+    "peak_courant": 0.0990879174694,
+    "pressure_final_residual": 9.99985874763e-07
+  },
+  "unchecked_items_acknowledged": []
+}

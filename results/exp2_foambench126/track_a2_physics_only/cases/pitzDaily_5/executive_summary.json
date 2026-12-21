@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "BLOCK",
+  "summary": "The locked record reports BLOCK because peak_courant measured 8.2157349654 against a threshold of 5.0; the note says this remained unresolved after L2. Other applicable checks passed, while thermal_energy_equation was not applicable for the isothermal solver; no unchecked or unverified items are present.",
+  "key_metrics_cited": {
+    "peak_courant_measured": 8.2157349654,
+    "peak_courant_threshold": 5.0,
+    "n_l2_trials": 4,
+    "n_l2_promotions": 1
+  },
+  "unchecked_items_acknowledged": []
+}

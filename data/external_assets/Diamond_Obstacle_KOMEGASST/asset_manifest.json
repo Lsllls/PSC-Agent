@@ -1,0 +1,30 @@
+{
+  "case_id": "Diamond_Obstacle_KOMEGASST",
+  "slug": "Diamond_Obstacle_KOMEGASST",
+  "solver": "pimpleFoam",
+  "policy": "option_a_readonly_nontext_assets_only",
+  "assets": [
+    {
+      "rel_path": "system/blockMeshDict",
+      "asset_kind": "geometry_mesh",
+      "sha256": "aaade587782c34a5727716216efd0bab1da1e010e32ef50067cdebdc2959eea9",
+      "patch_names": [
+        "cylinder",
+        "inlet",
+        "outlet",
+        "wall1",
+        "wall2"
+      ],
+      "patch_types": {
+        "outlet": "patch",
+        "inlet": "patch",
+        "wall1": "wall",
+        "wall2": "wall",
+        "cylinder": "wall"
+      },
+      "summary": "8 hex block(s), nominal_cells=10000",
+      "description": "Read-only non-text multi-block/curved geometry mesh definition (Option a)."
+    }
+  ],
+  "registered_prep_ops": []
+}

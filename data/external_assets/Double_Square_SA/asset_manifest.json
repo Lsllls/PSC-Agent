@@ -1,0 +1,32 @@
+{
+  "case_id": "Double_Square_SA",
+  "slug": "Double_Square_SA",
+  "solver": "pimpleFoam",
+  "policy": "option_a_readonly_nontext_assets_only",
+  "assets": [
+    {
+      "rel_path": "system/blockMeshDict",
+      "asset_kind": "geometry_mesh",
+      "sha256": "ca3d085e32a5a1d3469447342443ef36f60bc4c0d1382efa86f52a33167a259c",
+      "patch_names": [
+        "bottomWall",
+        "frontAndBack",
+        "inlet",
+        "outlet",
+        "posts",
+        "topWall"
+      ],
+      "patch_types": {
+        "inlet": "patch",
+        "outlet": "patch",
+        "bottomWall": "wall",
+        "topWall": "wall",
+        "posts": "wall",
+        "frontAndBack": "empty"
+      },
+      "summary": "13 hex block(s), nominal_cells=4200",
+      "description": "Read-only non-text multi-block/curved geometry mesh definition (Option a)."
+    }
+  ],
+  "registered_prep_ops": []
+}

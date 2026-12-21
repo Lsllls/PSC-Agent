@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The deterministic verification record reports PASS, with all listed checks marked PASS and VERIFIED. Mesh quality, transient mass conservation, and peak Courant are within their recorded thresholds; no unchecked items are present.",
+  "key_metrics_cited": {
+    "mesh_quality": 14.8208012227,
+    "transient_mass_conservation": 8.431161963449084e-08,
+    "peak_courant": 0.407440623352
+  },
+  "unchecked_items_acknowledged": []
+}

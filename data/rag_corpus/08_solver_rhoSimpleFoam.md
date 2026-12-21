@@ -1,0 +1,12 @@
+# rhoSimpleFoam Solver Reference (OF10)
+tags: rhoSimpleFoam, compressible, steady
+
+- Steady-state compressible SIMPLE/SIMPLEC pressure-based solver (`hePsiThermo` or `heRhoThermo`, `pureMixture`, `const` transport with `mu` and `Pr`, `hConst` thermo with `Cp` and `Hf`, `perfectGas`, `specie` with `molWeight` ~`28.9`–`28.96` for dry air).
+- Required `0/` fields: `U`, `p` `[1 -1 -2 0 0 0 0]`, `T` `[0 0 0 1 0 0 0]`, `alphat` `[1 -1 -1 0 0 0 0]` (on walls MUST use `type compressible::alphatWallFunction; Prt 0.85; value uniform 0;`, NOT unqualified `alphatWallFunction`), plus RAS fields (e.g. `k`, `epsilon`, `nut` for `kEpsilon`).
+- Mass flow inlet BC for `0/U`: MUST use `type flowRateInletVelocity; massFlowRate constant <kg/s>; rho rho; value uniform (0 0 0);` (OpenFOAM 10 has NO `massFlowRateInletVelocity`).
+- High-subsonic / transonic compressible regime (`Ma = U / sqrt(gamma * R * T) >= 0.3`): ALWAYS use **transonic SIMPLEC** — set BOTH `transonic yes;` AND `consistent yes;` together inside `SIMPLE { ... }` so `rhoSimpleFoam` retains `fvm::div(phid, p)` with consistent velocity correction. Never set `transonic yes;` with `consistent no;` and low `fields.p 0.3` (that causes coarsest-level `GAMG` breakdown or stalled convergence), and never omit `transonic yes;` at elevated Mach numbers (that triggers violent `limitPressure` clipping).
+- `system/fvSchemes`: `ddtSchemes { default steadyState; }`, `gradSchemes { default Gauss linear; }`. Always include `div(phid,p) Gauss upwind;` and `div(((rho*nuEff)*dev2(T(grad(U))))) Gauss linear;`. Use `bounded Gauss upwind;` for `div(phi,U)`, `div(phi,h)`, `div(phi,K)`, `div(phi,k)`, and `div(phi,epsilon)` (avoid un-upwinded `div(phi,K) Gauss linear;`).
+- `system/fvSolution` (standard OpenFOAM 10 compressible transonic SIMPLEC setup — copy this exact structure):
+  - `solvers`: `p { solver GAMG; smoother DILU; tolerance 1e-8; relTol 0.1; }` and `"(U|h|k|epsilon)" { solver PBiCGStab; preconditioner DILU; tolerance 1e-8; relTol 0.1; }`. Steady `SIMPLE` does not need `pFinal`.
+  - `SIMPLE { nNonOrthogonalCorrectors 0; transonic yes; consistent yes; residualControl { p 1e-3; U 1e-4; h 1e-3; "(k|epsilon)" 1e-3; } }`.
+  - `relaxationFactors { fields { p 1; } equations { p 1; U 0.9; h 0.9; k 0.9; epsilon 0.9; } }` — include BOTH `fields { p 1; }` AND `equations { p 1; }` (required when `transonic yes; consistent yes;`), and do NOT add `fields { rho 0.05; }` or damp `U`/`h` down to `0.3`–`0.7`.

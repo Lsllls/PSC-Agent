@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with no verdict reasons or amendment requests. Applicable mesh, volume, field, phase-conservation, Courant, and pressure-residual checks are VERIFIED and PASS; thermal_energy_equation is NOT_APPLICABLE for the isothermal solver. No (UNCHECKED, UNVERIFIED) checks are present.",
+  "key_metrics_cited": {
+    "positive_cell_volume_measured": 4.7683715820312495e-07,
+    "required_fields_complete_measured": 3,
+    "vof_phase_volume_conservation_measured": 6.50771155825057e-07,
+    "peak_courant_measured": 0.511975120398,
+    "pressure_final_residual_measured": 9.75315861086e-07
+  },
+  "unchecked_items_acknowledged": []
+}

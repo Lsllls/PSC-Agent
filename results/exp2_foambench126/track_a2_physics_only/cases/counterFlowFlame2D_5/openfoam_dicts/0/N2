@@ -1,0 +1,19 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class volScalarField;
+    location "0";
+    object N2;
+}
+
+dimensions [0 0 0 0 0 0 0];
+internalField uniform 1;
+boundaryField
+{
+    methaneInlet { type fixedValue; value uniform 0; }
+    airInlet { type fixedValue; value uniform 0.77; }
+    bottomWall { type zeroGradient; }
+    topWall { type zeroGradient; }
+    frontAndBack { type empty; }
+}

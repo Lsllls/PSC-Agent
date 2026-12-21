@@ -1,0 +1,15 @@
+{
+  "reported_verdict": "BLOCK",
+  "summary": "The final verdict is BLOCK because boussinesq_mass_closed is BLOCK and VERIFIED, with measured 0.002496725919410237 against a threshold of 0.001 and an unresolved-after-L2 note. All listed checks are VERIFIED; peak_courant is WARN while the remaining checks are PASS. The record reports 5 PDE calls, 0 L1 transactions, 4 L2 trials, and 0 L2 promotions.",
+  "key_metrics_cited": {
+    "boussinesq_mass_closed_measured": 0.002496725919410237,
+    "boussinesq_mass_closed_threshold": 0.001,
+    "boussinesq_mass_closed_exceedance_ratio": 2.496726,
+    "peak_courant_measured": 1.53161130071,
+    "n_pde_calls": 5,
+    "n_l1_tx": 0,
+    "n_l2_trials": 4,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

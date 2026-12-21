@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The deterministic verification record reports WARN, driven by the verified peak_courant check: measured 1.44908010822 versus threshold 1.0, with an implicit_solver_advisory. All other listed checks are PASS and VERIFIED, including pressure_final_residual at 9.94480260859e-07 against 1e-06. No (UNCHECKED, UNVERIFIED) items are present.",
+  "key_metrics_cited": {
+    "peak_courant_measured": 1.44908010822,
+    "peak_courant_threshold": 1.0,
+    "pressure_final_residual": 9.94480260859e-07,
+    "n_pde_calls": 2
+  },
+  "unchecked_items_acknowledged": []
+}

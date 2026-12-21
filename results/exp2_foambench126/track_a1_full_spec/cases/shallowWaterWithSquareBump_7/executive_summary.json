@@ -1,0 +1,12 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All applicable checks passed and were verified, including shallow-water volume conservation and peak Courant. The thermal energy equation check was NOT_APPLICABLE because the solver is isothermal.",
+  "key_metrics_cited": {
+    "shallow_water_volume_conservation_measured": 1.0427115698652505e-08,
+    "shallow_water_volume_conservation_threshold": 0.001,
+    "peak_courant_measured": 0.670589359357,
+    "peak_courant_threshold": 1.0,
+    "n_pde_calls": 5
+  },
+  "unchecked_items_acknowledged": []
+}

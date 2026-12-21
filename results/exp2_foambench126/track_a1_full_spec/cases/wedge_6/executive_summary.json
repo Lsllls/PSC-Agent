@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all checks marked PASS and VERIFIED and no verdict reasons or amendment requests. Mesh quality measured 14.8208012227 against a threshold of 70.0, transient mass conservation measured 3.6087934115409575e-13 against a threshold of 0.001, and peak Courant measured 0.305584533219 against a threshold of 1.0. No checks are marked UNCHECKED or UNVERIFIED.",
+  "key_metrics_cited": {
+    "mesh_quality": 14.8208012227,
+    "mesh_quality_threshold": 70.0,
+    "transient_mass_conservation": 3.6087934115409575e-13,
+    "transient_mass_conservation_threshold": 0.001,
+    "peak_courant": 0.305584533219,
+    "peak_courant_threshold": 1.0
+  },
+  "unchecked_items_acknowledged": []
+}

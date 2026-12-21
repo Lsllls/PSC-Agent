@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS for obliqueShock/9, with all listed checks marked PASS and VERIFIED. Required fields are complete (4 of 4); peak Courant is 0.201460398488 against a 0.25 threshold, and transient mass conservation is 4.835261479876159e-14 against a 0.001 threshold; no unchecked items are present.",
+  "key_metrics_cited": {
+    "required_fields_complete_measured": 4,
+    "required_fields_complete_threshold": 4,
+    "peak_courant_measured": 0.201460398488,
+    "peak_courant_threshold": 0.25,
+    "transient_mass_conservation_measured": 4.835261479876159e-14,
+    "transient_mass_conservation_threshold": 0.001
+  },
+  "unchecked_items_acknowledged": []
+}

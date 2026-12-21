@@ -1,0 +1,28 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "system";
+    object controlDict;
+}
+application interFoam;
+startFrom startTime;
+startTime 0;
+stopAt endTime;
+endTime 0.1;
+deltaT 0.0005;
+adjustTimeStep yes;
+maxCo 1;
+maxAlphaCo 1;
+maxDeltaT 0.001;
+minDeltaT 5e-06;
+writeControl adjustableRunTime;
+writeInterval 0.02;
+purgeWrite 0;
+writeFormat ascii;
+writePrecision 12;
+writeCompression off;
+timeFormat general;
+timePrecision 12;
+runTimeModifiable true;

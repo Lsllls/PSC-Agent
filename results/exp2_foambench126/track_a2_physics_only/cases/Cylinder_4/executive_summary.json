@@ -1,0 +1,9 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The final verdict is WARN because peak_courant is WARN: its measured value is 2.89211512918 against a threshold of 1.0. Other applicable checks passed; thermal_energy_equation is not applicable for the isothermal solver. No checks are marked UNCHECKED or UNVERIFIED.",
+  "key_metrics_cited": {
+    "peak_courant_measured": 2.89211512918,
+    "peak_courant_threshold": 1.0
+  },
+  "unchecked_items_acknowledged": []
+}

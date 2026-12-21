@@ -1,0 +1,10 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The final verdict is WARN because the verified peak_courant check is WARN. All other applicable checks pass; thermal_energy_equation is not applicable for the isothermal solver. No checks are marked unchecked or unverified.",
+  "key_metrics_cited": {
+    "peak_courant_measured": 2.43453624784,
+    "peak_courant_threshold": 1.0,
+    "n_pde_calls": 4
+  },
+  "unchecked_items_acknowledged": []
+}

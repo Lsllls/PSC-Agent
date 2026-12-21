@@ -1,0 +1,36 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "system";
+    object setFieldsDict;
+}
+
+defaultFieldValues
+(
+    volScalarFieldValue h0 0
+    volScalarFieldValue h 0.09
+);
+
+regions
+(
+    boxToCell
+    {
+        box (0.45 0.45 0) (0.55 0.55 0.05);
+        fieldValues
+        (
+            volScalarFieldValue h0 0.001
+            volScalarFieldValue h 0.009
+        );
+    }
+    // Set the outlet face values after initializing the internal depth.
+    boxToFace
+    {
+        box (0.99 0 0) (1.01 1 0.05);
+        fieldValues
+        (
+            volScalarFieldValue h 0.01
+        );
+    }
+);

@@ -1,0 +1,17 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The record reports PASS, and every listed check is marked PASS and VERIFIED; no verdict reasons or amendment requests are recorded. Mesh quality measured 0.0 against a 70.0 threshold, required fields are complete at 4 of 4, and the recorded positivity, conservation, and peak Courant measurements meet their thresholds. No (UNCHECKED, UNVERIFIED) items are present.",
+  "key_metrics_cited": {
+    "mesh_quality": 0.0,
+    "mesh_quality_threshold": 70.0,
+    "required_fields_complete": 4,
+    "required_fields_threshold": 4,
+    "temperature_positivity": 0.589166777399,
+    "density_positivity": 0.420980613316,
+    "transient_mass_conservation": 1.1562458860536443e-07,
+    "transient_mass_conservation_threshold": 0.001,
+    "peak_courant": 0.530519825724,
+    "peak_courant_threshold": 1.0
+  },
+  "unchecked_items_acknowledged": []
+}

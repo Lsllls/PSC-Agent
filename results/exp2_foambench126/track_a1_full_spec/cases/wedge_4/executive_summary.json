@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All checks passed and were verified. The transient mass conservation metric was 2.27885415209389e-13, below its threshold of 0.001, and the peak Courant number was 0.409480545522, below its threshold of 1.0. No amendments were requested.",
+  "key_metrics_cited": {
+    "transient_mass_conservation": 2.27885415209389e-13,
+    "transient_mass_conservation_threshold": 0.001,
+    "peak_courant": 0.409480545522,
+    "peak_courant_threshold": 1.0
+  },
+  "unchecked_items_acknowledged": []
+}

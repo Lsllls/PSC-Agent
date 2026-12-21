@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The deterministic record reports PASS, with all applicable checks verified; thermal_energy_equation was not applicable for the isothermal solver. Shallow-water volume conservation and peak Courant were within their recorded thresholds, and no checks were marked UNCHECKED or UNVERIFIED.",
+  "key_metrics_cited": {
+    "positive_cell_volume_measured": 0.0024999999999999896,
+    "required_fields_complete_measured": 2,
+    "shallow_water_volume_conservation_measured": 2.657471118161343e-08,
+    "peak_courant_measured": 0.323456853907
+  },
+  "unchecked_items_acknowledged": []
+}

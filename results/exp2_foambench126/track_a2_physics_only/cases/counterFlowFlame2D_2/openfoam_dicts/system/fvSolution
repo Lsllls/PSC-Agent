@@ -1,0 +1,93 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    object fvSolution;
+}
+solvers
+{
+    rho
+    {
+        solver diagonal;
+    }
+    rhoFinal
+    {
+        solver diagonal;
+    }
+    p
+    {
+        solver GAMG;
+        tolerance 1e-07;
+        relTol 0.05;
+        smoother DICGaussSeidel;
+        nPreSweeps 0;
+        nPostSweeps 2;
+        cacheAgglomeration true;
+        agglomerator faceAreaPair;
+        nCellsInCoarsestLevel 20;
+        mergeLevels 1;
+    }
+    pFinal
+    {
+        solver GAMG;
+        tolerance 1e-06;
+        relTol 0;
+        smoother DICGaussSeidel;
+        nPreSweeps 0;
+        nPostSweeps 2;
+        cacheAgglomeration true;
+        agglomerator faceAreaPair;
+        nCellsInCoarsestLevel 20;
+        mergeLevels 1;
+    }
+    "(U|h|k|epsilon|nuTilda)"
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-08;
+        relTol 0.1;
+    }
+    "(U|h|k|epsilon|nuTilda)Final"
+    {
+        solver smoothSolver;
+        smoother symGaussSeidel;
+        tolerance 1e-08;
+        relTol 0;
+    }
+    Yi
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-09;
+        relTol 0.05;
+    }
+    YiFinal
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-09;
+        relTol 0;
+    }
+    "Y.*"
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-09;
+        relTol 0.05;
+    }
+    "Y.*Final"
+    {
+        solver PBiCGStab;
+        preconditioner DILU;
+        tolerance 1e-09;
+        relTol 0;
+    }
+}
+PIMPLE
+{
+    nOuterCorrectors 1;
+    nCorrectors 2;
+    nNonOrthogonalCorrectors 0;
+    momentumPredictor yes;
+}

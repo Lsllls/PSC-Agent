@@ -1,0 +1,14 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, and every listed check is marked PASS and VERIFIED; there are no verdict reasons or amendment requests. Reported measurements include mesh quality 14.8208012227 against a threshold of 70.0, temperature positivity 2.99999108717 K, density positivity 0.333332324825 kg/m3, transient mass conservation 5.187447853009492e-13, and peak Courant 0.200222204981 against 1.0; no unchecked items are present.",
+  "key_metrics_cited": {
+    "mesh_quality": 14.8208012227,
+    "mesh_quality_threshold": 70.0,
+    "temperature_positivity": 2.99999108717,
+    "density_positivity": 0.333332324825,
+    "transient_mass_conservation": 5.187447853009492e-13,
+    "peak_courant": 0.200222204981,
+    "peak_courant_threshold": 1.0
+  },
+  "unchecked_items_acknowledged": []
+}

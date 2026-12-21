@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS, with all applicable checks passing and verified. The thermal energy equation check was not applicable because the solver is isothermal; no checks were marked UNCHECKED or UNVERIFIED.",
+  "key_metrics_cited": {
+    "required_fields_complete": 4,
+    "required_fields_threshold": 4,
+    "mass_closed_measured": 6.248064428228011e-09,
+    "peak_courant_measured": 0.441558413631,
+    "pressure_final_residual_measured": 9.99987433671e-07,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}

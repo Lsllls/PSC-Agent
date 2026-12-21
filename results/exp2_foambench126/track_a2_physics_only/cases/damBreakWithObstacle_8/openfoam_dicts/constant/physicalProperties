@@ -1,0 +1,34 @@
+FoamFile
+{
+    version 2.0;
+    format ascii;
+    class dictionary;
+    location "constant";
+    object physicalProperties;
+}
+
+phases (water air);
+
+water
+{
+    transport
+    {
+        viscosityModel constant;
+        nu 0.001;
+    }
+    equationOfState incompressible;
+    rho 1000;
+}
+
+air
+{
+    transport
+    {
+        viscosityModel constant;
+        nu 1.48e-05;
+    }
+    equationOfState incompressible;
+    rho 1;
+}
+
+sigma 0.07;

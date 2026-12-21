@@ -1,0 +1,20 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      thermophysicalProperties;
+}
+
+mixture
+{
+    specie
+    {
+        molWeight       8314.4626;
+    }
+    thermodynamics
+    {
+        Cp              3.5;
+        Hf              0;
+    }
+}

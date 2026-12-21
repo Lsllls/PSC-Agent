@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "All checks passed with verified evidence. The transient mass conservation check measured 1.4143713807385545e-07, below its threshold of 0.001. The peak Courant number of 0.202013818046 exceeded the nominal maximum and remained within the adaptive lag limit of 0.25.",
+  "key_metrics_cited": {
+    "transient_mass_conservation": 1.4143713807385545e-07,
+    "transient_mass_conservation_threshold": 0.001,
+    "peak_courant": 0.202013818046,
+    "peak_courant_threshold": 0.25
+  },
+  "unchecked_items_acknowledged": []
+}

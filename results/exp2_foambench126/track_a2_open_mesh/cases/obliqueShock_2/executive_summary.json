@@ -1,0 +1,14 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked verification record reports PASS for case obliqueShock/2, with every listed check marked PASS and VERIFIED. Required fields measured 4 against threshold 4, transient mass conservation measured 2.1891920090207364e-13 against threshold 0.001, and peak Courant measured 0.526973266767 against threshold 1.0. The run used 1 PDE call, 1 L1 transaction, 0 L2 trials, and 0 L2 promotions; no checks were marked UNCHECKED or UNVERIFIED.",
+  "key_metrics_cited": {
+    "required_fields_complete_measured": 4,
+    "transient_mass_conservation_measured": 2.1891920090207364e-13,
+    "peak_courant": 0.526973266767,
+    "n_pde_calls": 1,
+    "n_l1_tx": 1,
+    "n_l2_trials": 0,
+    "n_l2_promotions": 0
+  },
+  "unchecked_items_acknowledged": []
+}

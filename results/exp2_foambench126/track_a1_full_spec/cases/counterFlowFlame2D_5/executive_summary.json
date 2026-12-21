@@ -1,0 +1,9 @@
+{
+  "reported_verdict": "BLOCK",
+  "summary": "The locked record reports BLOCK due to species_normalization, measured at 0.06114656503290017 against a threshold of 1e-05. All other recorded checks are PASS and VERIFIED; no unchecked items are listed.",
+  "key_metrics_cited": {
+    "species_normalization_measured": 0.06114656503290017,
+    "species_normalization_threshold": 1e-05
+  },
+  "unchecked_items_acknowledged": []
+}

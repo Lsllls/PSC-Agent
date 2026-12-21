@@ -1,0 +1,11 @@
+{
+  "reported_verdict": "WARN",
+  "summary": "The run reached the fixed pseudo-time cap of 500 with the limiter enabled before meeting the steady SIMPLE convergence criterion, triggering WARN. All checks were verified, and every other check passed, including the mass balance and steady momentum and energy budget checks.",
+  "key_metrics_cited": {
+    "fixed_pseudo_time_cap": 500,
+    "mass_open": 7.615208463818896e-11,
+    "steady_momentum_budget": 1.1573141646790066e-08,
+    "steady_energy_budget": 9.927336739467978e-09
+  },
+  "unchecked_items_acknowledged": []
+}

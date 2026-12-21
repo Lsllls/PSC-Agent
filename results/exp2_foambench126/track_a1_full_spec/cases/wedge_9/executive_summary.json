@@ -1,0 +1,13 @@
+{
+  "reported_verdict": "PASS",
+  "summary": "The locked record reports PASS with all 8 checks marked PASS and VERIFIED; no verdict reasons or amendment requests are listed. The checks include complete required fields, transient mass conservation within its threshold, and peak Courant below its threshold; no items are marked unchecked or unverified.",
+  "key_metrics_cited": {
+    "mesh_quality_measured": 14.8208012227,
+    "mesh_quality_threshold": 70.0,
+    "required_fields_complete_measured": 4,
+    "transient_mass_conservation_measured": 8.431160189346986e-08,
+    "peak_courant_measured": 0.40775355781,
+    "n_pde_calls": 1
+  },
+  "unchecked_items_acknowledged": []
+}
